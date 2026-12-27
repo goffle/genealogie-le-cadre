@@ -20,19 +20,15 @@ header a { color: var(--muted); text-decoration: none; }
 h1 { margin: 0; font-size: 1.6rem; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; text-align: left; }
 :focus-visible { outline: 2px solid var(--c); outline-offset: 2px; }
-.rail { position: fixed; z-index: 10; left: 12px; top: 12px; bottom: 12px; width: 84px; display: flex; flex-direction: column; justify-content: center; gap: 2px; padding: 18px 10px; background: var(--bg); border: 1px solid var(--line); border-radius: 26px; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 6px 20px rgba(0,0,0,.03); overflow: hidden; transition: width .3s cubic-bezier(.2,.8,.2,1); }
-.rail:hover, .rail:focus-within { width: 262px; }
-.rail button { position: relative; display: flex; align-items: baseline; gap: 14px; width: 100%; height: 56px; padding: 0 10px; border-radius: 16px; color: var(--muted); text-align: left; }
-.rail button:hover { background: var(--hover); color: var(--ink); }
-.rail button[aria-pressed="true"] { color: var(--ink); }
-.rail button[aria-pressed="true"] .chiffre { color: var(--ink); }
-.rail button[aria-pressed="true"]::before { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 3px; border-radius: 2px; background: var(--ink); }
-.rail .chiffre { flex: none; width: 44px; text-align: right; font-family: var(--serif); font-size: 26px; line-height: 56px; letter-spacing: -.02em; color: var(--muted); font-variant-numeric: tabular-nums; }
-.rail .mot { min-width: 0; opacity: 0; transform: translateX(-6px); transition: opacity .22s ease .04s, transform .3s cubic-bezier(.2,.8,.2,1); white-space: nowrap; }
-.rail:hover .mot, .rail:focus-within .mot { opacity: 1; transform: none; }
-.rail .mot b { display: block; font-size: 14px; font-weight: 600; line-height: 1.2; }
-.rail .mot span { display: block; font-size: 12px; color: var(--muted); line-height: 1.5; }
-main { padding-left: 104px; }
+.rail { position: fixed; z-index: 10; left: 12px; top: 12px; bottom: 12px; width: 236px; display: flex; flex-direction: column; justify-content: center; gap: 2px; padding: 18px 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 26px; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 6px 20px rgba(0,0,0,.03); overflow: hidden; }
+.rail button { position: relative; display: block; width: 100%; padding: 12px 14px; border-radius: 16px; text-align: left; color: var(--ink); }
+.rail button:hover { background: var(--hover); }
+.rail button[aria-pressed="true"] { background: var(--hover); }
+.rail button[aria-pressed="true"]::before { content: ""; position: absolute; left: 2px; top: 14px; bottom: 14px; width: 3px; border-radius: 2px; background: var(--ink); }
+.rail .fait { display: block; font-family: var(--serif); font-size: 15px; line-height: 1.35; letter-spacing: -.01em; }
+.rail .fait em { font-style: normal; font-variant-numeric: tabular-nums; }
+.rail .quoi { display: block; margin-top: 3px; font-size: 11px; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
+main { padding-left: 264px; }
 .tabs { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 16px; }
 .tabs button { padding: 6px 14px; border-radius: 999px; color: var(--muted); }
 .tabs button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
@@ -97,11 +93,11 @@ td button:hover { color: var(--c); }
 .pistes p { margin: 2px 0; }
 .pistes button { color: var(--c); padding: 0; }
 @media (max-width: 760px) {
-  .rail, .rail:hover, .rail:focus-within { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; height: 66px; flex-direction: row; justify-content: space-around; padding: 0 6px; border-radius: 20px; }
-  .rail button { width: auto; height: 100%; padding: 0 12px; justify-content: center; }
+  .rail { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; height: 66px; flex-direction: row; justify-content: space-around; padding: 0 6px; border-radius: 20px; }
+  .rail button { width: auto; padding: 0 14px; display: grid; place-items: center; }
   .rail button::before { display: none; }
-  .rail .chiffre { width: auto; font-size: 22px; }
-  .rail .mot { display: none; }
+  .rail .fait { display: none; }
+  .rail .quoi { margin: 0; font-size: 11px; }
   main { padding-left: 10px; padding-right: 10px; padding-bottom: 94px; }
 }
 @media (max-width: 900px) { .arbre { grid-template-columns: minmax(0, 1fr); } .vue { height: 55vh; min-height: 0; } .fiche { position: static; } .parcours { grid-template-columns: minmax(0, 1fr); } .parcours .carte-geo, .carte-geo { position: static; height: 45vh; min-height: 0; } }
@@ -126,7 +122,7 @@ td button:hover { color: var(--c); }
 </style>
 </head>
 <body>
-<nav class="rail" aria-label="Vues"><button data-vue="arbre" aria-label="Arbre"><span class="chiffre" data-compte="arbre">·</span><span class="mot"><b>Arbre</b><span>Qui descend de qui</span></span></button><button data-vue="personnes" aria-label="Personnes"><span class="chiffre" data-compte="personnes">·</span><span class="mot"><b>Personnes</b><span>Tout le monde, par ordre</span></span></button><button data-vue="lieux" aria-label="Carte"><span class="chiffre" data-compte="lieux">·</span><span class="mot"><b>Carte</b><span>Où ils ont vécu</span></span></button><button data-vue="parcours" aria-label="Soldats"><span class="chiffre" data-compte="parcours">·</span><span class="mot"><b>Soldats</b><span>Ceux qui sont partis</span></span></button><button data-vue="actes" aria-label="Actes"><span class="chiffre" data-compte="actes">·</span><span class="mot"><b>Actes</b><span>Ce qu'on a lu de nos yeux</span></span></button><button data-vue="pistes" aria-label="À trouver"><span class="chiffre" data-compte="pistes">·</span><span class="mot"><b>À trouver</b><span>Ce qu'on ne sait pas encore</span></span></button></nav>
+<nav class="rail" aria-label="Vues"><button data-vue="arbre" aria-label="Arbre"><span class="fait" data-fait="arbre">…</span><span class="quoi">Arbre</span></button><button data-vue="personnes" aria-label="Personnes"><span class="fait" data-fait="personnes">…</span><span class="quoi">Personnes</span></button><button data-vue="lieux" aria-label="Carte"><span class="fait" data-fait="lieux">…</span><span class="quoi">Carte</span></button><button data-vue="parcours" aria-label="Soldats"><span class="fait" data-fait="parcours">…</span><span class="quoi">Soldats</span></button><button data-vue="actes" aria-label="Actes"><span class="fait" data-fait="actes">…</span><span class="quoi">Actes</span></button><button data-vue="pistes" aria-label="À trouver"><span class="fait" data-fait="pistes">…</span><span class="quoi">À trouver</span></button></nav>
 <main>
   <header><h1 id="titre">Généalogie</h1>
     
@@ -403,13 +399,17 @@ fetch(fichier ? `arbre-${encodeURIComponent(fichier)}.json` : "arbre.json").then
   document.querySelector('[data-vue="actes"]').hidden = !actes.length;
   $("actes").innerHTML = actes.map((a) => `<li><p class="lien">${esc(a.date)} · ${esc(a.commune)}</p><h2>${esc(a.titre)}</h2><p>${esc(a.dit)}</p><p><a href="${esc(a.lien)}" target="_blank" rel="noreferrer">Voir aux archives du Morbihan</a></p>${a.fichier ? `<img src="${esc(a.fichier)}" alt="${esc(a.titre)}" loading="lazy" onerror="this.remove()">` : ""}</li>`).join("");
   $("pistes").innerHTML = data.pistes.map((x) => `<li><h2>${esc(x.titre)}</h2><p>${esc(x.texte)}</p><button data-aller="${x.sosa}">Voir ${esc(nomComplet(gens.get(x.sosa)))} dans l'arbre</button></li>`).join("");
-  const compte = (k, n) => { const e = document.querySelector(`[data-compte="${k}"]`); if (e) e.textContent = n; };
-  compte("arbre", new Set([...gens.values()].map((p) => generation(p.sosa))).size);
-  compte("personnes", gens.size);
-  compte("lieux", Object.keys(lieux).length);
-  compte("parcours", parcours.length);
-  compte("actes", actes.length);
-  compte("pistes", data.pistes.length);
+  const fait = (k, html) => { const e = document.querySelector(`[data-fait="${k}"]`); if (e) e.innerHTML = html; };
+  const gen = Math.max(...[...gens.keys()].map(generation)) + 1;
+  const metiers = [...gens.values()].map((p) => p.metier).filter(Boolean);
+  const top = Object.entries(metiers.reduce((a, m) => ((a[m] = (a[m] || 0) + 1), a), {})).sort((a, b) => b[1] - a[1])[0];
+  const vieux = [...gens.values()].filter((p) => p.deces && annee(p.naissance)).map((p) => [p, annee(p.deces) - annee(p.naissance)]).sort((a, b) => b[1] - a[1])[0];
+  fait("arbre", vieux && vieux[1] > 0 ? `${vieux[0].prenoms} a vécu <em>${vieux[1]}</em> ans` : `<em>${gen}</em> générations`);
+  fait("personnes", top ? `<em>${top[1]}</em> ${top[0].toLowerCase()}s sur <em>${gens.size}</em>` : `<em>${gens.size}</em> noms`);
+  fait("lieux", `Toute la famille tient dans <em>${Object.keys(lieux).length}</em> communes`);
+  fait("parcours", `<em>${parcours.length}</em> sont partis à la guerre`);
+  fait("actes", `<em>${actes.length}</em> actes lus à la main`);
+  fait("pistes", `<em>${data.pistes.length}</em> questions sans réponse`);
   lister();
   montrer("arbre");
   depart();
