@@ -661,7 +661,7 @@
       "nom": "Le Cloirec",
       "preuve": "acte",
       "bref": "Morte en 1822",
-      "description": "Née à Bignan. Elle épouse Joseph Morvan le 24 janvier 1804, à trente ans. Elle meurt à Saint-Jean-Brévelay le 15 mars 1822, quand son fils Yves a neuf ans. Son nom s'écrit Le Clère en 1804, Le Cloirec en 1822, Cloirec en 1840 et Le Cloërec en 1869.",
+      "description": "Née au village de Treumel, à Bignan, le 14 juillet 1768. Elle épouse Joseph Morvan le 24 janvier 1804 : l'acte lui donne trente ans, elle en a trente-cinq. Elle meurt à Saint-Jean-Brévelay le 15 mars 1822, quand son fils Yves a neuf ans. Son nom s'écrit Le Clère en 1768 et en 1804, Le Cloirec en 1822, Cloirec en 1840 et Le Cloërec en 1869.",
       "sources": [
         {
           "nom": "Acte de décès d'Yves Morvan, Saint-Jean-Brévelay, 9 août 1869",
@@ -678,12 +678,17 @@
         {
           "nom": "Décès de Perrine Le Cloirec, Saint-Jean-Brévelay, 15 mars 1822",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1272a85132340c28/daogrp/0/96"
+        },
+        {
+          "nom": "Baptême de Perrine Le Clère, Bignan, 14 juillet 1768",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/67"
         }
       ],
       "deces": "15 mars 1822",
       "lieu_deces": "Saint-Jean-Brévelay",
-      "naissance": "vers 1773",
-      "lieu_naissance": "Bignan"
+      "naissance": "14 juillet 1768",
+      "lieu_naissance": "Bignan",
+      "note": "Les actes de 1804 et de 1822 la font naître vers 1772. Aucune autre Perrine, fille des mêmes parents, n'est baptisée à Bignan entre 1769 et 1775."
     },
     {
       "sosa": 134,
@@ -788,8 +793,8 @@
       "prenoms": "Julien",
       "nom": "Le Cloirec",
       "preuve": "acte",
-      "bref": "Mort avant 1804",
-      "description": "Mort avant le mariage de sa fille Perrine, en janvier 1804, où son nom est écrit Le Clère.",
+      "bref": "Il sait signer",
+      "description": "Du village de Treumel, à Bignan. Il a Julitte en 1763, Perrine en 1768, Yves en 1771 et Mathurin en 1772. Il signe à chaque baptême « jullien le clere ». Il meurt avant le mariage de Perrine, en janvier 1804.",
       "sources": [
         {
           "nom": "Mariage de Joseph Morvan et Perrine Le Clère, Bignan, 24 janvier 1804",
@@ -798,6 +803,10 @@
         {
           "nom": "Décès de Perrine Le Cloirec, Saint-Jean-Brévelay, 15 mars 1822",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1272a85132340c28/daogrp/0/96"
+        },
+        {
+          "nom": "Baptême de Perrine Le Clère, Bignan, 14 juillet 1768",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/67"
         }
       ]
     },
@@ -807,7 +816,7 @@
       "nom": "Blanchard",
       "preuve": "acte",
       "bref": "Morte avant 1822",
-      "description": "Mère de Perrine Le Cloirec. Elle s'appelle Mathurine au mariage de sa fille, en 1804, et Guillemette au décès de celle-ci, en 1822.",
+      "description": "Du village de Treumel, à Bignan. Mère de Perrine Le Cloirec. Elle s'appelle Mathurine au baptême et au mariage de sa fille, en 1768 et en 1804, et Guillemette au décès de celle-ci, en 1822.",
       "sources": [
         {
           "nom": "Mariage de Joseph Morvan et Perrine Le Clère, Bignan, 24 janvier 1804",
@@ -816,6 +825,10 @@
         {
           "nom": "Décès de Perrine Le Cloirec, Saint-Jean-Brévelay, 15 mars 1822",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1272a85132340c28/daogrp/0/96"
+        },
+        {
+          "nom": "Baptême de Perrine Le Clère, Bignan, 14 juillet 1768",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/67"
         }
       ]
     },
@@ -878,8 +891,8 @@
       "prenoms": "Mathurin",
       "nom": "Morvan",
       "preuve": "acte",
-      "bref": "Mort avant 1772",
-      "description": "Mort avant le mariage de son fils Mathurin, en novembre 1772. Son frère Louis y est présent.",
+      "bref": "Marié en 1732",
+      "description": "Il épouse Michelle Jossic à Saint-Jean-Brévelay en 1732. Ils vivent au village de Kerdavy, à Bignan. Il est encore là quand elle est enterrée, le 19 avril 1760. Il meurt avant le mariage de son fils Mathurin, en novembre 1772. Son frère Louis y est présent.",
       "sources": [
         {
           "nom": "Mariage de Mathurin Morvan et Jacquette Morice, Bignan, 27 novembre 1772",
@@ -888,6 +901,14 @@
         {
           "nom": "Baptême de Mathurin Morvan, Bignan, 12 février 1742",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/474"
+        },
+        {
+          "nom": "Table des mariages, Mariage de Mathurin Morvan et Michelle Jossic, Saint-Jean-Brévelay, 1732",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa66a33d7c4cc30a/daogrp/0/44"
+        },
+        {
+          "nom": "Sépulture de Michelle Jossic, Bignan, 19 avril 1760",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/85"
         }
       ]
     },
@@ -896,8 +917,8 @@
       "prenoms": "Michelle",
       "nom": "Jossic",
       "preuve": "acte",
-      "bref": "Morte avant 1772",
-      "description": "Morte avant le mariage de son fils Mathurin, en novembre 1772.",
+      "bref": "Mariée vers dix-sept ans",
+      "description": "Elle épouse Mathurin Morvan à Saint-Jean-Brévelay en 1732. Elle meurt au village de Kerdavy, à Bignan, le 18 avril 1760, à quarante-cinq ans environ. Son fils Mathurin en a dix-huit.",
       "sources": [
         {
           "nom": "Mariage de Mathurin Morvan et Jacquette Morice, Bignan, 27 novembre 1772",
@@ -906,16 +927,27 @@
         {
           "nom": "Baptême de Mathurin Morvan, Bignan, 12 février 1742",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/474"
+        },
+        {
+          "nom": "Table des mariages, Mariage de Mathurin Morvan et Michelle Jossic, Saint-Jean-Brévelay, 1732",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa66a33d7c4cc30a/daogrp/0/44"
+        },
+        {
+          "nom": "Sépulture de Michelle Jossic, Bignan, 19 avril 1760",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/85"
         }
-      ]
+      ],
+      "naissance": "vers 1715",
+      "deces": "18 avril 1760",
+      "lieu_deces": "Bignan"
     },
     {
       "sosa": 530,
       "prenoms": "Guillaume",
       "nom": "Morice",
       "preuve": "acte",
-      "bref": "Veuf, il se remarie en 1748",
-      "description": "Du village de Kercado, à Bignan. Veuf, il épouse Perrine Guillo, veuve elle aussi, le 23 février 1748. Il a Jacquette en 1752 et Marguerite en 1754. Il signe « g morice » en 1748, en 1752 et en 1772, alors que personne ne sait signer autour de lui. Il est deux fois dans l'arbre, par ses deux filles.",
+      "bref": "Marié trois fois",
+      "description": "Du village de Kercado, à Bignan. Veuf, il épouse Perrine Guillo, veuve elle aussi, le 23 février 1748. Il a Jacquette en 1752 et Marguerite en 1754. Perrine meurt en 1760. Le 14 février 1763, il épouse Françoise Pédrono, qui est mineure. Il signe « g morice » dans tous ces actes. Il est deux fois dans l'arbre, par ses deux filles.",
       "sources": [
         {
           "nom": "Mariage de Mathurin Morvan et Jacquette Morice, Bignan, 27 novembre 1772",
@@ -932,6 +964,14 @@
         {
           "nom": "Baptême de Marguerite Morice, Bignan, 3 novembre 1754",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/711"
+        },
+        {
+          "nom": "Sépulture de Perrine Guillo, Bignan, 1er octobre 1760",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/88"
+        },
+        {
+          "nom": "Mariage de Guillaume Morice et Françoise Pédrono, Bignan, 14 février 1763",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/129"
         }
       ]
     },
@@ -941,7 +981,7 @@
       "nom": "Guillo",
       "preuve": "acte",
       "bref": "Veuve, elle se remarie en 1748",
-      "description": "Veuve, elle épouse Guillaume Morice à Bignan le 23 février 1748. Elle a Jacquette en 1752 et Marguerite en 1754. Elle est morte avant le mariage de Jacquette, en novembre 1772. Elle est deux fois dans l'arbre, par ses deux filles.",
+      "description": "Veuve, elle épouse Guillaume Morice à Bignan le 23 février 1748. Elle a Jacquette en 1752 et Marguerite en 1754. Elle meurt au village de Kercado le 30 septembre 1760, quand ses filles ont huit et cinq ans. Elle est deux fois dans l'arbre, par ses deux filles.",
       "sources": [
         {
           "nom": "Mariage de Mathurin Morvan et Jacquette Morice, Bignan, 27 novembre 1772",
@@ -958,8 +998,14 @@
         {
           "nom": "Baptême de Marguerite Morice, Bignan, 3 novembre 1754",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/711"
+        },
+        {
+          "nom": "Sépulture de Perrine Guillo, Bignan, 1er octobre 1760",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/88"
         }
-      ]
+      ],
+      "deces": "30 septembre 1760",
+      "lieu_deces": "Bignan"
     },
     {
       "sosa": 536,
@@ -987,7 +1033,7 @@
       "nom": "Le Brazidec",
       "preuve": "recoupe",
       "bref": "Mariée avec un cousin",
-      "description": "Elle épouse Jean Jéhanno, un cousin éloigné, à Bignan le 26 février 1740. Elle a Joseph sept ans plus tard, à Kerichin.",
+      "description": "Née au village de la Ferrière, à Bignan, le 7 février 1705. Elle épouse Jean Jéhanno, un cousin éloigné, le 26 février 1740, à trente-cinq ans. Elle a Joseph à quarante-deux ans, au village de Kerichin.",
       "sources": [
         {
           "nom": "Mariage de Jean Jéhanno et Jacquette Le Brazidec, Bignan, 26 février 1740",
@@ -996,17 +1042,23 @@
         {
           "nom": "Baptême de Joseph Jéhanno, Bignan, 13 février 1747",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/568"
+        },
+        {
+          "nom": "Baptême de Jacquette Le Brazidec, Bignan, 7 février 1705",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2ff71e7c8/daogrp/0/4"
         }
       ],
-      "note": "Un autre Joseph Jéhanno est baptisé à Bignan en 1753, fils de Pierre et de Julienne Cayo, au village de Kermoisan. Celui de 1747 est retenu parce qu'il est né à Kerichin, où Joseph vit en 1772."
+      "note": "Un autre Joseph Jéhanno est baptisé à Bignan en 1753, fils de Pierre et de Julienne Cayo, au village de Kermoisan. Celui de 1747 est retenu parce qu'il est né à Kerichin, où Joseph vit en 1772.",
+      "naissance": "7 février 1705",
+      "lieu_naissance": "Bignan"
     },
     {
       "sosa": 538,
       "prenoms": "Guillaume",
       "nom": "Morice",
       "preuve": "acte",
-      "bref": "Le même que le père de Jacquette",
-      "description": "C'est le même homme que le père de Jacquette : il est deux fois dans l'arbre, par ses deux filles. Présent au mariage de Marguerite, en 1769. L'acte dit ce jour-là que personne ne sait signer, mais Guillaume signe en 1748, en 1752 et en 1772.",
+      "bref": "Marié trois fois",
+      "description": "Du village de Kercado, à Bignan. Veuf, il épouse Perrine Guillo, veuve elle aussi, le 23 février 1748. Il a Jacquette en 1752 et Marguerite en 1754. Perrine meurt en 1760. Le 14 février 1763, il épouse Françoise Pédrono, qui est mineure. Il signe « g morice » dans tous ces actes. Il est deux fois dans l'arbre, par ses deux filles.",
       "sources": [
         {
           "nom": "Mariage de Joseph Jéhanno et Marguerite Morice, Bignan, 27 janvier 1769",
@@ -1023,6 +1075,14 @@
         {
           "nom": "Baptême de Marguerite Morice, Bignan, 3 novembre 1754",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/711"
+        },
+        {
+          "nom": "Sépulture de Perrine Guillo, Bignan, 1er octobre 1760",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/88"
+        },
+        {
+          "nom": "Mariage de Guillaume Morice et Françoise Pédrono, Bignan, 14 février 1763",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/129"
         }
       ]
     },
@@ -1032,7 +1092,7 @@
       "nom": "Guillo",
       "preuve": "acte",
       "bref": "La même que la mère de Jacquette",
-      "description": "C'est la même femme que la mère de Jacquette : elle est deux fois dans l'arbre, par ses deux filles. Le baptême de Marguerite, en 1754, donne son nom.",
+      "description": "Veuve, elle épouse Guillaume Morice à Bignan le 23 février 1748. Elle a Jacquette en 1752 et Marguerite en 1754. Elle meurt au village de Kercado le 30 septembre 1760, quand ses filles ont huit et cinq ans. Elle est deux fois dans l'arbre, par ses deux filles.",
       "sources": [
         {
           "nom": "Baptême de Marguerite Morice, Bignan, 3 novembre 1754",
@@ -1041,22 +1101,65 @@
         {
           "nom": "Mariage de Guillaume Morice et Perrine Guillo, Bignan, 23 février 1748",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/587"
+        },
+        {
+          "nom": "Sépulture de Perrine Guillo, Bignan, 1er octobre 1760",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/88"
         }
-      ]
+      ],
+      "deces": "30 septembre 1760",
+      "lieu_deces": "Bignan"
+    },
+    {
+      "sosa": 1072,
+      "prenoms": "Mathurin",
+      "nom": "Jéhanno",
+      "preuve": "recoupe",
+      "bref": "Laboureur, il sait signer",
+      "description": "Laboureur au village de Kerguignas, à Bignan. Il a Renée en 1706 et Alanette en 1711. Il signe leurs deux baptêmes « Mathurin Jehanno ».",
+      "sources": [
+        {
+          "nom": "Baptême de Renée Jéhanno, Bignan, 5 août 1706",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2ff71e7c8/daogrp/0/50"
+        }
+      ],
+      "metier": "Laboureur",
+      "note": "Le baptême de Jean n'est pas dans le registre de 1705 à 1715. Mathurin Jéhanno est retenu parce que sa femme porte le même nom que la mère de Jean."
     },
     {
       "sosa": 1073,
       "prenoms": "Mathurine",
-      "nom": "Le Duren",
+      "nom": "Lidurin",
       "preuve": "recoupe",
       "bref": "Présente au mariage de 1740",
-      "description": "Mère de Jean Jéhanno. Elle est là quand il se marie, en février 1740.",
+      "description": "Laboureuse au village de Kerguignas, à Bignan. En février 1740, elle est au mariage de son fils Jean, où son nom est écrit Liduren.",
       "sources": [
         {
           "nom": "Mariage de Jean Jéhanno et Jacquette Le Brazidec, Bignan, 26 février 1740",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/430"
+        },
+        {
+          "nom": "Baptême de Renée Jéhanno, Bignan, 5 août 1706",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2ff71e7c8/daogrp/0/50"
         }
-      ]
+      ],
+      "metier": "Laboureuse",
+      "note": "Le baptême de Jean n'est pas dans le registre de 1705 à 1715. Mathurin Jéhanno est retenu parce que sa femme porte le même nom que la mère de Jean."
+    },
+    {
+      "sosa": 1074,
+      "prenoms": "Louis",
+      "nom": "Le Brazidec",
+      "preuve": "recoupe",
+      "bref": "Laboureur à la Ferrière",
+      "description": "Laboureur au village de la Ferrière, à Bignan. Il a Jacquette en 1705, puis Alain en 1714. Il ne sait pas signer.",
+      "sources": [
+        {
+          "nom": "Baptême de Jacquette Le Brazidec, Bignan, 7 février 1705",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2ff71e7c8/daogrp/0/4"
+        }
+      ],
+      "metier": "Laboureur"
     },
     {
       "sosa": 1075,
@@ -1064,13 +1167,18 @@
       "nom": "Martin",
       "preuve": "recoupe",
       "bref": "Présente au mariage de 1740",
-      "description": "Mère de Jacquette Le Brazidec. Elle est là quand sa fille se marie, en février 1740.",
+      "description": "Laboureuse au village de la Ferrière, à Bignan. Elle a Jacquette en 1705. Trente-cinq ans plus tard, en février 1740, elle est au mariage de sa fille.",
       "sources": [
         {
           "nom": "Mariage de Jean Jéhanno et Jacquette Le Brazidec, Bignan, 26 février 1740",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/430"
+        },
+        {
+          "nom": "Baptême de Jacquette Le Brazidec, Bignan, 7 février 1705",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2ff71e7c8/daogrp/0/4"
         }
-      ]
+      ],
+      "metier": "Laboureuse"
     }
   ],
   "pistes": [
@@ -1118,6 +1226,21 @@
       "sosa": 132,
       "titre": "Le décès de Joseph Morvan",
       "texte": "Il est vivant en novembre 1840 et mort en août 1869. Il n'est dans aucune table des décès de Saint-Jean-Brévelay de 1833 à 1872."
+    },
+    {
+      "sosa": 528,
+      "titre": "L'acte de mariage de Mathurin Morvan et Michelle Jossic",
+      "texte": "Il est à Saint-Jean-Brévelay, au début de 1732, dans des pages qui ne sont pas en ligne. Le double du registre est aux archives de Vannes, sous la cote 4 E 222. Il donnera leurs parents."
+    },
+    {
+      "sosa": 266,
+      "titre": "Le mariage de Julien Le Clère et de Mathurine Blanchard",
+      "texte": "Avant 1763. Il n'est pas à Bignan entre 1756 et 1762. Il est sans doute dans la paroisse de Mathurine, qu'on ne connaît pas."
+    },
+    {
+      "sosa": 536,
+      "titre": "Le baptême de Jean Jéhanno",
+      "texte": "Il n'est pas à Bignan entre 1705 et 1715. Il prouverait que son père est bien Mathurin Jéhanno, de Kerguignas."
     }
   ],
   "parcours": [],
@@ -1170,10 +1293,34 @@
   ],
   "actes": [
     {
+      "date": "7 février 1705",
+      "titre": "Baptême de Jacquette Le Brazidec",
+      "commune": "Bignan",
+      "dit": "Registre de la paroisse, en bas de la page. Née le jour même de Louis Le Brazidec et de Mathurine Martin, laboureurs au village de la Ferrière. Parrain Yves Martin, marraine Guillemette Dréano. Personne ne sait signer.",
+      "fichier": "actes/1705-bapteme-jacquette-le-brazidec-bignan.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2ff71e7c8/daogrp/0/4"
+    },
+    {
+      "date": "5 août 1706",
+      "titre": "Baptême de Renée Jéhanno",
+      "commune": "Bignan",
+      "dit": "Registre de la paroisse, au milieu de la page. Née la veille de Mathurin Jéhanno et de Mathurine Lidurin (écrit Lydevin), laboureurs au village de Kerguignas. C'est une sœur de Jean Jéhanno. Le parrain est Guillaume Tanguy, procureur fiscal de Bignan. Le père signe.",
+      "fichier": "actes/1706-bapteme-renee-jehanno-bignan.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2ff71e7c8/daogrp/0/50"
+    },
+    {
+      "date": "1732",
+      "titre": "Mariage de Mathurin Morvan et Michelle Jossic (table)",
+      "commune": "Saint-Jean-Brévelay",
+      "dit": "Table des mariages de 1660 à 1792, page 41, colonne de gauche. L'acte n'est pas en ligne : les premières pages du registre de 1732, avant le 14 février, n'ont pas été photographiées.",
+      "fichier": "actes/1732-table-mariage-morvan-jossic-saint-jean-brevelay.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa66a33d7c4cc30a/daogrp/0/44"
+    },
+    {
       "date": "26 février 1740",
       "titre": "Mariage de Jean Jéhanno et Jacquette Le Brazidec",
       "commune": "Bignan",
-      "dit": "Registre de la paroisse, en haut de la page de droite. Tous les deux ont plus de vingt-cinq ans et sont de Bignan. Ils sont parents au quatrième degré : il leur faut une dispense, datée du 1er février. Présents : Mathurine Le Duren, mère du marié, Mathurine Martin, mère de la mariée, Julien Jégat et Guillaume Le Bouvier. L'acte dit que personne ne sait signer.",
+      "dit": "Registre de la paroisse, en haut de la page de droite. Tous les deux ont plus de vingt-cinq ans et sont de Bignan. Ils sont parents au quatrième degré : il leur faut une dispense, datée du 1er février. Présents : Mathurine Lidurin (écrit Liduren), mère du marié, Mathurine Martin, mère de la mariée, Julien Jégat et Guillaume Le Bouvier. L'acte dit que personne ne sait signer.",
       "fichier": "actes/1740-mariage-jean-jehanno-jacquette-le-brazidec-bignan.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/430"
     },
@@ -1216,6 +1363,38 @@
       "dit": "Registre de la paroisse, en bas de la page de gauche. Née le jour même de Guillaume Morice et de Perrine Guillo, du village de Kercado. Parrain Mathurin Olivo, de Saint-Allouestre, marraine Marguerite Pedrono. Ils ne savent pas signer.",
       "fichier": "actes/1754-bapteme-marguerite-morice-bignan.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/711"
+    },
+    {
+      "date": "19 avril 1760",
+      "titre": "Sépulture de Michelle Jossic",
+      "commune": "Bignan",
+      "dit": "Registre de la paroisse, au milieu de la page de droite. Morte la veille au village de Kerdavy, âgée d'environ quarante-cinq ans. Son mari, Mathurin Morvan, est là.",
+      "fichier": "actes/1760-sepulture-michelle-jossic-bignan.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/85"
+    },
+    {
+      "date": "1er octobre 1760",
+      "titre": "Sépulture de Perrine Guillo",
+      "commune": "Bignan",
+      "dit": "Registre de la paroisse, en bas de la page de gauche. Morte la veille au village de Kercado, âgée de quarante-cinq à quarante-neuf ans : le chiffre se lit mal. Son mari, Guillaume Morice, est là et signe.",
+      "fichier": "actes/1760-sepulture-perrine-guillo-bignan.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/88"
+    },
+    {
+      "date": "14 février 1763",
+      "titre": "Mariage de Guillaume Morice et Françoise Pédrono",
+      "commune": "Bignan",
+      "dit": "Registre de la paroisse, en bas de la page de gauche. Veuf de Perrine Guillo, il épouse Françoise Pédrono, mineure, de Saint-Allouestre. Il signe.",
+      "fichier": "actes/1763-mariage-guillaume-morice-francoise-pedrono-bignan.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/129"
+    },
+    {
+      "date": "14 juillet 1768",
+      "titre": "Baptême de Perrine Le Clère",
+      "commune": "Bignan",
+      "dit": "Registre de la paroisse, page de gauche. Née le jour même de Julien Le Clère et de Mathurine Blanchard, du village de Treumel. Parrain Charles Le Galle, marraine Perrine Picaud. Le père signe.",
+      "fichier": "actes/1768-bapteme-perrine-le-clere-bignan.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/67"
     },
     {
       "date": "27 janvier 1769",
@@ -1406,6 +1585,16 @@
           "texte": "Baptisée le 3 novembre 1754, elle épouse Joseph Jéhanno le 27 janvier 1769. Son fils Mathurin naît quand elle a dix-sept ans."
         },
         {
+          "sosa": 530,
+          "titre": "Guillaume Morice, deux fois veuf, épouse une mineure en 1763",
+          "texte": "Perrine Guillo, sa deuxième femme, meurt en septembre 1760. En février 1763, il épouse Françoise Pédrono, de Saint-Allouestre. Elle a moins de vingt-cinq ans : c'est l'âge de la majorité à l'époque."
+        },
+        {
+          "sosa": 529,
+          "titre": "Michelle Jossic se marie vers dix-sept ans, en 1732",
+          "texte": "Elle épouse Mathurin Morvan à Saint-Jean-Brévelay. L'âge vient de son acte de sépulture : environ quarante-cinq ans en 1760."
+        },
+        {
           "sosa": 536,
           "titre": "Jean Jéhanno et Jacquette Le Brazidec, cousins, demandent une dispense à l'Église en 1740",
           "texte": "Ils sont parents au quatrième degré : ils ont en commun un couple d'arrière-arrière-grands-parents. L'évêché signe la dispense le 1er février, ils se marient le 26."
@@ -1418,7 +1607,7 @@
         {
           "sosa": 132,
           "titre": "Joseph Morvan est déjà veuf à vingt-huit ans quand il se remarie, en 1804",
-          "texte": "Sa première femme s'appelait Mathurine Père. Il épouse Perrine Le Cloirec, deux ans de plus que lui, et la perd en 1822."
+          "texte": "Sa première femme s'appelait Mathurine Père. Il épouse Perrine Le Cloirec, sept ans de plus que lui, et la perd en 1822."
         },
         {
           "sosa": 21,
@@ -1461,6 +1650,11 @@
           "texte": "Il porte Mathurin au baptême le 12 février 1742. Trente ans plus tard, les parents du marié sont morts, et l'acte cite Louis Le Callonec parmi ses oncles."
         },
         {
+          "sosa": 537,
+          "titre": "Jacquette Le Brazidec a son fils Joseph à quarante-deux ans, en 1747",
+          "texte": "Elle est née le 7 février 1705 et s'est mariée à trente-cinq ans. Joseph Jéhanno naît le 13 février 1747."
+        },
+        {
           "sosa": 33,
           "titre": "Marie Morvan naît vers minuit en 1843, son père la déclare dès le matin",
           "texte": "Marie Morvan est née le 16 décembre 1843 « vers minuit ». À neuf heures et demie le lendemain matin, son père était déjà à la mairie."
@@ -1494,6 +1688,11 @@
           "sosa": 530,
           "titre": "Guillaume Morice signe « g morice » pendant vingt-quatre ans",
           "texte": "La même signature est au bas de son mariage en 1748, du baptême de Jacquette en 1752 et du mariage de celle-ci en 1772. C'est elle qui prouve que c'est le même homme."
+        },
+        {
+          "sosa": 1072,
+          "titre": "Chez les Jéhanno, on signe déjà en 1706",
+          "texte": "Mathurin Jéhanno, laboureur à Kerguignas, signe les baptêmes de ses filles en 1706 et en 1711. Son fils Jean signe en 1747, son arrière-petit-fils Mathurin en 1805."
         },
         {
           "sosa": 16,
@@ -1536,6 +1735,11 @@
       "section": "Les décès",
       "faits": [
         {
+          "sosa": 529,
+          "titre": "Michelle Jossic et Perrine Guillo meurent la même année, en 1760",
+          "texte": "Michelle Jossic en avril, Perrine Guillo en septembre. Douze ans plus tard, le fils de l'une, Mathurin Morvan, épouse la fille de l'autre, Jacquette Morice."
+        },
+        {
           "sosa": 134,
           "titre": "Mathurin Jéhanno meurt à trois heures du matin chez un autre, en 1829",
           "texte": "Journalier de Bignan, il meurt au bourg de Cruguel, chez le cultivateur Gabriel Louis Trévidy. C'est Trévidy qui va déclarer le décès."
@@ -1569,6 +1773,11 @@
           "sosa": 267,
           "titre": "La mère de Perrine Le Cloirec change de prénom",
           "texte": "Mathurine Blanchard au mariage de sa fille en 1804, Guillemette Blanchard à son décès en 1822."
+        },
+        {
+          "sosa": 133,
+          "titre": "Perrine Le Cloirec perd cinq ans le jour de son mariage, en 1804",
+          "texte": "L'acte lui donne trente ans. Elle est baptisée le 14 juillet 1768 : elle en a trente-cinq, et son mari vingt-huit."
         }
       ]
     }
