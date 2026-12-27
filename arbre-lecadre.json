@@ -741,7 +741,7 @@
       "nom": "Morvan",
       "preuve": "acte",
       "bref": "Marié en 1772",
-      "description": "Ses deux parents sont morts quand il épouse Jacquette Morice, à Bignan, le 27 novembre 1772. Il est encore là en janvier 1804, à plus de soixante ans, pour le mariage de son fils Joseph.",
+      "description": "Né à Bignan le 12 février 1742. Son parrain, Louis Le Callonec, est là trente ans plus tard pour son mariage avec Jacquette Morice, le 27 novembre 1772. Ses deux parents sont déjà morts. Il est encore présent en janvier 1804, à soixante et un ans, pour le mariage de son fils Joseph.",
       "sources": [
         {
           "nom": "Mariage de Mathurin Morvan et Jacquette Morice, Bignan, 27 novembre 1772",
@@ -750,8 +750,14 @@
         {
           "nom": "Mariage de Joseph Morvan et Perrine Le Clère, Bignan, 24 janvier 1804",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a24f7569de/daogrp/0/330"
+        },
+        {
+          "nom": "Baptême de Mathurin Morvan, Bignan, 12 février 1742",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/474"
         }
-      ]
+      ],
+      "naissance": "12 février 1742",
+      "lieu_naissance": "Bignan"
     },
     {
       "sosa": 265,
@@ -819,7 +825,7 @@
       "nom": "Jéhanno",
       "preuve": "acte",
       "bref": "Marié sur décret de justice",
-      "description": "Il épouse Marguerite Morice à Bignan le 27 janvier 1769. Il lui a fallu un décret de justice et la présence de son curateur, Jean Le Corff : il était donc mineur, et sans doute orphelin de père.",
+      "description": "Né au village de Kerichin, à Bignan, le 13 février 1747. Il épouse Marguerite Morice le 27 janvier 1769, à vingt et un ans. Il lui a fallu un décret de justice et la présence de son curateur, Jean Le Corff : à cette époque, on est mineur jusqu'à vingt-cinq ans. Son fils Mathurin naît à Kerichin lui aussi.",
       "sources": [
         {
           "nom": "Mariage de Joseph Jéhanno et Marguerite Morice, Bignan, 27 janvier 1769",
@@ -828,8 +834,15 @@
         {
           "nom": "Baptême de Mathurin Jéhanno, Bignan, 6 mars 1772",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/150"
+        },
+        {
+          "nom": "Baptême de Joseph Jéhanno, Bignan, 13 février 1747",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/568"
         }
-      ]
+      ],
+      "naissance": "13 février 1747",
+      "lieu_naissance": "Bignan",
+      "note": "Un autre Joseph Jéhanno est baptisé à Bignan en 1753, fils de Pierre et de Julienne Cayo, au village de Kermoisan. Celui de 1747 est retenu parce qu'il est né à Kerichin, où Joseph vit en 1772."
     },
     {
       "sosa": 269,
@@ -871,6 +884,10 @@
         {
           "nom": "Mariage de Mathurin Morvan et Jacquette Morice, Bignan, 27 novembre 1772",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/157"
+        },
+        {
+          "nom": "Baptême de Mathurin Morvan, Bignan, 12 février 1742",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/474"
         }
       ]
     },
@@ -885,6 +902,10 @@
         {
           "nom": "Mariage de Mathurin Morvan et Jacquette Morice, Bignan, 27 novembre 1772",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/157"
+        },
+        {
+          "nom": "Baptême de Mathurin Morvan, Bignan, 12 février 1742",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/474"
         }
       ]
     },
@@ -941,6 +962,45 @@
       ]
     },
     {
+      "sosa": 536,
+      "prenoms": "Jean",
+      "nom": "Jéhanno",
+      "preuve": "recoupe",
+      "bref": "Marié avec une cousine",
+      "description": "Laboureur au village de Kerichin. Il épouse Jacquette Le Brazidec, une cousine éloignée, à Bignan le 26 février 1740. Il signe « jan jehano » au baptême de son fils Joseph, en 1747.",
+      "sources": [
+        {
+          "nom": "Mariage de Jean Jéhanno et Jacquette Le Brazidec, Bignan, 26 février 1740",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/430"
+        },
+        {
+          "nom": "Baptême de Joseph Jéhanno, Bignan, 13 février 1747",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/568"
+        }
+      ],
+      "metier": "Laboureur",
+      "note": "Un autre Joseph Jéhanno est baptisé à Bignan en 1753, fils de Pierre et de Julienne Cayo, au village de Kermoisan. Celui de 1747 est retenu parce qu'il est né à Kerichin, où Joseph vit en 1772."
+    },
+    {
+      "sosa": 537,
+      "prenoms": "Jacquette",
+      "nom": "Le Brazidec",
+      "preuve": "recoupe",
+      "bref": "Mariée avec un cousin",
+      "description": "Elle épouse Jean Jéhanno, un cousin éloigné, à Bignan le 26 février 1740. Elle a Joseph sept ans plus tard, à Kerichin.",
+      "sources": [
+        {
+          "nom": "Mariage de Jean Jéhanno et Jacquette Le Brazidec, Bignan, 26 février 1740",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/430"
+        },
+        {
+          "nom": "Baptême de Joseph Jéhanno, Bignan, 13 février 1747",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/568"
+        }
+      ],
+      "note": "Un autre Joseph Jéhanno est baptisé à Bignan en 1753, fils de Pierre et de Julienne Cayo, au village de Kermoisan. Celui de 1747 est retenu parce qu'il est né à Kerichin, où Joseph vit en 1772."
+    },
+    {
       "sosa": 538,
       "prenoms": "Guillaume",
       "nom": "Morice",
@@ -983,6 +1043,34 @@
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/587"
         }
       ]
+    },
+    {
+      "sosa": 1073,
+      "prenoms": "Mathurine",
+      "nom": "Le Duren",
+      "preuve": "recoupe",
+      "bref": "Présente au mariage de 1740",
+      "description": "Mère de Jean Jéhanno. Elle est là quand il se marie, en février 1740.",
+      "sources": [
+        {
+          "nom": "Mariage de Jean Jéhanno et Jacquette Le Brazidec, Bignan, 26 février 1740",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/430"
+        }
+      ]
+    },
+    {
+      "sosa": 1075,
+      "prenoms": "Mathurine",
+      "nom": "Martin",
+      "preuve": "recoupe",
+      "bref": "Présente au mariage de 1740",
+      "description": "Mère de Jacquette Le Brazidec. Elle est là quand sa fille se marie, en février 1740.",
+      "sources": [
+        {
+          "nom": "Mariage de Jean Jéhanno et Jacquette Le Brazidec, Bignan, 26 février 1740",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/430"
+        }
+      ]
     }
   ],
   "pistes": [
@@ -1018,8 +1106,8 @@
     },
     {
       "sosa": 268,
-      "titre": "Les parents de Joseph Jéhanno",
-      "texte": "Le décret de justice de décembre 1768, de la juridiction de la Haye Kerdaniel, doit nommer son père. Son baptême est à chercher à Bignan après 1743."
+      "titre": "Prouver que Joseph Jéhanno est bien celui de Kerichin",
+      "texte": "Deux Joseph Jéhanno sont baptisés à Bignan, en 1747 et en 1753. La mort de Jean Jéhanno avant décembre 1768, ou le décret de justice de la Haye Kerdaniel, trancherait."
     },
     {
       "sosa": 135,
@@ -1081,6 +1169,30 @@
     "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755f242b/daogrp/0/77"
   ],
   "actes": [
+    {
+      "date": "26 février 1740",
+      "titre": "Mariage de Jean Jéhanno et Jacquette Le Brazidec",
+      "commune": "Bignan",
+      "dit": "Registre de la paroisse, en haut de la page de droite. Tous les deux ont plus de vingt-cinq ans et sont de Bignan. Ils sont parents au quatrième degré : il leur faut une dispense, datée du 1er février. Présents : Mathurine Le Duren, mère du marié, Mathurine Martin, mère de la mariée, Julien Jégat et Guillaume Le Bouvier. L'acte dit que personne ne sait signer.",
+      "fichier": "actes/1740-mariage-jean-jehanno-jacquette-le-brazidec-bignan.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/430"
+    },
+    {
+      "date": "12 février 1742",
+      "titre": "Baptême de Mathurin Morvan",
+      "commune": "Bignan",
+      "dit": "Registre de la paroisse, en bas de la page de droite. Né le jour même de Mathurin Morvan et de Michelle Jossic. Parrain Louis Le Callonec, de Saint-Jean-Brévelay, marraine Anne Morvan. Ils ne savent pas signer.",
+      "fichier": "actes/1742-bapteme-mathurin-morvan-bignan.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/474"
+    },
+    {
+      "date": "13 février 1747",
+      "titre": "Baptême de Joseph Jéhanno",
+      "commune": "Bignan",
+      "dit": "Registre de la paroisse, en haut de la page de droite. Né le jour même de Jean Jéhanno et de Jacquette Le Brazidec, laboureurs au village de Kerichin. Parrain Joseph Bohelay, marraine Françoise Bohelay, tous de Kerichin. Le père et le parrain signent.",
+      "fichier": "actes/1747-bapteme-joseph-jehanno-bignan.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/568"
+    },
     {
       "date": "23 février 1748",
       "titre": "Mariage de Guillaume Morice et Perrine Guillo",
@@ -1294,9 +1406,14 @@
           "texte": "Baptisée le 3 novembre 1754, elle épouse Joseph Jéhanno le 27 janvier 1769. Son fils Mathurin naît quand elle a dix-sept ans."
         },
         {
+          "sosa": 536,
+          "titre": "Jean Jéhanno et Jacquette Le Brazidec, cousins, demandent une dispense à l'Église en 1740",
+          "texte": "Ils sont parents au quatrième degré : ils ont en commun un couple d'arrière-arrière-grands-parents. L'évêché signe la dispense le 1er février, ils se marient le 26."
+        },
+        {
           "sosa": 268,
           "titre": "Joseph Jéhanno a besoin d'un juge pour se marier, en 1769",
-          "texte": "Il est mineur. Le curé attend le décret de la juridiction de la Haye Kerdaniel, et son curateur vient au mariage."
+          "texte": "Il a vingt et un ans, et on est mineur jusqu'à vingt-cinq. Le curé attend le décret de la juridiction de la Haye Kerdaniel, et son curateur vient au mariage."
         },
         {
           "sosa": 132,
@@ -1338,6 +1455,11 @@
     {
       "section": "Les naissances",
       "faits": [
+        {
+          "sosa": 264,
+          "titre": "Louis Le Callonec, parrain de Mathurin Morvan en 1742, est encore là à son mariage en 1772",
+          "texte": "Il porte Mathurin au baptême le 12 février 1742. Trente ans plus tard, les parents du marié sont morts, et l'acte cite Louis Le Callonec parmi ses oncles."
+        },
         {
           "sosa": 33,
           "titre": "Marie Morvan naît vers minuit en 1843, son père la déclare dès le matin",
