@@ -20,15 +20,14 @@ header a { color: var(--muted); text-decoration: none; }
 h1 { margin: 0; font-size: 1.6rem; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; text-align: left; }
 :focus-visible { outline: 2px solid var(--c); outline-offset: 2px; }
-.rail { position: fixed; z-index: 10; left: 12px; top: 12px; bottom: 12px; width: 236px; display: flex; flex-direction: column; justify-content: center; gap: 2px; padding: 18px 12px; background: var(--bg); border: 1px solid var(--line); border-radius: 26px; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 6px 20px rgba(0,0,0,.03); overflow: hidden; }
-.rail button { position: relative; display: block; width: 100%; padding: 12px 14px; border-radius: 16px; text-align: left; color: var(--ink); }
-.rail button:hover { background: var(--hover); }
-.rail button[aria-pressed="true"] { background: var(--hover); }
-.rail button[aria-pressed="true"]::before { content: ""; position: absolute; left: 2px; top: 14px; bottom: 14px; width: 3px; border-radius: 2px; background: var(--ink); }
-.rail .fait { display: block; font-family: var(--serif); font-size: 15px; line-height: 1.35; letter-spacing: -.01em; }
-.rail .fait em { font-style: normal; font-variant-numeric: tabular-nums; }
-.rail .quoi { display: block; margin-top: 3px; font-size: 11px; letter-spacing: .07em; text-transform: uppercase; color: var(--muted); }
-main { padding-left: 264px; }
+.rail { position: fixed; z-index: 10; left: 12px; top: 12px; bottom: 12px; width: 76px; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 18px 0; background: var(--bg); border: 1px solid var(--line); border-radius: 26px; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 6px 20px rgba(0,0,0,.03); }
+.rail button { position: relative; width: 46px; height: 46px; display: grid; place-items: center; border-radius: 14px; color: var(--muted); }
+.rail button:hover { background: var(--hover); color: var(--ink); }
+.rail button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.rail svg { width: 22px; height: 22px; }
+.rail .tip { display: none; position: absolute; left: calc(100% + 12px); top: 50%; transform: translateY(-50%); white-space: nowrap; background: var(--ink); color: var(--bg); font-size: 13px; font-weight: 500; padding: 6px 10px; border-radius: 10px; box-shadow: 0 4px 14px rgba(0,0,0,.15); pointer-events: none; }
+.rail button:hover .tip { display: block; }
+main { padding-left: 104px; }
 .tabs { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 16px; }
 .tabs button { padding: 6px 14px; border-radius: 999px; color: var(--muted); }
 .tabs button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
@@ -92,12 +91,14 @@ td button:hover { color: var(--c); }
 .pistes h2 { margin: 0; font-size: 1.05rem; }
 .pistes p { margin: 2px 0; }
 .pistes button { color: var(--c); padding: 0; }
+.faits { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 16px; }
+.faits li { display: flex; flex-direction: column; gap: 8px; padding: 18px; border: 1px solid var(--line); border-radius: 14px; }
+.faits h2 { margin: 0; font-size: 1.15rem; line-height: 1.25; }
+.faits p { margin: 0; }
+.faits button { margin-top: auto; align-self: flex-start; color: var(--c); padding: 0; text-align: left; }
 @media (max-width: 760px) {
-  .rail { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; height: 66px; flex-direction: row; justify-content: space-around; padding: 0 6px; border-radius: 20px; }
-  .rail button { width: auto; padding: 0 14px; display: grid; place-items: center; }
-  .rail button::before { display: none; }
-  .rail .fait { display: none; }
-  .rail .quoi { margin: 0; font-size: 11px; }
+  .rail { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; height: 62px; flex-direction: row; justify-content: space-around; padding: 0 6px; border-radius: 20px; }
+  .rail .tip { display: none !important; }
   main { padding-left: 10px; padding-right: 10px; padding-bottom: 94px; }
 }
 @media (max-width: 900px) { .arbre { grid-template-columns: minmax(0, 1fr); } .vue { height: 55vh; min-height: 0; } .fiche { position: static; } .parcours { grid-template-columns: minmax(0, 1fr); } .parcours .carte-geo, .carte-geo { position: static; height: 45vh; min-height: 0; } }
@@ -122,7 +123,7 @@ td button:hover { color: var(--c); }
 </style>
 </head>
 <body>
-<nav class="rail" aria-label="Vues"><button data-vue="arbre" aria-label="Arbre"><span class="fait" data-fait="arbre">…</span><span class="quoi">Arbre</span></button><button data-vue="personnes" aria-label="Personnes"><span class="fait" data-fait="personnes">…</span><span class="quoi">Personnes</span></button><button data-vue="lieux" aria-label="Carte"><span class="fait" data-fait="lieux">…</span><span class="quoi">Carte</span></button><button data-vue="parcours" aria-label="Soldats"><span class="fait" data-fait="parcours">…</span><span class="quoi">Soldats</span></button><button data-vue="actes" aria-label="Actes"><span class="fait" data-fait="actes">…</span><span class="quoi">Actes</span></button><button data-vue="pistes" aria-label="À trouver"><span class="fait" data-fait="pistes">…</span><span class="quoi">À trouver</span></button></nav>
+<nav class="rail" aria-label="Vues"><button data-vue="arbre" aria-label="Arbre" title="Arbre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-5M6 16h12M6 16v-3M18 16v-3M3 8h6M15 8h6M3 8V5M9 8V5M15 8V5M21 8V5M6 13V8M18 13V8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">Arbre</span></button><button data-vue="personnes" aria-label="Personnes" title="Personnes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">Personnes</span></button><button data-vue="lieux" aria-label="Carte" title="Carte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="tip">Carte</span></button><button data-vue="parcours" aria-label="Soldats" title="Soldats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.4-3 8.3-7 10-4-1.7-7-5.6-7-10V6l7-3Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="tip">Soldats</span></button><button data-vue="actes" aria-label="Actes" title="Actes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7V3Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14 3v4h4M10 12h6M10 16h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">Actes</span></button><button data-vue="faits" aria-label="Faits" title="Faits"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M8.5 15c-1.6-1.1-2.5-2.9-2.5-5a6 6 0 1 1 12 0c0 2.1-.9 3.9-2.5 5Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="tip">Faits</span></button><button data-vue="pistes" aria-label="À trouver" title="À trouver"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">À trouver</span></button></nav>
 <main>
   <header><h1 id="titre">Généalogie</h1>
     
@@ -142,6 +143,7 @@ td button:hover { color: var(--c); }
   <section id="v-lieux" hidden><div class="carte-geo" id="carte-lieux"></div></section>
   <section id="v-parcours" class="parcours" hidden><div><nav class="tabs" id="soldats" aria-label="Soldats"></nav><article id="recit"></article></div><div class="carte-geo" id="carte-parcours"></div></section>
   <section id="v-actes" hidden><ul class="actes" id="actes"></ul></section>
+  <section id="v-faits" hidden><ul class="faits" id="faits"></ul></section>
   <section id="v-pistes" hidden><ul class="pistes" id="pistes"></ul></section>
 </main>
 <script>
@@ -398,18 +400,10 @@ fetch(fichier ? `arbre-${encodeURIComponent(fichier)}.json` : "arbre.json").then
   const actes = data.actes || [];
   document.querySelector('[data-vue="actes"]').hidden = !actes.length;
   $("actes").innerHTML = actes.map((a) => `<li><p class="lien">${esc(a.date)} · ${esc(a.commune)}</p><h2>${esc(a.titre)}</h2><p>${esc(a.dit)}</p><p><a href="${esc(a.lien)}" target="_blank" rel="noreferrer">Voir aux archives du Morbihan</a></p>${a.fichier ? `<img src="${esc(a.fichier)}" alt="${esc(a.titre)}" loading="lazy" onerror="this.remove()">` : ""}</li>`).join("");
+  const faits = data.faits || [];
+  document.querySelector('[data-vue="faits"]').hidden = !faits.length;
+  $("faits").innerHTML = faits.map((f) => `<li><h2>${esc(f.titre)}</h2><p>${esc(f.texte)}</p><button data-aller="${f.sosa}">${esc(nomComplet(gens.get(f.sosa)))}</button></li>`).join("");
   $("pistes").innerHTML = data.pistes.map((x) => `<li><h2>${esc(x.titre)}</h2><p>${esc(x.texte)}</p><button data-aller="${x.sosa}">Voir ${esc(nomComplet(gens.get(x.sosa)))} dans l'arbre</button></li>`).join("");
-  const fait = (k, html) => { const e = document.querySelector(`[data-fait="${k}"]`); if (e) e.innerHTML = html; };
-  const gen = Math.max(...[...gens.keys()].map(generation)) + 1;
-  const metiers = [...gens.values()].map((p) => p.metier).filter(Boolean);
-  const top = Object.entries(metiers.reduce((a, m) => ((a[m] = (a[m] || 0) + 1), a), {})).sort((a, b) => b[1] - a[1])[0];
-  const vieux = [...gens.values()].filter((p) => p.deces && annee(p.naissance)).map((p) => [p, annee(p.deces) - annee(p.naissance)]).sort((a, b) => b[1] - a[1])[0];
-  fait("arbre", vieux && vieux[1] > 0 ? `${vieux[0].prenoms} a vécu <em>${vieux[1]}</em> ans` : `<em>${gen}</em> générations`);
-  fait("personnes", top ? `<em>${top[1]}</em> ${top[0].toLowerCase()}s sur <em>${gens.size}</em>` : `<em>${gens.size}</em> noms`);
-  fait("lieux", `Toute la famille tient dans <em>${Object.keys(lieux).length}</em> communes`);
-  fait("parcours", `<em>${parcours.length}</em> sont partis à la guerre`);
-  fait("actes", `<em>${actes.length}</em> actes lus à la main`);
-  fait("pistes", `<em>${data.pistes.length}</em> questions sans réponse`);
   lister();
   montrer("arbre");
   depart();

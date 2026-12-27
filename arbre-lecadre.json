@@ -99,7 +99,7 @@
         }
       ],
       "preuve": "acte",
-      "description": "Couvreur au Bois-Hervé, le seul de la lignée à n'être pas cultivateur. Il épouse Berthe Gicquel, la fille des voisins : les deux familles vivaient au même village."
+      "description": "Couvreur au Bois-Hervé, fils de cultivateurs. Il épouse Berthe Gicquel, la fille des voisins : les deux familles vivaient au même village. Il se remarie le 12 mars 1941 avec Joséphine Marie Philomène Blouin."
     },
     {
       "sosa": 9,
@@ -147,7 +147,9 @@
       ],
       "preuve": "acte",
       "lieu_naissance": "Guéhenno, Morbihan",
-      "description": "Né au village de la Ville-Sotte, à Guéhenno, le 12 août 1892. Il a quitté Guéhenno pour le Fiellenc, en Helléan, où il se marie en 1921."
+      "description": "Né au village de la Ville-Sotte, à Guéhenno, le 12 août 1892. Il a quitté Guéhenno pour le Fiellenc, en Helléan, où il se marie en 1921. Il y meurt le 8 janvier 1966, à soixante-treize ans.",
+      "deces": "8 janvier 1966",
+      "lieu_deces": "Helléan"
     },
     {
       "sosa": 11,
@@ -173,7 +175,9 @@
         }
       ],
       "preuve": "acte",
-      "description": "Née à sept heures du matin au village de Kator, à Saint-Allouestre, le 18 juin 1898. La marge de son acte de naissance porte son mariage, vingt-trois ans plus tard."
+      "description": "Née à sept heures du matin au village de Kator, à Saint-Allouestre, le 18 juin 1898. La marge de son acte de naissance porte son mariage, en 1921. Elle meurt à Helléan le 14 janvier 1961, à soixante-deux ans.",
+      "deces": "14 janvier 1961",
+      "lieu_deces": "Helléan"
     },
     {
       "sosa": 16,
@@ -295,7 +299,7 @@
       "naissance": "15 mai 1862",
       "metier": "Cultivateur",
       "lieu_naissance": "Guéhenno",
-      "description": "Cultivateur à la Ville-Éon, puis à la Ville-Sotte, à Guéhenno. Ses deux parents sont présents à son mariage, le 2 novembre 1890."
+      "description": "Cultivateur à la Ville-Éon, puis à la Ville-Sotte, à Guéhenno. Ses deux parents sont présents à son mariage, le 2 novembre 1890. Ce jour-là, il reconnaît avec Andrée leur fille Marie, née en 1883."
     },
     {
       "sosa": 21,
@@ -335,7 +339,9 @@
         }
       ],
       "lieu_naissance": "Saint-Allouestre",
-      "description": "Laboureur au village de Kator. Veuf de Louise Marie Rio, morte le 30 octobre 1886, il se remarie huit mois plus tard, le 26 juin 1887, à quarante-deux ans. Sa mère est présente et consentante."
+      "description": "Laboureur au village de Kator. Veuf de Louise Marie Rio, morte le 30 octobre 1886, il se remarie huit mois plus tard, le 26 juin 1887, à quarante-deux ans. Sa mère est présente et consentante. Il meurt à Saint-Allouestre le 4 juillet 1904.",
+      "deces": "4 juillet 1904",
+      "lieu_deces": "Saint-Allouestre"
     },
     {
       "sosa": 23,
@@ -360,7 +366,7 @@
       "prenoms": "Mathurin",
       "nom": "Le Cadre",
       "deces": "7 octobre 1879",
-      "lieu_deces": "Rivaterre-Neuve, Saint-Jean-Brévelay",
+      "lieu_deces": "Kervau Terre-Neuve, Saint-Jean-Brévelay",
       "preuve": "acte",
       "bref": "Mort quatorze ans avant le mariage de son fils",
       "note": "Nommé dans l’acte de mariage de Joseph, en 1893, qui donne la date et la commune de sa mort.",
@@ -372,13 +378,13 @@
       ],
       "naissance": "vers 1833",
       "lieu_naissance": "Guéhenno",
-      "description": "Cultivateur à Rivaterre-Neuve. Né à Guéhenno vers 1833, mort à quarante-six ans le 7 octobre 1879. Son décès est déclaré par Jean Marie Le Blanc, quarante-sept ans, voisin et beau-frère."
+      "description": "Cultivateur à Kervau Terre-Neuve. Né à Guéhenno vers 1833, mort à quarante-six ans le 7 octobre 1879. Son décès est déclaré par Jean Marie Le Blanc, quarante-sept ans, voisin et beau-frère."
     },
     {
       "sosa": 33,
       "prenoms": "Marie",
       "nom": "Morvan",
-      "naissance": "17 décembre 1843",
+      "naissance": "16 décembre 1843",
       "metier": "Cultivatrice",
       "preuve": "acte",
       "bref": "Veuve, remariée, morte au Bois-Hervé",
@@ -390,17 +396,17 @@
         },
         {
           "nom": "Acte de décès de Marie Morvan, Saint-Malo-des-Trois-Fontaines, 29 juillet 1901",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/17"
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/18"
         },
         {
           "nom": "Acte de naissance de Marie Morvan, Saint-Jean-Brévelay, 17 décembre 1843",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/19"
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/20"
         }
       ],
       "lieu_naissance": "Kervau, Saint-Jean-Brévelay",
       "deces": "29 juillet 1901",
       "lieu_deces": "le Bois-Hervé, Saint-Malo-des-Trois-Fontaines",
-      "description": "Cultivatrice. Née au village de Kervau le 17 décembre 1843, née la veille vers minuit. Veuve à trente-six ans, elle se remarie avec Joseph Choupin, cultivateur au Bois-Hervé, de vingt-quatre ans son cadet. Elle meurt au Bois-Hervé le 29 juillet 1901, chez son fils."
+      "description": "Cultivatrice. Née au village de Kervau le 16 décembre 1843, vers minuit. Veuve à trente-cinq ans, elle se remarie avec Joseph Choupin, cultivateur au Bois-Hervé, de vingt-quatre ans son cadet. Elle meurt au Bois-Hervé le 29 juillet 1901, le village de son fils Joseph."
     },
     {
       "sosa": 34,
@@ -544,24 +550,24 @@
     {
       "sosa": 66,
       "nom": "Morvan",
-      "description": "Né le 26 mai 1812 à Saint-Jean-Brévelay. Laboureur au village de Kervau, maçon à la fin de sa vie. Il épouse Françoise Jéhanno à Bignan le 22 novembre 1840, à vingt-huit ans ; son père Joseph est là et donne son consentement. Il meurt à cinquante-huit ans, le 8 août 1869, à Rivaterre-Neuve, le hameau où sa fille Marie tiendra plus tard la ferme avec Mathurin Le Cadre.",
+      "description": "Né le 26 mai 1812 à Saint-Jean-Brévelay. Laboureur au village de Kervau, maçon à la fin de sa vie. Il épouse Françoise Jéhanno à Bignan le 22 novembre 1840, à vingt-huit ans ; son père Joseph est là et donne son consentement. Il meurt à cinquante-sept ans, le 8 août 1869, à Kervau Terre-Neuve, le village où son gendre Mathurin Le Cadre meurt dix ans plus tard.",
       "preuve": "acte",
       "sources": [
         {
           "nom": "Acte de décès de Marie Morvan, Saint-Malo-des-Trois-Fontaines, 29 juillet 1901",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/17"
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/18"
         },
         {
           "nom": "Acte de naissance de Marie Morvan, Saint-Jean-Brévelay, 17 décembre 1843",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/19"
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/20"
         },
         {
           "nom": "Acte de décès d'Yves Morvan, Saint-Jean-Brévelay, 9 août 1869",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/81"
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/82"
         },
         {
           "nom": "Acte de mariage d'Yves Morvan et Françoise Jéhanno, Bignan, 22 novembre 1840",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/524"
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/525"
         }
       ],
       "naissance": "26 mai 1812",
@@ -569,30 +575,30 @@
       "prenoms": "Yves",
       "lieu_naissance": "Saint-Jean-Brévelay",
       "deces": "8 août 1869",
-      "lieu_deces": "Rivaterre-Neuve, Saint-Jean-Brévelay",
-      "bref": "Mort à Rivaterre-Neuve"
+      "lieu_deces": "Kervau Terre-Neuve, Saint-Jean-Brévelay",
+      "bref": "Mort à Kervau Terre-Neuve"
     },
     {
       "sosa": 67,
       "nom": "Jéhanno",
-      "description": "Née à Bignan, cultivatrice au village de Guérignon. Elle a trente-quatre ans quand elle épouse Yves Morvan, le 22 novembre 1840, et trente-six à la naissance de Marie. Ni elle ni son mari ne savaient signer. L'acte de décès de Marie, en 1901, nomme sa mère Jeanne Anot : il se trompe.",
+      "description": "Née à Bignan, cultivatrice au village de Guérignon. Elle a trente-quatre ans quand elle épouse Yves Morvan, le 22 novembre 1840, et trente-six à la naissance de Marie. Ni elle ni son mari ne savaient signer. Son nom s'écrit aussi Éhanno. L'acte de décès de Marie, en 1901, l'appelle Jeanne Anot.",
       "preuve": "acte",
       "sources": [
         {
           "nom": "Acte de naissance de Marie Morvan, Saint-Jean-Brévelay, 17 décembre 1843",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/19"
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/20"
         },
         {
           "nom": "Acte de décès de Marie Morvan, Saint-Malo-des-Trois-Fontaines, 29 juillet 1901",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/17"
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/18"
         },
         {
           "nom": "Acte de décès d'Yves Morvan, Saint-Jean-Brévelay, 9 août 1869",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/81"
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/82"
         },
         {
           "nom": "Acte de mariage d'Yves Morvan et Françoise Jéhanno, Bignan, 22 novembre 1840",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/524"
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/525"
         }
       ],
       "naissance": "pluviôse an XIII (début 1805)",
@@ -609,11 +615,11 @@
       "sources": [
         {
           "nom": "Acte de décès d'Yves Morvan, Saint-Jean-Brévelay, 9 août 1869",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/81"
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/82"
         },
         {
           "nom": "Acte de mariage d'Yves Morvan et Françoise Jéhanno, Bignan, 22 novembre 1840",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/524"
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/525"
         }
       ],
       "metier": "Cultivateur"
@@ -624,15 +630,15 @@
       "nom": "Cloirec",
       "preuve": "acte",
       "bref": "Morte en 1822",
-      "description": "Morte à Saint-Jean-Brévelay le 15 mars 1822, quand son fils Yves avait neuf ans. Le mariage de 1840 l'appelle Cloirec.",
+      "description": "Morte à Saint-Jean-Brévelay le 15 mars 1822, quand son fils Yves avait neuf ans. Le mariage de 1840 l'appelle Cloirec, le décès de son fils en 1869 Le Cloërec.",
       "sources": [
         {
           "nom": "Acte de décès d'Yves Morvan, Saint-Jean-Brévelay, 9 août 1869",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/81"
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/82"
         },
         {
           "nom": "Acte de mariage d'Yves Morvan et Françoise Jéhanno, Bignan, 22 novembre 1840",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/524"
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/525"
         }
       ],
       "deces": "15 mars 1822",
@@ -650,7 +656,7 @@
       "sources": [
         {
           "nom": "Acte de mariage d'Yves Morvan et Françoise Jéhanno, Bignan, 22 novembre 1840",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/524"
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/525"
         }
       ]
     },
@@ -665,7 +671,7 @@
       "sources": [
         {
           "nom": "Acte de mariage d'Yves Morvan et Françoise Jéhanno, Bignan, 22 novembre 1840",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/524"
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/525"
         }
       ]
     }
@@ -704,7 +710,7 @@
     {
       "sosa": 132,
       "titre": "Les parents de Joseph Morvan",
-      "texte": "Joseph Morvan est vivant à Kervau en novembre 1840 et mort en 1869. Il n'est dans aucune table des décès de Saint-Jean-Brévelay de 1843 à 1872 : son décès est donc entre 1841 et 1842, ou ailleurs. Son mariage avec Perrine Cloirec, vers 1805, reste à trouver."
+      "texte": "Joseph Morvan est vivant à Kervau en novembre 1840 et mort en août 1869. Il n'est dans aucune table des décès de Saint-Jean-Brévelay de 1833 à 1872 : il est sans doute mort dans une autre commune. Son mariage avec Perrine Cloirec, avant 1812, reste à trouver."
     },
     {
       "sosa": 134,
@@ -759,7 +765,7 @@
       "commune": "Guéhenno",
       "dit": "Vincent Dano, 30 ans, est fils d'Aubin Dano et de Marie Nouvel. Perrine Marie Ratiel, 20 ans, est fille de Vincent Ratiel et de Marie Evry.",
       "fichier": "actes/1862-mariage-dano-ratiel-guehenno.jpg",
-      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/405"
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/406"
     },
     {
       "date": "7 octobre 1879",
@@ -839,7 +845,7 @@
       "commune": "Saint-Malo-des-Trois-Fontaines",
       "dit": "Marie Morvan, née à Saint-Jean-Brévelay, cinquante-six ans, cultivatrice, morte au Bois-Hervé, épouse de Joseph Choupin, fille de feu Yves Morvan et de feue Jeanne Anot.",
       "fichier": "actes/1901-deces-marie-morvan-saint-malo-des-trois-fontaines.jpg",
-      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/17"
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/18"
     },
     {
       "date": "17 décembre 1843",
@@ -847,23 +853,125 @@
       "commune": "Saint-Jean-Brévelay",
       "dit": "Acte n°103. Yves Morvan, trente et un ans, laboureur au village de Kervau, présente une fille née la veille vers minuit, de lui et de Françoise Jéhanno, trente-six ans, son épouse. On lui donne le prénom de Marie. Mathurin Morvan, quarante ans, maçon du même village, est témoin.",
       "fichier": "actes/1843-naissance-marie-morvan-saint-jean-brevelay.jpg",
-      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/19"
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/20"
     },
     {
       "date": "9 août 1869",
       "titre": "Décès d'Yves Morvan",
       "commune": "Saint-Jean-Brévelay",
-      "dit": "Acte n°34. Yves Morvan, né à Saint-Jean-Brévelay, cinquante-huit ans, maçon, mort la veille à cinq heures du matin à Rivaterre-Neuve, époux de Françoise Jéhanno, fils de feu Joseph Morvan et de Perrine Le Clézio.",
+      "dit": "Acte n°34. Yves Morvan, né à Saint-Jean-Brévelay, cinquante-huit ans, maçon, mort la veille à cinq heures du matin à Kervau Terre-Neuve, époux de Françoise Jéhanno, fils de feu Joseph Morvan et de Perrine Le Cloërec.",
       "fichier": "actes/1869-deces-yves-morvan-saint-jean-brevelay.jpg",
-      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/81"
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/82"
     },
     {
       "date": "22 novembre 1840",
       "titre": "Mariage d'Yves Morvan et Françoise Jéhanno",
       "commune": "Bignan",
-      "dit": "Acte n°142. Yves Morvant, vingt-huit ans, né à Saint-Jean-Brévelay le 26 mai 1812, cultivateur à Kervau, fils de Joseph Morvan, présent, et de feue Perrine Cloirec, morte le 15 mars 1822. Françoise Jéhanno, trente-quatre ans, née à Bignan, cultivatrice à Guérignon, fille de feu Mathurin Jéhanno, mort à Cruguel en août 1829, et de Marie-Jeanne Suel, journalière à Kerguinos, présente. Témoin : Mathurin Morvan, trente-sept ans, cultivateur à Kervau. Les mariés ne savaient pas signer.",
+      "dit": "Acte n°142. Yves Morvant, vingt-huit ans, né à Saint-Jean-Brévelay le 26 mai 1812, cultivateur à Bignan, fils de Joseph Morvan, cultivateur à Kervau, présent, et de feue Perrine Cloirec, morte le 15 mars 1822. Françoise Jéhanno, trente-quatre ans, née à Bignan, cultivatrice à Guérignon, fille de feu Mathurin Jéhanno, mort à Cruguel en août 1829, et de Marie-Jeanne Suel, journalière à Kerguinos, présente. Témoin : Mathurin Morvan, trente-sept ans, cultivateur à Kervau. Les mariés ne savaient pas signer.",
       "fichier": "actes/1840-mariage-yves-morvan-francoise-jehanno-bignan.jpg",
-      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/524"
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/525"
+    }
+  ],
+  "faits": [
+    {
+      "sosa": 33,
+      "titre": "Le beau-père plus jeune que le beau-fils",
+      "texte": "Marie Morvan, veuve, se remarie avec Joseph Choupin. À la mort de Marie, en 1901, elle a cinquante-sept ans et lui trente-deux. Son fils Joseph, lui, en a déjà trente-quatre."
+    },
+    {
+      "sosa": 16,
+      "titre": "Mais moi c'est LE CADRE",
+      "texte": "Au mariage de 1928, le père et le fils signent sur la même page. Le fils écrit Le Cadre en deux mots. Le père, Joseph, l'attache en un seul : Lecadre."
+    },
+    {
+      "sosa": 67,
+      "titre": "Deux ans de plus en trois ans",
+      "texte": "Françoise Jéhanno déclare trente-quatre ans à son mariage, en novembre 1840. Trois ans plus tard, à la naissance de Marie, elle n'en a que trente-six. D'après sa date de naissance, elle en avait trente-huit."
+    },
+    {
+      "sosa": 40,
+      "titre": "Mariés en février, parents en mai",
+      "texte": "Vincent Dano et Perrine Ratiel se marient le 16 février 1862. Leur fils Vincent naît le 15 mai, trois mois plus tard."
+    },
+    {
+      "sosa": 21,
+      "titre": "Leur fille avait sept ans le jour du mariage",
+      "texte": "Vincent Dano et Andrée Charlo se marient en 1890. Aussitôt après le oui, ils reconnaissent leur fille Marie, née le 3 avril 1883. Le maire a dû l'écrire entre les lignes du formulaire."
+    },
+    {
+      "sosa": 20,
+      "titre": "Le mariage à huit heures du matin",
+      "texte": "Vincent Dano se marie à huit heures du matin en 1890. Son fils Alexis fait pareil en 1921. Émile Le Cadre et Berthe Gicquel aussi, en 1928."
+    },
+    {
+      "sosa": 67,
+      "titre": "De Françoise Jéhanno à Jeanne Anot",
+      "texte": "Elle s'appelle Françoise Jéhanno en 1840, Éhanno en 1869, et Jeanne Anot en 1901. Le maire l'a sans doute écrit à l'oreille : ceux qui déclaraient ne savaient pas signer."
+    },
+    {
+      "sosa": 67,
+      "titre": "Née en pluviôse",
+      "texte": "Françoise Jéhanno est née en pluviôse an XIII, soit au début de 1805. C'est la seule de l'arbre dont la naissance est donnée dans le calendrier de la Révolution."
+    },
+    {
+      "sosa": 17,
+      "titre": "La Parisienne",
+      "texte": "Marie Françoise Perrin habite Paris, dans le onzième arrondissement, quand elle rentre épouser un cultivateur de Saint-Malo-des-Trois-Fontaines, en janvier 1893. Le mariage a aussi été affiché à Paris."
+    },
+    {
+      "sosa": 17,
+      "titre": "Un bébé à quarante-quatre ans",
+      "texte": "Marie Françoise Perrin a quarante-quatre ans quand naît son fils Émile, le 23 janvier 1907, à trois heures de l'après-midi."
+    },
+    {
+      "sosa": 22,
+      "titre": "Remarié en huit mois",
+      "texte": "Pierre Le Glévic perd sa femme Louise le 30 octobre 1886. Le 26 juin 1887, il épouse Marie Julienne Guillo, treize ans de moins que lui."
+    },
+    {
+      "sosa": 22,
+      "titre": "Père à cinquante-trois ans",
+      "texte": "Pierre Le Glévic a cinquante-trois ans à la naissance d'Adrienne, en 1898. Elle a six ans quand il meurt."
+    },
+    {
+      "sosa": 32,
+      "titre": "Mort deux fois",
+      "texte": "Mathurin Le Cadre meurt le 7 octobre 1879 d'après son acte de décès. Au mariage de son fils, en 1893, le maire écrit le 17 octobre."
+    },
+    {
+      "sosa": 32,
+      "titre": "Le maire s'est trompé de village",
+      "texte": "Sur l'acte de décès de Mathurin Le Cadre, le maire a d'abord écrit qu'il était né à Saint-Jean-Brévelay. Il a rayé et mis Guéhenno au-dessus."
+    },
+    {
+      "sosa": 33,
+      "titre": "Née vers minuit",
+      "texte": "Marie Morvan est née le 16 décembre 1843 « vers minuit ». À neuf heures et demie le lendemain matin, son père était déjà à la mairie."
+    },
+    {
+      "sosa": 66,
+      "titre": "Le même homme au mariage et à la naissance",
+      "texte": "Mathurin Morvan est témoin du mariage d'Yves en 1840, puis parrain de sa fille Marie en 1843. Entre les deux, il est passé de cultivateur à maçon. Yves finira maçon lui aussi."
+    },
+    {
+      "sosa": 66,
+      "titre": "Le premier à signer",
+      "texte": "Yves Morvan ne sait pas signer en 1840. Sa fille Marie non plus, en 1893. Joseph, le fils de Marie, signe son nom ce jour-là : c'est le premier de cette branche."
+    },
+    {
+      "sosa": 8,
+      "titre": "Trois Émile de suite",
+      "texte": "L'arrière-grand-père, le grand-père et le père de Pierre-Emmanuel s'appellent tous les trois Émile Le Cadre."
+    },
+    {
+      "sosa": 9,
+      "titre": "La fille du même village",
+      "texte": "Émile Le Cadre est couvreur, Berthe Gicquel est lingère. Quand ils se marient, en 1928, tous les deux habitent déjà le Bois-Hervé."
+    },
+    {
+      "sosa": 4,
+      "titre": "Le même jour, ou presque",
+      "texte": "Émile et Yvonne sont nés tous les deux un 6 : lui le 6 mai 1933, elle le 6 décembre 1935."
     }
   ]
 }
