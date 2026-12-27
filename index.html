@@ -50,6 +50,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .fiche { border: 1px solid var(--line); border-radius: 14px; padding: 18px; position: sticky; top: 16px; display: grid; gap: 12px; }
 .fiche h2 { margin: 0; font-size: 1.2rem; line-height: 1.3; }
 .fiche p { margin: 0; }
+.recit { color: var(--muted); }
 .lien { color: var(--muted); font-size: 13px; }
 dl { margin: 0; display: grid; gap: 8px; }
 dt { font-size: 12.5px; color: var(--muted); }
@@ -83,6 +84,27 @@ td button:hover { color: var(--c); }
 .pistes p { margin: 2px 0; }
 .pistes button { color: var(--c); padding: 0; }
 @media (max-width: 900px) { .arbre { grid-template-columns: minmax(0, 1fr); } .vue { height: 55vh; min-height: 0; } .fiche { position: static; } .tabs { margin-left: 0; flex-wrap: wrap; } .parcours { grid-template-columns: minmax(0, 1fr); } .parcours .carte-geo, .carte-geo { position: static; height: 45vh; min-height: 0; } }
+@media (max-width: 640px) {
+  main { padding: 14px 10px 32px; gap: 12px; }
+  h1 { font-size: 1.25rem; }
+  header { gap: 10px; }
+  .tabs { width: 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 6px; padding-bottom: 2px; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tabs button { flex: 0 0 auto; padding: 8px 14px; }
+  .vue { height: 62vh; }
+  .zoom { right: 10px; top: 10px; }
+  .zoom button { padding: 10px 16px; }
+  .fiche { padding: 14px; }
+  .outils { gap: 8px; }
+  input { width: 100%; }
+  table { display: block; }
+  thead { display: none; }
+  tbody, tr, td { display: block; }
+  tr { border-bottom: 1px solid var(--line); padding: 10px 0; }
+  td { border: 0; padding: 1px 0; }
+  td:first-child { font-size: 1.02rem; }
+  .actes img { border: 0; }
+}
 </style>
 </head>
 <body>
@@ -210,11 +232,11 @@ function cadrer(min) {
 }
 function depart() {
   ouverts.clear();
-  ouvrir(1, 3);
+  ouvrir(1, generation(Math.max(...gens.keys())));
   choisi = 1;
   planter();
   dessiner();
-  cadrer(0.6);
+  cadrer(0.1);
   centrer(1);
 }
 function toutVoir() {
@@ -247,7 +269,7 @@ function dessiner() {
     ["Son histoire", parcours.filter((x) => x.sosa === choisi).map((x) => `<button data-parcours="${x.sosa}">${esc(x.titre)}</button>`).join("")],
     ["Sources", liens(p.sources || [])],
   ].filter(([, v]) => v);
-  $("fiche").innerHTML = `<div><p class="lien">${lien(choisi)}</p><h2>${esc(nomComplet(p))}</h2>${p.bref ? `<p>${esc(p.bref)}</p>` : ""}</div><dl>${lignes.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl><p class="preuve">${PREUVES[p.preuve]}</p>`;
+  $("fiche").innerHTML = `<div><p class="lien">${lien(choisi)}</p><h2>${esc(nomComplet(p))}</h2>${p.bref ? `<p>${esc(p.bref)}</p>` : ""}${p.description ? `<p class="recit">${esc(p.description)}</p>` : ""}</div><dl>${lignes.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl><p class="preuve">${PREUVES[p.preuve]}</p>`;
 }
 
 function lister() {
@@ -315,7 +337,7 @@ function cliquer(e) {
   if (!b) return;
   if (b.dataset.vue === "parcours") raconter(parcours[0].sosa);
   else if (b.dataset.vue) montrer(b.dataset.vue);
-  if (b.dataset.voir) { choisi = Number(b.dataset.voir); dessiner(); }
+  if (b.dataset.voir) { choisi = Number(b.dataset.voir); dessiner(); if (window.matchMedia("(max-width: 900px)").matches) $("fiche").scrollIntoView({ behavior: "smooth", block: "nearest" }); }
   if (b.dataset.zoom === "tout") toutVoir();
   else if (b.dataset.zoom === "toi") depart();
   else if (b.dataset.zoom) zoomer(zoom * Number(b.dataset.zoom));

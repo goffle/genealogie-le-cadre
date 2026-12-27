@@ -45,7 +45,8 @@
           "nom": "Fichier des décès de l’INSEE (matchID)",
           "url": "https://deces.matchid.io/"
         }
-      ]
+      ],
+      "description": "Né à Saint-Malo-des-Trois-Fontaines le 6 mai 1933, mort à Ploërmel le 18 juin 2007, à soixante-quatorze ans."
     },
     {
       "sosa": 5,
@@ -67,7 +68,8 @@
           "nom": "Fichier des décès de l’INSEE (matchID)",
           "url": "https://deces.matchid.io/"
         }
-      ]
+      ],
+      "description": "Née à Helléan le 6 décembre 1935, morte à Ploërmel le 12 décembre 2020, à quatre-vingt-cinq ans. Six enfants. Ses obsèques ont lieu à Saint-Malo-des-Trois-Fontaines, le village de son mari."
     },
     {
       "sosa": 8,
@@ -144,7 +146,8 @@
         }
       ],
       "preuve": "acte",
-      "lieu_naissance": "Guéhenno, Morbihan"
+      "lieu_naissance": "Guéhenno, Morbihan",
+      "description": "Né au village de la Ville-Sotte, à Guéhenno, le 12 août 1892. Il a quitté Guéhenno pour le Fiellenc, en Helléan, où il se marie en 1921."
     },
     {
       "sosa": 11,
@@ -169,7 +172,8 @@
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3565455/daogrp/0/4"
         }
       ],
-      "preuve": "acte"
+      "preuve": "acte",
+      "description": "Née à sept heures du matin au village de Kator, à Saint-Allouestre, le 18 juin 1898. La marge de son acte de naissance porte son mariage, vingt-trois ans plus tard."
     },
     {
       "sosa": 16,
@@ -252,7 +256,8 @@
           "nom": "Acte de mariage Le Cadre – Gicquel, Saint-Malo-des-Trois-Fontaines, 16 septembre 1928",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta3028f30326eaa59b/daogrp/0/119"
         }
-      ]
+      ],
+      "description": "Cultivateur au Bois-Hervé. La famille a quitté Guillac, où Berthe est née en 1904, pour le Bois-Hervé, où elle se marie en 1928."
     },
     {
       "sosa": 19,
@@ -267,7 +272,8 @@
           "nom": "Acte de mariage Le Cadre – Gicquel, Saint-Malo-des-Trois-Fontaines, 16 septembre 1928",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta3028f30326eaa59b/daogrp/0/119"
         }
-      ]
+      ],
+      "description": "Cultivatrice au Bois-Hervé, présente et consentante au mariage de sa fille Berthe en 1928."
     },
     {
       "sosa": 20,
@@ -289,7 +295,7 @@
       "naissance": "15 mai 1862",
       "metier": "Cultivateur",
       "lieu_naissance": "Guéhenno",
-      "description": "Cultivateur à la Ville-Éon, puis à la Ville-Sotte, à Guéhenno. Marié le 2 novembre 1890."
+      "description": "Cultivateur à la Ville-Éon, puis à la Ville-Sotte, à Guéhenno. Ses deux parents sont présents à son mariage, le 2 novembre 1890."
     },
     {
       "sosa": 21,
@@ -347,7 +353,7 @@
         }
       ],
       "lieu_naissance": "Pleugriffet",
-      "description": "Cultivatrice à Kerbernard, à Saint-Allouestre, avant son mariage."
+      "description": "Cultivatrice à Kerbernard, à Saint-Allouestre. Née à Pleugriffet le 9 février 1858, elle a vingt-neuf ans quand elle épouse un veuf de quarante-deux ans ; son père était mort douze ans plus tôt."
     },
     {
       "sosa": 32,
@@ -409,7 +415,8 @@
           "nom": "Acte de mariage Le Cadre – Perrin, Saint-Malo-des-Trois-Fontaines, 11 janvier 1893",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83"
         }
-      ]
+      ],
+      "description": "Mort le 20 août 1875, quand sa fille Marie Françoise avait douze ans. Elle était orpheline de père et de mère à son mariage."
     },
     {
       "sosa": 35,
@@ -425,7 +432,8 @@
           "nom": "Acte de mariage Le Cadre – Perrin, Saint-Malo-des-Trois-Fontaines, 11 janvier 1893",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83"
         }
-      ]
+      ],
+      "description": "Morte à Saint-Malo-des-Trois-Fontaines le 17 janvier 1890, trois ans avant le mariage de sa fille. Son nom est difficile à lire dans l'acte."
     },
     {
       "sosa": 40,
