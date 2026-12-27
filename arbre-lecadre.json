@@ -437,113 +437,112 @@
     },
     {
       "sosa": 40,
-      "prenom": "Vincent",
       "nom": "Dano",
       "description": "Cultivateur au village de Kerloi, à Guéhenno. Marié le 16 février 1862, à 30 ans.",
       "preuve": "acte",
       "naissance": "12 avril 1832",
-      "lieu_naissance": "Guéhenno"
+      "lieu_naissance": "Guéhenno",
+      "prenoms": "Vincent"
     },
     {
       "sosa": 41,
-      "prenom": "Perrine Marie",
       "nom": "Ratiel",
       "description": "Cultivatrice au village de Kerloi, à Guéhenno. Mineure à son mariage, à vingt ans, elle épouse un homme de trente ans du même village.",
       "preuve": "acte",
       "naissance": "8 juin 1841",
-      "lieu_naissance": "Guéhenno"
+      "lieu_naissance": "Guéhenno",
+      "prenoms": "Perrine Marie"
     },
     {
       "sosa": 42,
-      "prenom": "Mathurin",
       "nom": "Charlo",
       "description": "Son nom est donné au mariage de sa fille Andrée, à Guéhenno, le 2 novembre 1890.",
-      "preuve": "acte"
+      "preuve": "acte",
+      "prenoms": "Mathurin"
     },
     {
       "sosa": 43,
-      "prenom": "Jeanne Marie",
       "nom": "Martin",
       "description": "Son nom est donné au mariage de sa fille Andrée, à Guéhenno, le 2 novembre 1890.",
-      "preuve": "acte"
+      "preuve": "acte",
+      "prenoms": "Jeanne Marie"
     },
     {
       "sosa": 44,
-      "prenom": "François",
       "nom": "Le Glévic",
       "deces": "2 février 1871",
       "lieu_deces": "Saint-Allouestre",
       "description": "Mort à Saint-Allouestre le 2 février 1871, seize ans avant le second mariage de son fils Pierre.",
-      "preuve": "acte"
+      "preuve": "acte",
+      "prenoms": "François"
     },
     {
       "sosa": 45,
-      "prenom": "Jeanne Marie",
       "nom": "Le Brazil",
       "description": "Ménagère au village de Coffornot, à Saint-Allouestre. Présente et consentante au mariage de son fils le 26 juin 1887. Le nom est difficile à lire sur l'acte.",
-      "preuve": "acte"
+      "preuve": "acte",
+      "prenoms": "Jeanne Marie"
     },
     {
       "sosa": 46,
-      "prenom": "Yves",
       "nom": "Guillo",
       "deces": "23 novembre 1875",
       "lieu_deces": "Saint-Allouestre",
       "description": "Mort à Saint-Allouestre le 23 novembre 1875, douze ans avant le mariage de sa fille Marie Julienne.",
-      "preuve": "acte"
+      "preuve": "acte",
+      "prenoms": "Yves"
     },
     {
       "sosa": 47,
-      "prenom": "Brigitte",
       "nom": "Maugan",
       "description": "Ménagère à Kerbernard, à Saint-Allouestre. Présente et consentante au mariage de sa fille le 26 juin 1887. Le nom est difficile à lire sur l'acte.",
-      "preuve": "acte"
+      "preuve": "acte",
+      "prenoms": "Brigitte"
     },
     {
       "sosa": 64,
-      "prenom": "Mathurin",
       "nom": "Le Cadre",
       "description": "Déjà mort en 1879, quand on déclare le décès de son fils Mathurin à Saint-Jean-Brévelay.",
-      "preuve": "acte"
+      "preuve": "acte",
+      "prenoms": "Mathurin"
     },
     {
       "sosa": 65,
-      "prenom": "Marie",
       "nom": "Caudal",
       "description": "Déjà morte en 1879, quand on déclare le décès de son fils Mathurin à Saint-Jean-Brévelay.",
-      "preuve": "acte"
+      "preuve": "acte",
+      "prenoms": "Marie"
     },
     {
       "sosa": 80,
-      "prenom": "Aubin",
       "nom": "Dano",
       "description": "Cultivateur au village de la Villéon, à Guéhenno. Vivant au mariage de son fils, le 16 février 1862.",
-      "preuve": "acte"
+      "preuve": "acte",
+      "prenoms": "Aubin"
     },
     {
       "sosa": 81,
-      "prenom": "Marie",
       "nom": "Nouvel",
       "description": "Cultivatrice au village de la Villéon, à Guéhenno. Vivante au mariage de son fils, le 16 février 1862.",
-      "preuve": "acte"
+      "preuve": "acte",
+      "prenoms": "Marie"
     },
     {
       "sosa": 82,
-      "prenom": "Vincent",
       "nom": "Ratiel",
       "description": "Cultivateur à Châteauneuf, à Guéhenno. Vivant au mariage de sa fille, le 16 février 1862.",
-      "preuve": "acte"
+      "preuve": "acte",
+      "prenoms": "Vincent"
     },
     {
       "sosa": 83,
-      "prenom": "Marie",
       "nom": "Evry",
       "description": "Cultivatrice à Châteauneuf, à Guéhenno. Vivante au mariage de sa fille, le 16 février 1862.",
-      "preuve": "acte"
+      "preuve": "acte",
+      "prenoms": "Marie"
     },
     {
       "sosa": 66,
-      "prenom": "Yves",
       "nom": "Morvan",
       "description": "Laboureur au village de Kervau, à Saint-Jean-Brévelay. Trente et un ans à la naissance de sa fille Marie, en décembre 1843. Il est le seul de l'acte à savoir signer ; les témoins déclarent ne pas savoir.",
       "preuve": "acte",
@@ -558,11 +557,11 @@
         }
       ],
       "naissance": "vers 1812",
-      "metier": "Laboureur"
+      "metier": "Laboureur",
+      "prenoms": "Yves"
     },
     {
       "sosa": 67,
-      "prenom": "Françoise",
       "nom": "Jéhanno",
       "description": "Trente-six ans à la naissance de sa fille Marie, en décembre 1843, à Kervau. L'acte de décès de Marie, en 1901, nomme sa mère Jeanne Anot : les deux actes ne disent pas la même chose.",
       "preuve": "recoupe",
@@ -576,7 +575,8 @@
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/17"
         }
       ],
-      "naissance": "vers 1807"
+      "naissance": "vers 1807",
+      "prenoms": "Françoise"
     }
   ],
   "pistes": [
