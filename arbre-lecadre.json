@@ -368,7 +368,7 @@
       "sosa": 33,
       "prenoms": "Marie",
       "nom": "Morvan",
-      "naissance": "vers 1845",
+      "naissance": "17 décembre 1843",
       "metier": "Cultivatrice",
       "preuve": "acte",
       "bref": "Veuve, remariée, morte au Bois-Hervé",
@@ -381,12 +381,16 @@
         {
           "nom": "Acte de décès de Marie Morvan, Saint-Malo-des-Trois-Fontaines, 29 juillet 1901",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/17"
+        },
+        {
+          "nom": "Acte de naissance de Marie Morvan, Saint-Jean-Brévelay, 17 décembre 1843",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/19"
         }
       ],
-      "lieu_naissance": "Saint-Jean-Brévelay",
+      "lieu_naissance": "Kervau, Saint-Jean-Brévelay",
       "deces": "29 juillet 1901",
       "lieu_deces": "le Bois-Hervé, Saint-Malo-des-Trois-Fontaines",
-      "description": "Cultivatrice. Née à Saint-Jean-Brévelay vers 1845, morte au Bois-Hervé le 29 juillet 1901, à cinquante-six ans."
+      "description": "Cultivatrice. Née au village de Kervau le 17 décembre 1843, morte au Bois-Hervé le 29 juillet 1901."
     },
     {
       "sosa": 34,
@@ -529,27 +533,38 @@
       "sosa": 66,
       "prenom": "Yves",
       "nom": "Morvan",
-      "description": "Déjà mort en 1901, quand on déclare le décès de sa fille Marie au Bois-Hervé.",
+      "description": "Laboureur au village de Kervau, à Saint-Jean-Brévelay. Trente et un ans à la naissance de sa fille Marie, en décembre 1843.",
       "preuve": "acte",
       "sources": [
         {
           "nom": "Acte de décès de Marie Morvan, Saint-Malo-des-Trois-Fontaines, 29 juillet 1901",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/17"
+        },
+        {
+          "nom": "Acte de naissance de Marie Morvan, Saint-Jean-Brévelay, 17 décembre 1843",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/19"
         }
-      ]
+      ],
+      "naissance": "vers 1812",
+      "metier": "Laboureur"
     },
     {
       "sosa": 67,
-      "prenom": "Jeanne",
-      "nom": "Anot",
-      "description": "Déjà morte en 1901, quand on déclare le décès de sa fille Marie au Bois-Hervé. Le nom se lit Anot ou Anos.",
-      "preuve": "acte",
+      "prenom": "Françoise",
+      "nom": "Jéhanno",
+      "description": "Trente-six ans à la naissance de sa fille Marie, en décembre 1843, à Kervau. L'acte de décès de Marie, en 1901, nomme sa mère Jeanne Anot : les deux actes ne disent pas la même chose.",
+      "preuve": "recoupe",
       "sources": [
+        {
+          "nom": "Acte de naissance de Marie Morvan, Saint-Jean-Brévelay, 17 décembre 1843",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/19"
+        },
         {
           "nom": "Acte de décès de Marie Morvan, Saint-Malo-des-Trois-Fontaines, 29 juillet 1901",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/17"
         }
-      ]
+      ],
+      "naissance": "vers 1807"
     }
   ],
   "pistes": [
@@ -584,9 +599,9 @@
       "texte": "À Pleugriffet, avant 1858. Les tables de 1843 à 1852 restent à lire."
     },
     {
-      "sosa": 66,
-      "titre": "Remonter chez les Morvan",
-      "texte": "Yves Morvan et Jeanne Anot ont marié leur fille vers 1865. Leur mariage à eux et la naissance de Marie sont à chercher à Saint-Jean-Brévelay, vers 1845."
+      "sosa": 67,
+      "titre": "La mère de Marie Morvan",
+      "texte": "Sa naissance en 1843 nomme Françoise Jéhanno, son décès en 1901 nomme Jeanne Anot. Le mariage d'Yves Morvan, à chercher à Saint-Jean-Brévelay avant 1843, tranchera."
     }
   ],
   "parcours": [],
@@ -717,6 +732,14 @@
       "dit": "Marie Morvan, née à Saint-Jean-Brévelay, cinquante-six ans, cultivatrice, morte au Bois-Hervé, épouse de Joseph Choupin, fille de feu Yves Morvan et de feue Jeanne Anot.",
       "fichier": "actes/1901-deces-marie-morvan-saint-malo-des-trois-fontaines.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/17"
+    },
+    {
+      "date": "17 décembre 1843",
+      "titre": "Naissance de Marie Morvan",
+      "commune": "Saint-Jean-Brévelay",
+      "dit": "Acte n°103. Yves Morvan, trente et un ans, laboureur au village de Kervau, présente une fille née la veille vers minuit, de lui et de Françoise Jéhanno, trente-six ans, son épouse. On lui donne le prénom de Marie. Mathurin Morvan, quarante ans, maçon du même village, est témoin.",
+      "fichier": "actes/1843-naissance-marie-morvan-saint-jean-brevelay.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/19"
     }
   ]
 }
