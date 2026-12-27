@@ -91,11 +91,12 @@ td button:hover { color: var(--c); }
 .pistes h2 { margin: 0; font-size: 1.05rem; }
 .pistes p { margin: 2px 0; }
 .pistes button { color: var(--c); padding: 0; }
-.faits { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(300px, 100%), 1fr)); gap: 16px; }
-.faits li { display: flex; flex-direction: column; gap: 8px; padding: 18px; border: 1px solid var(--line); border-radius: 14px; }
-.faits h2 { margin: 0; font-size: 1.15rem; line-height: 1.25; }
-.faits p { margin: 0; }
-.faits button { margin-top: auto; align-self: flex-start; color: var(--c); padding: 0; text-align: left; }
+.faits { max-width: 68ch; display: grid; gap: 48px; }
+.faits section { display: grid; gap: 24px; }
+.faits h2 { margin: 0; padding-bottom: 10px; border-bottom: 1px solid var(--line); font-size: 1.5rem; }
+.faits h3 { margin: 0; font-size: 1.1rem; }
+.faits p { margin: 4px 0; }
+.faits button { color: var(--c); padding: 0; }
 @media (max-width: 760px) {
   .rail { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; height: 62px; flex-direction: row; justify-content: space-around; padding: 0 6px; border-radius: 20px; }
   .rail .tip { display: none !important; }
@@ -143,7 +144,7 @@ td button:hover { color: var(--c); }
   <section id="v-lieux" hidden><div class="carte-geo" id="carte-lieux"></div></section>
   <section id="v-parcours" class="parcours" hidden><div><nav class="tabs" id="soldats" aria-label="Soldats"></nav><article id="recit"></article></div><div class="carte-geo" id="carte-parcours"></div></section>
   <section id="v-actes" hidden><ul class="actes" id="actes"></ul></section>
-  <section id="v-faits" hidden><ul class="faits" id="faits"></ul></section>
+  <section id="v-faits" hidden><div class="faits" id="faits"></div></section>
   <section id="v-pistes" hidden><ul class="pistes" id="pistes"></ul></section>
 </main>
 <script>
@@ -402,7 +403,7 @@ fetch(fichier ? `arbre-${encodeURIComponent(fichier)}.json` : "arbre.json", { ca
   $("actes").innerHTML = actes.map((a) => `<li><p class="lien">${esc(a.date)} · ${esc(a.commune)}</p><h2>${esc(a.titre)}</h2><p>${esc(a.dit)}</p><p><a href="${esc(a.lien)}" target="_blank" rel="noreferrer">Voir aux archives du Morbihan</a></p>${a.fichier ? `<img src="${esc(a.fichier)}" alt="${esc(a.titre)}" loading="lazy" onerror="this.remove()">` : ""}</li>`).join("");
   const faits = data.faits || [];
   document.querySelector('[data-vue="faits"]').hidden = !faits.length;
-  $("faits").innerHTML = faits.map((f) => `<li><h2>${esc(f.titre)}</h2><p>${esc(f.texte)}</p><button data-aller="${f.sosa}">${esc(nomComplet(gens.get(f.sosa)))}</button></li>`).join("");
+  $("faits").innerHTML = faits.map((s) => `<section><h2>${esc(s.section)}</h2>${s.faits.map((f) => `<div><h3>${esc(f.titre)}</h3><p>${esc(f.texte)}</p><button data-aller="${f.sosa}">${esc(nomComplet(gens.get(f.sosa)))}</button></div>`).join("")}</section>`).join("");
   $("pistes").innerHTML = data.pistes.map((x) => `<li><h2>${esc(x.titre)}</h2><p>${esc(x.texte)}</p><button data-aller="${x.sosa}">Voir ${esc(nomComplet(gens.get(x.sosa)))} dans l'arbre</button></li>`).join("");
   lister();
   montrer("arbre");

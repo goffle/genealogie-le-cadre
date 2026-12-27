@@ -874,104 +874,124 @@
   ],
   "faits": [
     {
-      "sosa": 33,
-      "titre": "Le beau-père plus jeune que le beau-fils",
-      "texte": "Marie Morvan, veuve, se remarie avec Joseph Choupin. À la mort de Marie, en 1901, elle a cinquante-sept ans et lui trente-deux. Son fils Joseph, lui, en a déjà trente-quatre."
+      "section": "Les mariages",
+      "faits": [
+        {
+          "sosa": 33,
+          "titre": "Le beau-père plus jeune que le beau-fils",
+          "texte": "Marie Morvan, veuve, se remarie avec Joseph Choupin. À la mort de Marie, en 1901, elle a cinquante-sept ans et lui trente-deux. Son fils Joseph, lui, en a déjà trente-quatre."
+        },
+        {
+          "sosa": 21,
+          "titre": "Leur fille avait sept ans le jour du mariage",
+          "texte": "Vincent Dano et Andrée Charlo se marient en 1890. Aussitôt après le oui, ils reconnaissent leur fille Marie, née le 3 avril 1883. Le maire a dû l'écrire entre les lignes du formulaire."
+        },
+        {
+          "sosa": 40,
+          "titre": "Mariés en février, parents en mai",
+          "texte": "Vincent Dano et Perrine Ratiel se marient le 16 février 1862. Leur fils Vincent naît le 15 mai, trois mois plus tard."
+        },
+        {
+          "sosa": 22,
+          "titre": "Remarié en huit mois",
+          "texte": "Pierre Le Glévic perd sa femme Louise le 30 octobre 1886. Le 26 juin 1887, il épouse Marie Julienne Guillo, treize ans de moins que lui."
+        },
+        {
+          "sosa": 17,
+          "titre": "La Parisienne",
+          "texte": "Marie Françoise Perrin habite Paris, dans le onzième arrondissement, quand elle rentre épouser un cultivateur de Saint-Malo-des-Trois-Fontaines, en janvier 1893. Le mariage a aussi été affiché à Paris."
+        },
+        {
+          "sosa": 9,
+          "titre": "La fille du même village",
+          "texte": "Émile Le Cadre est couvreur, Berthe Gicquel est lingère. Quand ils se marient, en 1928, tous les deux habitent déjà le Bois-Hervé."
+        },
+        {
+          "sosa": 20,
+          "titre": "Le mariage à huit heures du matin",
+          "texte": "Vincent Dano se marie à huit heures du matin en 1890. Son fils Alexis fait pareil en 1921. Émile Le Cadre et Berthe Gicquel aussi, en 1928."
+        }
+      ]
     },
     {
-      "sosa": 16,
-      "titre": "Mais moi c'est LE CADRE",
-      "texte": "Au mariage de 1928, le père et le fils signent sur la même page. Le fils écrit Le Cadre en deux mots. Le père, Joseph, l'attache en un seul : Lecadre."
+      "section": "Les naissances",
+      "faits": [
+        {
+          "sosa": 33,
+          "titre": "Née vers minuit",
+          "texte": "Marie Morvan est née le 16 décembre 1843 « vers minuit ». À neuf heures et demie le lendemain matin, son père était déjà à la mairie."
+        },
+        {
+          "sosa": 17,
+          "titre": "Un bébé à quarante-quatre ans",
+          "texte": "Marie Françoise Perrin a quarante-quatre ans quand naît son fils Émile, le 23 janvier 1907, à trois heures de l'après-midi."
+        },
+        {
+          "sosa": 22,
+          "titre": "Père à cinquante-trois ans",
+          "texte": "Pierre Le Glévic a cinquante-trois ans à la naissance d'Adrienne, en 1898. Elle a six ans quand il meurt."
+        },
+        {
+          "sosa": 67,
+          "titre": "Née en pluviôse",
+          "texte": "Françoise Jéhanno est née en pluviôse an XIII, soit au début de 1805. C'est la seule de l'arbre dont la naissance est donnée dans le calendrier de la Révolution."
+        },
+        {
+          "sosa": 4,
+          "titre": "Le même jour, ou presque",
+          "texte": "Émile et Yvonne sont nés tous les deux un 6 : lui le 6 mai 1933, elle le 6 décembre 1935."
+        }
+      ]
     },
     {
-      "sosa": 67,
-      "titre": "Deux ans de plus en trois ans",
-      "texte": "Françoise Jéhanno déclare trente-quatre ans à son mariage, en novembre 1840. Trois ans plus tard, à la naissance de Marie, elle n'en a que trente-six. D'après sa date de naissance, elle en avait trente-huit."
+      "section": "Les noms et les signatures",
+      "faits": [
+        {
+          "sosa": 16,
+          "titre": "Mais moi c'est LE CADRE",
+          "texte": "Au mariage de 1928, le père et le fils signent sur la même page. Le fils écrit Le Cadre en deux mots. Le père, Joseph, l'attache en un seul : Lecadre."
+        },
+        {
+          "sosa": 8,
+          "titre": "Trois Émile de suite",
+          "texte": "L'arrière-grand-père, le grand-père et le père de Pierre-Emmanuel s'appellent tous les trois Émile Le Cadre."
+        },
+        {
+          "sosa": 67,
+          "titre": "De Françoise Jéhanno à Jeanne Anot",
+          "texte": "Elle s'appelle Françoise Jéhanno en 1840, Éhanno en 1869, et Jeanne Anot en 1901. Le maire l'a sans doute écrit à l'oreille : ceux qui déclaraient ne savaient pas signer."
+        },
+        {
+          "sosa": 66,
+          "titre": "Le premier à signer",
+          "texte": "Yves Morvan ne sait pas signer en 1840. Sa fille Marie non plus, en 1893. Joseph, le fils de Marie, signe son nom ce jour-là : c'est le premier de cette branche."
+        },
+        {
+          "sosa": 66,
+          "titre": "Le même homme au mariage et à la naissance",
+          "texte": "Mathurin Morvan est témoin du mariage d'Yves en 1840, puis parrain de sa fille Marie en 1843. Entre les deux, il est passé de cultivateur à maçon. Yves finira maçon lui aussi."
+        }
+      ]
     },
     {
-      "sosa": 40,
-      "titre": "Mariés en février, parents en mai",
-      "texte": "Vincent Dano et Perrine Ratiel se marient le 16 février 1862. Leur fils Vincent naît le 15 mai, trois mois plus tard."
-    },
-    {
-      "sosa": 21,
-      "titre": "Leur fille avait sept ans le jour du mariage",
-      "texte": "Vincent Dano et Andrée Charlo se marient en 1890. Aussitôt après le oui, ils reconnaissent leur fille Marie, née le 3 avril 1883. Le maire a dû l'écrire entre les lignes du formulaire."
-    },
-    {
-      "sosa": 20,
-      "titre": "Le mariage à huit heures du matin",
-      "texte": "Vincent Dano se marie à huit heures du matin en 1890. Son fils Alexis fait pareil en 1921. Émile Le Cadre et Berthe Gicquel aussi, en 1928."
-    },
-    {
-      "sosa": 67,
-      "titre": "De Françoise Jéhanno à Jeanne Anot",
-      "texte": "Elle s'appelle Françoise Jéhanno en 1840, Éhanno en 1869, et Jeanne Anot en 1901. Le maire l'a sans doute écrit à l'oreille : ceux qui déclaraient ne savaient pas signer."
-    },
-    {
-      "sosa": 67,
-      "titre": "Née en pluviôse",
-      "texte": "Françoise Jéhanno est née en pluviôse an XIII, soit au début de 1805. C'est la seule de l'arbre dont la naissance est donnée dans le calendrier de la Révolution."
-    },
-    {
-      "sosa": 17,
-      "titre": "La Parisienne",
-      "texte": "Marie Françoise Perrin habite Paris, dans le onzième arrondissement, quand elle rentre épouser un cultivateur de Saint-Malo-des-Trois-Fontaines, en janvier 1893. Le mariage a aussi été affiché à Paris."
-    },
-    {
-      "sosa": 17,
-      "titre": "Un bébé à quarante-quatre ans",
-      "texte": "Marie Françoise Perrin a quarante-quatre ans quand naît son fils Émile, le 23 janvier 1907, à trois heures de l'après-midi."
-    },
-    {
-      "sosa": 22,
-      "titre": "Remarié en huit mois",
-      "texte": "Pierre Le Glévic perd sa femme Louise le 30 octobre 1886. Le 26 juin 1887, il épouse Marie Julienne Guillo, treize ans de moins que lui."
-    },
-    {
-      "sosa": 22,
-      "titre": "Père à cinquante-trois ans",
-      "texte": "Pierre Le Glévic a cinquante-trois ans à la naissance d'Adrienne, en 1898. Elle a six ans quand il meurt."
-    },
-    {
-      "sosa": 32,
-      "titre": "Mort deux fois",
-      "texte": "Mathurin Le Cadre meurt le 7 octobre 1879 d'après son acte de décès. Au mariage de son fils, en 1893, le maire écrit le 17 octobre."
-    },
-    {
-      "sosa": 32,
-      "titre": "Le maire s'est trompé de village",
-      "texte": "Sur l'acte de décès de Mathurin Le Cadre, le maire a d'abord écrit qu'il était né à Saint-Jean-Brévelay. Il a rayé et mis Guéhenno au-dessus."
-    },
-    {
-      "sosa": 33,
-      "titre": "Née vers minuit",
-      "texte": "Marie Morvan est née le 16 décembre 1843 « vers minuit ». À neuf heures et demie le lendemain matin, son père était déjà à la mairie."
-    },
-    {
-      "sosa": 66,
-      "titre": "Le même homme au mariage et à la naissance",
-      "texte": "Mathurin Morvan est témoin du mariage d'Yves en 1840, puis parrain de sa fille Marie en 1843. Entre les deux, il est passé de cultivateur à maçon. Yves finira maçon lui aussi."
-    },
-    {
-      "sosa": 66,
-      "titre": "Le premier à signer",
-      "texte": "Yves Morvan ne sait pas signer en 1840. Sa fille Marie non plus, en 1893. Joseph, le fils de Marie, signe son nom ce jour-là : c'est le premier de cette branche."
-    },
-    {
-      "sosa": 8,
-      "titre": "Trois Émile de suite",
-      "texte": "L'arrière-grand-père, le grand-père et le père de Pierre-Emmanuel s'appellent tous les trois Émile Le Cadre."
-    },
-    {
-      "sosa": 9,
-      "titre": "La fille du même village",
-      "texte": "Émile Le Cadre est couvreur, Berthe Gicquel est lingère. Quand ils se marient, en 1928, tous les deux habitent déjà le Bois-Hervé."
-    },
-    {
-      "sosa": 4,
-      "titre": "Le même jour, ou presque",
-      "texte": "Émile et Yvonne sont nés tous les deux un 6 : lui le 6 mai 1933, elle le 6 décembre 1935."
+      "section": "Les erreurs dans les actes",
+      "faits": [
+        {
+          "sosa": 67,
+          "titre": "Deux ans de plus en trois ans",
+          "texte": "Françoise Jéhanno déclare trente-quatre ans à son mariage, en novembre 1840. Trois ans plus tard, à la naissance de Marie, elle n'en a que trente-six. D'après sa date de naissance, elle en avait trente-huit."
+        },
+        {
+          "sosa": 32,
+          "titre": "Mort deux fois",
+          "texte": "Mathurin Le Cadre meurt le 7 octobre 1879 d'après son acte de décès. Au mariage de son fils, en 1893, le maire écrit le 17 octobre."
+        },
+        {
+          "sosa": 32,
+          "titre": "Le maire s'est trompé de village",
+          "texte": "Sur l'acte de décès de Mathurin Le Cadre, le maire a d'abord écrit qu'il était né à Saint-Jean-Brévelay. Il a rayé et mis Guéhenno au-dessus."
+        }
+      ]
     }
   ]
 }
