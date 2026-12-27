@@ -96,7 +96,8 @@
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550464/daogrp/0/12"
         }
       ],
-      "preuve": "acte"
+      "preuve": "acte",
+      "description": "Couvreur au Bois-Hervé, le seul de la lignée à n'être pas cultivateur. Il épouse Berthe Gicquel, la fille des voisins : les deux familles vivaient au même village."
     },
     {
       "sosa": 9,
@@ -117,7 +118,8 @@
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550466/daogrp/0/14"
         }
       ],
-      "preuve": "acte"
+      "preuve": "acte",
+      "description": "Lingère au Bois-Hervé. Née à Guillac, elle vit au Bois-Hervé chez ses parents cultivateurs quand elle se marie, en 1928."
     },
     {
       "sosa": 10,
@@ -200,7 +202,8 @@
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550466/daogrp/0/14"
         }
       ],
-      "preuve": "acte"
+      "preuve": "acte",
+      "description": "Cultivateur au Bois-Hervé. Son père est mort quatorze ans avant son mariage ; c'est sa mère, veuve, qui est présente et consentante à l'acte."
     },
     {
       "sosa": 17,
@@ -233,7 +236,8 @@
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550466/daogrp/0/14"
         }
       ],
-      "preuve": "acte"
+      "preuve": "acte",
+      "description": "Elle habitait Paris avant son mariage, et revient se marier à Saint-Malo-des-Trois-Fontaines en janvier 1893. Ses deux parents étaient morts."
     },
     {
       "sosa": 18,
@@ -307,7 +311,7 @@
       "naissance": "30 novembre 1859",
       "metier": "Cultivatrice",
       "lieu_naissance": "Guéhenno",
-      "description": "Cultivatrice à Château-Neuf, à Guéhenno, avant son mariage."
+      "description": "Cultivatrice à Château-Neuf, à Guéhenno. Elle a trente ans à son mariage, deux de plus que son mari."
     },
     {
       "sosa": 22,
@@ -325,7 +329,7 @@
         }
       ],
       "lieu_naissance": "Saint-Allouestre",
-      "description": "Laboureur au village de Kator. Veuf de Louise Marie Rio, morte le 30 octobre 1886, il se remarie le 26 juin 1887."
+      "description": "Laboureur au village de Kator. Veuf de Louise Marie Rio, morte le 30 octobre 1886, il se remarie huit mois plus tard, le 26 juin 1887, à quarante-deux ans. Sa mère est présente et consentante."
     },
     {
       "sosa": 23,
@@ -362,7 +366,7 @@
       ],
       "naissance": "vers 1833",
       "lieu_naissance": "Guéhenno",
-      "description": "Cultivateur à Rivaterre-Neuve. Né à Guéhenno vers 1833, mort à 46 ans le 7 octobre 1879, époux de Marie Morvan."
+      "description": "Cultivateur à Rivaterre-Neuve. Né à Guéhenno vers 1833, mort à quarante-six ans le 7 octobre 1879. Son décès est déclaré par Jean Marie Le Blanc, quarante-sept ans, voisin et beau-frère."
     },
     {
       "sosa": 33,
@@ -390,7 +394,7 @@
       "lieu_naissance": "Kervau, Saint-Jean-Brévelay",
       "deces": "29 juillet 1901",
       "lieu_deces": "le Bois-Hervé, Saint-Malo-des-Trois-Fontaines",
-      "description": "Cultivatrice. Née au village de Kervau le 17 décembre 1843, morte au Bois-Hervé le 29 juillet 1901."
+      "description": "Cultivatrice. Née au village de Kervau le 17 décembre 1843, née la veille vers minuit. Veuve à trente-six ans, elle se remarie avec Joseph Choupin, cultivateur au Bois-Hervé, de vingt-quatre ans son cadet. Elle meurt au Bois-Hervé le 29 juillet 1901, chez son fils."
     },
     {
       "sosa": 34,
@@ -436,7 +440,7 @@
       "sosa": 41,
       "prenom": "Perrine Marie",
       "nom": "Ratiel",
-      "description": "Cultivatrice au village de Kerloi, à Guéhenno. Mariée le 16 février 1862, à 20 ans.",
+      "description": "Cultivatrice au village de Kerloi, à Guéhenno. Mineure à son mariage, à vingt ans, elle épouse un homme de trente ans du même village.",
       "preuve": "acte",
       "naissance": "8 juin 1841",
       "lieu_naissance": "Guéhenno"
@@ -533,7 +537,7 @@
       "sosa": 66,
       "prenom": "Yves",
       "nom": "Morvan",
-      "description": "Laboureur au village de Kervau, à Saint-Jean-Brévelay. Trente et un ans à la naissance de sa fille Marie, en décembre 1843.",
+      "description": "Laboureur au village de Kervau, à Saint-Jean-Brévelay. Trente et un ans à la naissance de sa fille Marie, en décembre 1843. Il est le seul de l'acte à savoir signer ; les témoins déclarent ne pas savoir.",
       "preuve": "acte",
       "sources": [
         {
