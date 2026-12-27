@@ -91,7 +91,7 @@ td button:hover { color: var(--c); }
   .tabs { width: 100%; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; gap: 6px; padding-bottom: 2px; }
   .tabs::-webkit-scrollbar { display: none; }
   .tabs button { flex: 0 0 auto; padding: 8px 14px; }
-  .vue { height: 62vh; }
+  .vue { height: 62vh; align-content: safe center; }
   .zoom { right: 10px; top: 10px; }
   .zoom button { padding: 10px 16px; }
   .fiche { padding: 14px; }
@@ -231,12 +231,13 @@ function cadrer(min) {
   zoomer(Math.max(min, Math.min(1, v.clientWidth / parseFloat(t.style.width), v.clientHeight / parseFloat(t.style.height))));
 }
 function depart() {
+  const etroit = window.matchMedia("(max-width: 900px)").matches;
   ouverts.clear();
-  ouvrir(1, generation(Math.max(...gens.keys())));
+  ouvrir(1, etroit ? 3 : generation(Math.max(...gens.keys())));
   choisi = 1;
   planter();
   dessiner();
-  cadrer(0.1);
+  cadrer(etroit ? 0.6 : 0.1);
   centrer(1);
 }
 function toutVoir() {
