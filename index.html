@@ -403,7 +403,7 @@ fetch(fichier ? `arbre-${encodeURIComponent(fichier)}.json` : "arbre.json", { ca
   $("actes").innerHTML = actes.map((a) => `<li><p class="lien">${esc(a.date)} · ${esc(a.commune)}</p><h2>${esc(a.titre)}</h2><p>${esc(a.dit)}</p><p><a href="${esc(a.lien)}" target="_blank" rel="noreferrer">Voir aux archives du Morbihan</a></p>${a.fichier ? `<img src="${esc(a.fichier)}" alt="${esc(a.titre)}" loading="lazy" onerror="this.remove()">` : ""}</li>`).join("");
   const faits = data.faits || [];
   document.querySelector('[data-vue="faits"]').hidden = !faits.length;
-  $("faits").innerHTML = faits.map((s) => `<section><h2>${esc(s.section)}</h2>${s.faits.map((f) => `<div><h3>${esc(f.titre)}</h3><p>${esc(f.texte)}</p><button data-aller="${f.sosa}">${esc(nomComplet(gens.get(f.sosa)))}</button></div>`).join("")}</section>`).join("");
+  $("faits").innerHTML = faits.map((s) => `<section><h2>${esc(s.section)}</h2>${s.faits.map((f) => `<div><h3>${esc(f.titre)}</h3><p>${esc(f.texte)}</p><button data-aller="${f.sosa}">${esc(nomComplet(gens.get(f.sosa)))}</button> <span class="lien">${lien(f.sosa)}</span></div>`).join("")}</section>`).join("");
   $("pistes").innerHTML = data.pistes.map((x) => `<li><h2>${esc(x.titre)}</h2><p>${esc(x.texte)}</p><button data-aller="${x.sosa}">Voir ${esc(nomComplet(gens.get(x.sosa)))} dans l'arbre</button></li>`).join("");
   lister();
   montrer("arbre");
