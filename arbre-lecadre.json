@@ -759,7 +759,7 @@
       "nom": "Morice",
       "preuve": "acte",
       "bref": "Marraine de Mathurin Jéhanno",
-      "description": "Le 7 mars 1772, à Bignan, elle est la marraine de Mathurin Jéhanno. Huit mois plus tard, elle épouse Mathurin Morvan. Son petit-fils Yves épousera la fille de son filleul.",
+      "description": "Née au village de Kercado, à Bignan, le 19 janvier 1752. Le 7 mars 1772, elle est la marraine de Mathurin Jéhanno, le fils de sa sœur Marguerite. Huit mois plus tard, à vingt ans, elle épouse Mathurin Morvan. Son petit-fils Yves épousera la fille de son filleul.",
       "sources": [
         {
           "nom": "Mariage de Mathurin Morvan et Jacquette Morice, Bignan, 27 novembre 1772",
@@ -768,8 +768,14 @@
         {
           "nom": "Baptême de Mathurin Jéhanno, Bignan, 6 mars 1772",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/150"
+        },
+        {
+          "nom": "Baptême de Jacquette Morice, Bignan, 19 janvier 1752",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/663"
         }
-      ]
+      ],
+      "naissance": "19 janvier 1752",
+      "lieu_naissance": "Bignan"
     },
     {
       "sosa": 266,
@@ -830,8 +836,8 @@
       "prenoms": "Marguerite",
       "nom": "Morice",
       "preuve": "acte",
-      "bref": "Mariée en 1769",
-      "description": "Fille de Guillaume Morice. Elle épouse Joseph Jéhanno à Bignan le 27 janvier 1769 et a Mathurin trois ans plus tard. Elle est très probablement la sœur de Jacquette Morice, la marraine de Mathurin.",
+      "bref": "Mariée à quatorze ans",
+      "description": "Née au village de Kercado, à Bignan, le 3 novembre 1754. Elle épouse Joseph Jéhanno le 27 janvier 1769, à quatorze ans, et a Mathurin à dix-sept. Sa sœur Jacquette est la marraine de l'enfant.",
       "sources": [
         {
           "nom": "Mariage de Joseph Jéhanno et Marguerite Morice, Bignan, 27 janvier 1769",
@@ -844,8 +850,15 @@
         {
           "nom": "Décès de Mathurin Jéhanno, Cruguel, 25 août 1829",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487ceab4d54/daogrp/0/137"
+        },
+        {
+          "nom": "Baptême de Marguerite Morice, Bignan, 3 novembre 1754",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/711"
         }
-      ]
+      ],
+      "naissance": "3 novembre 1754",
+      "lieu_naissance": "Bignan",
+      "note": "L'acte de mariage ne donne ni son âge ni le nom de sa mère. Aucune autre Marguerite Morice n'a été trouvée dans les baptêmes de Bignan de 1743 à 1755."
     },
     {
       "sosa": 528,
@@ -880,12 +893,24 @@
       "prenoms": "Guillaume",
       "nom": "Morice",
       "preuve": "acte",
-      "bref": "Il signe en 1772",
-      "description": "Père de Jacquette. Au mariage de sa fille, en 1772, il est le seul des présents à signer, en grosses lettres séparées.",
+      "bref": "Veuf, il se remarie en 1748",
+      "description": "Du village de Kercado, à Bignan. Veuf, il épouse Perrine Guillo, veuve elle aussi, le 23 février 1748. Il a Jacquette en 1752 et Marguerite en 1754. Il signe « g morice » en 1748, en 1752 et en 1772, alors que personne ne sait signer autour de lui. Il est deux fois dans l'arbre, par ses deux filles.",
       "sources": [
         {
           "nom": "Mariage de Mathurin Morvan et Jacquette Morice, Bignan, 27 novembre 1772",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/157"
+        },
+        {
+          "nom": "Mariage de Guillaume Morice et Perrine Guillo, Bignan, 23 février 1748",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/587"
+        },
+        {
+          "nom": "Baptême de Jacquette Morice, Bignan, 19 janvier 1752",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/663"
+        },
+        {
+          "nom": "Baptême de Marguerite Morice, Bignan, 3 novembre 1754",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/711"
         }
       ]
     },
@@ -894,12 +919,24 @@
       "prenoms": "Perrine",
       "nom": "Guillo",
       "preuve": "acte",
-      "bref": "Morte avant 1772",
-      "description": "Morte avant le mariage de sa fille Jacquette, en novembre 1772.",
+      "bref": "Veuve, elle se remarie en 1748",
+      "description": "Veuve, elle épouse Guillaume Morice à Bignan le 23 février 1748. Elle a Jacquette en 1752 et Marguerite en 1754. Elle est morte avant le mariage de Jacquette, en novembre 1772. Elle est deux fois dans l'arbre, par ses deux filles.",
       "sources": [
         {
           "nom": "Mariage de Mathurin Morvan et Jacquette Morice, Bignan, 27 novembre 1772",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/157"
+        },
+        {
+          "nom": "Mariage de Guillaume Morice et Perrine Guillo, Bignan, 23 février 1748",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/587"
+        },
+        {
+          "nom": "Baptême de Jacquette Morice, Bignan, 19 janvier 1752",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/663"
+        },
+        {
+          "nom": "Baptême de Marguerite Morice, Bignan, 3 novembre 1754",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/711"
         }
       ]
     },
@@ -908,12 +945,42 @@
       "prenoms": "Guillaume",
       "nom": "Morice",
       "preuve": "acte",
-      "bref": "Père de Marguerite",
-      "description": "Père de Marguerite, présent à son mariage en 1769. C'est très probablement le même homme que le père de Jacquette : même nom, même paroisse, et François Le Brazidec témoin des deux mariages. Un détail gêne : l'acte de 1769 dit que personne ne sait signer, et celui de 1772 porte sa signature.",
+      "bref": "Le même que le père de Jacquette",
+      "description": "C'est le même homme que le père de Jacquette : il est deux fois dans l'arbre, par ses deux filles. Présent au mariage de Marguerite, en 1769. L'acte dit ce jour-là que personne ne sait signer, mais Guillaume signe en 1748, en 1752 et en 1772.",
       "sources": [
         {
           "nom": "Mariage de Joseph Jéhanno et Marguerite Morice, Bignan, 27 janvier 1769",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/82"
+        },
+        {
+          "nom": "Mariage de Guillaume Morice et Perrine Guillo, Bignan, 23 février 1748",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/587"
+        },
+        {
+          "nom": "Baptême de Jacquette Morice, Bignan, 19 janvier 1752",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/663"
+        },
+        {
+          "nom": "Baptême de Marguerite Morice, Bignan, 3 novembre 1754",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/711"
+        }
+      ]
+    },
+    {
+      "sosa": 539,
+      "prenoms": "Perrine",
+      "nom": "Guillo",
+      "preuve": "acte",
+      "bref": "La même que la mère de Jacquette",
+      "description": "C'est la même femme que la mère de Jacquette : elle est deux fois dans l'arbre, par ses deux filles. Le baptême de Marguerite, en 1754, donne son nom.",
+      "sources": [
+        {
+          "nom": "Baptême de Marguerite Morice, Bignan, 3 novembre 1754",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/711"
+        },
+        {
+          "nom": "Mariage de Guillaume Morice et Perrine Guillo, Bignan, 23 février 1748",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/587"
         }
       ]
     }
@@ -948,11 +1015,6 @@
       "sosa": 6,
       "titre": "Les parents de Chantal",
       "texte": "On a leurs noms, Barbe et Runigo. Leurs prénoms, leurs dates et leurs communes de naissance ouvriront tout le côté maternel, encore vide."
-    },
-    {
-      "sosa": 269,
-      "titre": "Marguerite et Jacquette Morice, deux sœurs ?",
-      "texte": "Leurs baptêmes à Bignan, vers 1745-1750, diront si elles ont les mêmes parents. Yves Morvan et Françoise Jéhanno seraient alors cousins."
     },
     {
       "sosa": 268,
@@ -1019,6 +1081,30 @@
     "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755f242b/daogrp/0/77"
   ],
   "actes": [
+    {
+      "date": "23 février 1748",
+      "titre": "Mariage de Guillaume Morice et Perrine Guillo",
+      "commune": "Bignan",
+      "dit": "Registre de la paroisse, en haut de la page de droite. Tous les deux sont veufs, majeurs et de Bignan. Présents : Yvonne Le Haziff, belle-mère de la mariée, François Thébaut, François Le Brazidec et Jean Laniel. Le marié est le seul à signer : « g morice ». Le recteur a écrit 1728 au lieu de 1748.",
+      "fichier": "actes/1748-mariage-guillaume-morice-perrine-guillo-bignan.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/587"
+    },
+    {
+      "date": "19 janvier 1752",
+      "titre": "Baptême de Jacquette Morice",
+      "commune": "Bignan",
+      "dit": "Registre de la paroisse, sur la page de gauche. Née le jour même de Guillaume Morice et de Perrine Guillo, du village de Kercado. Parrain Yves Dannet, marraine Jacquette Moysan, de Kerleau. Seul le père signe : « g morice ».",
+      "fichier": "actes/1752-bapteme-jacquette-morice-bignan.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/663"
+    },
+    {
+      "date": "3 novembre 1754",
+      "titre": "Baptême de Marguerite Morice",
+      "commune": "Bignan",
+      "dit": "Registre de la paroisse, en bas de la page de gauche. Née le jour même de Guillaume Morice et de Perrine Guillo, du village de Kercado. Parrain Mathurin Olivo, de Saint-Allouestre, marraine Marguerite Pedrono. Ils ne savent pas signer.",
+      "fichier": "actes/1754-bapteme-marguerite-morice-bignan.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/711"
+    },
     {
       "date": "27 janvier 1769",
       "titre": "Mariage de Joseph Jéhanno et Marguerite Morice",
@@ -1199,8 +1285,13 @@
         },
         {
           "sosa": 265,
-          "titre": "Yves Morvan et Françoise Jéhanno, mariés en 1840, étaient sans doute cousins",
-          "texte": "La grand-mère d'Yves, Jacquette Morice, et celle de Françoise, Marguerite Morice, sont toutes les deux filles d'un Guillaume Morice, de Bignan. En 1772, Jacquette est la marraine du fils de Marguerite. Ce filleul est le père de Françoise."
+          "titre": "Yves Morvan et Françoise Jéhanno, mariés en 1840, ont des grands-mères sœurs",
+          "texte": "La grand-mère d'Yves, Jacquette Morice, et celle de Françoise, Marguerite Morice, sont nées des mêmes parents à Bignan, en 1752 et en 1754. En 1772, Jacquette est la marraine du fils de Marguerite. Ce filleul est le père de Françoise."
+        },
+        {
+          "sosa": 269,
+          "titre": "Marguerite Morice se marie à quatorze ans, en 1769",
+          "texte": "Baptisée le 3 novembre 1754, elle épouse Joseph Jéhanno le 27 janvier 1769. Son fils Mathurin naît quand elle a dix-sept ans."
         },
         {
           "sosa": 268,
@@ -1278,6 +1369,11 @@
       "section": "Les noms et les signatures",
       "faits": [
         {
+          "sosa": 530,
+          "titre": "Guillaume Morice signe « g morice » pendant vingt-quatre ans",
+          "texte": "La même signature est au bas de son mariage en 1748, du baptême de Jacquette en 1752 et du mariage de celle-ci en 1772. C'est elle qui prouve que c'est le même homme."
+        },
+        {
           "sosa": 16,
           "titre": "Le Cadre ou Lecadre : en 1928, le père et le fils ne signent pas pareil",
           "texte": "Au mariage de 1928, le père et le fils signent sur la même page. Le fils écrit Le Cadre en deux mots. Le père, Joseph, l'attache en un seul : Lecadre."
@@ -1327,6 +1423,11 @@
     {
       "section": "Les erreurs dans les actes",
       "faits": [
+        {
+          "sosa": 530,
+          "titre": "Le recteur de Bignan se trompe de vingt ans au mariage de Guillaume Morice, en 1748",
+          "texte": "Il écrit « mil sept cent vingt-huit ». L'acte est dans le registre de 1748, et le mariage suivant sur la page, du même jour, porte la bonne année."
+        },
         {
           "sosa": 67,
           "titre": "Françoise Jéhanno se rajeunit : deux ans de plus en trois ans, entre 1840 et 1843",
