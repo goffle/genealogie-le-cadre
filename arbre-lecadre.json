@@ -1,0 +1,680 @@
+{
+ "mis_a_jour": "2026-12-27",
+ "personnes": [
+  {
+   "sosa": 1,
+   "prenoms": "Pierre-Emmanuel",
+   "nom": "Le Cadre",
+   "preuve": "famille",
+   "bref": "Né à Ploërmel, à confirmer"
+  },
+  {
+   "sosa": 2,
+   "prenoms": "Émile",
+   "nom": "Le Cadre",
+   "preuve": "famille",
+   "bref": "Père de Pierre-Emmanuel"
+  },
+  {
+   "sosa": 3,
+   "prenoms": "Chantal",
+   "nom": "",
+   "preuve": "recoupe",
+   "bref": "Nom de naissance à trouver",
+   "note": "L’avis de décès d’Yvonne cite « Emile et Chantal » parmi ses enfants et leurs conjoints.",
+   "sources": [
+    {
+     "nom": "Avis de décès d’Yvonne, Morbihan, 14 décembre 2020 (Dans Nos Cœurs)",
+     "url": "https://www.dansnoscoeurs.fr/yvonne-le-cadre/3230300"
+    }
+   ]
+  },
+  {
+   "sosa": 4,
+   "prenoms": "Émile Augustin Marie",
+   "nom": "Le Cadre",
+   "naissance": "6 mai 1933",
+   "lieu_naissance": "Saint-Malo-des-Trois-Fontaines, Morbihan",
+   "deces": "18 juin 2007",
+   "lieu_deces": "Ploërmel, Morbihan",
+   "preuve": "recoupe",
+   "bref": "Mort à 74 ans",
+   "note": "Le lien avec Yvonne vient du nom et de la commune, pas encore d’un acte.",
+   "sources": [
+    {
+     "nom": "Fichier des décès de l’INSEE (matchID)",
+     "url": "https://deces.matchid.io/"
+    }
+   ]
+  },
+  {
+   "sosa": 5,
+   "prenoms": "Yvonne Marie Joséphine",
+   "nom": "Dano",
+   "naissance": "6 décembre 1935",
+   "lieu_naissance": "Helléan, Morbihan",
+   "deces": "12 décembre 2020",
+   "lieu_deces": "Ploërmel, Morbihan",
+   "preuve": "famille",
+   "bref": "Six enfants",
+   "note": "Son avis de décès cite six enfants, dont Emile. Ses obsèques ont lieu à Saint-Malo-des-Trois-Fontaines.",
+   "sources": [
+    {
+     "nom": "Avis de décès d’Yvonne, Morbihan, 14 décembre 2020 (Dans Nos Cœurs)",
+     "url": "https://www.dansnoscoeurs.fr/yvonne-le-cadre/3230300"
+    },
+    {
+     "nom": "Fichier des décès de l’INSEE (matchID)",
+     "url": "https://deces.matchid.io/"
+    }
+   ]
+  },
+  {
+   "sosa": 8,
+   "prenoms": "Émile",
+   "nom": "Le Cadre",
+   "naissance": "23 janvier 1907",
+   "lieu_naissance": "Saint-Malo-des-Trois-Fontaines, Morbihan",
+   "metier": "Couvreur",
+   "bref": "Couvreur au Bois-Hervé",
+   "note": "Né au village du Bois-Hervé. Il épouse Berthe le 16 septembre 1928, à vingt et un ans. Veuf, il se remarie le 12 mars 1941 avec Joséphine Marie Philomène Blouin.",
+   "sources": [
+    {
+     "nom": "Acte de naissance d’Émile Le Cadre, Saint-Malo-des-Trois-Fontaines, 23 janvier 1907",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880168ca5/daogrp/0/72"
+    },
+    {
+     "nom": "Acte de mariage Le Cadre – Gicquel, Saint-Malo-des-Trois-Fontaines, 16 septembre 1928",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta3028f30326eaa59b/daogrp/0/119"
+    },
+    {
+     "nom": "Recensement de 1931, Saint-Malo-des-Trois-Fontaines",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550466/daogrp/0/14"
+    },
+    {
+     "nom": "Recensement de 1921, Saint-Malo-des-Trois-Fontaines",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550464/daogrp/0/12"
+    }
+   ],
+   "preuve": "acte"
+  },
+  {
+   "sosa": 9,
+   "prenoms": "Berthe",
+   "nom": "Gicquel",
+   "naissance": "27 décembre 1904",
+   "lieu_naissance": "Guillac, Morbihan",
+   "metier": "Lingère",
+   "bref": "Lingère au Bois-Hervé",
+   "note": "Née à Guillac, elle habite déjà le Bois-Hervé au moment du mariage. Le recensement de 1931 la dit couturière.",
+   "sources": [
+    {
+     "nom": "Acte de mariage Le Cadre – Gicquel, Saint-Malo-des-Trois-Fontaines, 16 septembre 1928",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta3028f30326eaa59b/daogrp/0/119"
+    },
+    {
+     "nom": "Recensement de 1931, Saint-Malo-des-Trois-Fontaines",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550466/daogrp/0/14"
+    }
+   ],
+   "preuve": "acte"
+  },
+  {
+   "sosa": 10,
+   "prenoms": "Alexis",
+   "nom": "Dano",
+   "naissance": "12 août 1892",
+   "metier": "Cultivateur",
+   "bref": "Cultivateur au Fiellenc",
+   "note": "Né au village de la Ville-Sotte, à Guéhenno. Il habite le Fiellenc, en Helléan, quand il épouse Adrienne le 3 mai 1921.",
+   "sources": [
+    {
+     "nom": "Acte de naissance d’Alexis Dano, Guéhenno, 12 août 1892",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf4419a270f4527d8/daogrp/0/49"
+    },
+    {
+     "nom": "Acte de mariage Dano – Le Glévic, Helléan, 3 mai 1921",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta63ad8ced1df0ae06/daogrp/0/9"
+    },
+    {
+     "nom": "Recensement de 1931, Helléan",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3565455/daogrp/0/4"
+    }
+   ],
+   "preuve": "acte",
+   "lieu_naissance": "Guéhenno, Morbihan"
+  },
+  {
+   "sosa": 11,
+   "prenoms": "Adrienne",
+   "nom": "Le Glévic",
+   "naissance": "18 juin 1898",
+   "lieu_naissance": "Saint-Allouestre, Morbihan",
+   "metier": "Cultivatrice",
+   "bref": "Née au village de Kator",
+   "note": "Née à sept heures du matin au village de Kator. La marge de son acte dit son mariage avec Alexis, à Helléan, le 3 mai 1921.",
+   "sources": [
+    {
+     "nom": "Acte de naissance d’Adrienne Le Glévic, Saint-Allouestre, 18 juin 1898",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448875696bac/daogrp/0/51"
+    },
+    {
+     "nom": "Acte de mariage Dano – Le Glévic, Helléan, 3 mai 1921",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta63ad8ced1df0ae06/daogrp/0/9"
+    },
+    {
+     "nom": "Recensement de 1931, Helléan",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3565455/daogrp/0/4"
+    }
+   ],
+   "preuve": "acte"
+  },
+  {
+   "sosa": 16,
+   "prenoms": "Joseph Marie",
+   "nom": "Le Cadre",
+   "naissance": "8 août 1866",
+   "lieu_naissance": "Saint-Jean-Brévelay, Morbihan",
+   "metier": "Cultivateur",
+   "bref": "Cultivateur au Bois-Hervé",
+   "note": "Vingt-six ans à son mariage, en 1893 ; son père est alors mort depuis quatorze ans. Il déclare lui-même la naissance d’Émile en 1907.",
+   "sources": [
+    {
+     "nom": "Acte de mariage Le Cadre – Perrin, Saint-Malo-des-Trois-Fontaines, 11 janvier 1893",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83"
+    },
+    {
+     "nom": "Acte de naissance d’Émile Le Cadre, Saint-Malo-des-Trois-Fontaines, 23 janvier 1907",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880168ca5/daogrp/0/72"
+    },
+    {
+     "nom": "Acte de mariage Le Cadre – Gicquel, Saint-Malo-des-Trois-Fontaines, 16 septembre 1928",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta3028f30326eaa59b/daogrp/0/119"
+    },
+    {
+     "nom": "Recensement de 1921, Saint-Malo-des-Trois-Fontaines",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550464/daogrp/0/12"
+    },
+    {
+     "nom": "Recensement de 1931, Saint-Malo-des-Trois-Fontaines",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550466/daogrp/0/14"
+    }
+   ],
+   "preuve": "acte"
+  },
+  {
+   "sosa": 17,
+   "prenoms": "Marie Françoise",
+   "nom": "Perrin",
+   "naissance": "11 novembre 1862",
+   "lieu_naissance": "Saint-Malo-des-Trois-Fontaines, Morbihan",
+   "metier": "Cultivatrice",
+   "bref": "Elle vivait à Paris avant son mariage",
+   "note": "Elle habite le onzième arrondissement de Paris quand elle épouse Joseph, en 1893, à trente ans. Ses deux parents sont alors morts.",
+   "sources": [
+    {
+     "nom": "Acte de mariage Le Cadre – Perrin, Saint-Malo-des-Trois-Fontaines, 11 janvier 1893",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83"
+    },
+    {
+     "nom": "Acte de naissance d’Émile Le Cadre, Saint-Malo-des-Trois-Fontaines, 23 janvier 1907",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880168ca5/daogrp/0/72"
+    },
+    {
+     "nom": "Acte de mariage Le Cadre – Gicquel, Saint-Malo-des-Trois-Fontaines, 16 septembre 1928",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta3028f30326eaa59b/daogrp/0/119"
+    },
+    {
+     "nom": "Recensement de 1921, Saint-Malo-des-Trois-Fontaines",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550464/daogrp/0/12"
+    },
+    {
+     "nom": "Recensement de 1931, Saint-Malo-des-Trois-Fontaines",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550466/daogrp/0/14"
+    }
+   ],
+   "preuve": "acte"
+  },
+  {
+   "sosa": 18,
+   "prenoms": "Jean Marie",
+   "nom": "Gicquel",
+   "metier": "Cultivateur",
+   "preuve": "acte",
+   "bref": "Cultivateur au Bois-Hervé",
+   "note": "Présent et consentant au mariage de sa fille Berthe, en 1928. La famille a quitté Guillac pour le Bois-Hervé.",
+   "sources": [
+    {
+     "nom": "Acte de mariage Le Cadre – Gicquel, Saint-Malo-des-Trois-Fontaines, 16 septembre 1928",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta3028f30326eaa59b/daogrp/0/119"
+    }
+   ]
+  },
+  {
+   "sosa": 19,
+   "prenoms": "Françoise",
+   "nom": "Martin",
+   "metier": "Cultivatrice",
+   "preuve": "acte",
+   "bref": "Cultivatrice au Bois-Hervé",
+   "note": "Présente et consentante au mariage de sa fille Berthe, en 1928.",
+   "sources": [
+    {
+     "nom": "Acte de mariage Le Cadre – Gicquel, Saint-Malo-des-Trois-Fontaines, 16 septembre 1928",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta3028f30326eaa59b/daogrp/0/119"
+    }
+   ]
+  },
+  {
+   "sosa": 20,
+   "prenoms": "Vincent",
+   "nom": "Dano",
+   "preuve": "acte",
+   "bref": "Cultivateur à la Ville-Sotte",
+   "note": "Trente ans à la naissance d’Alexis, en 1892 ; c’est lui qui déclare la naissance. Présent au mariage de son fils en 1921.",
+   "sources": [
+    {
+     "nom": "Acte de naissance d’Alexis Dano, Guéhenno, 12 août 1892",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf4419a270f4527d8/daogrp/0/49"
+    },
+    {
+     "nom": "Acte de mariage Dano – Le Glévic, Helléan, 3 mai 1921",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta63ad8ced1df0ae06/daogrp/0/9"
+    }
+   ],
+   "naissance": "15 mai 1862",
+   "metier": "Cultivateur",
+   "lieu_naissance": "Guéhenno",
+   "description": "Cultivateur à la Ville-Éon, puis à la Ville-Sotte, à Guéhenno. Marié le 2 novembre 1890."
+  },
+  {
+   "sosa": 21,
+   "prenoms": "Andrée Marie Julienne",
+   "nom": "Charlo",
+   "preuve": "acte",
+   "bref": "Cultivatrice à la Ville-Sotte",
+   "note": "Trente-deux ans à la naissance d’Alexis, en 1892. Présente au mariage de son fils en 1921.",
+   "sources": [
+    {
+     "nom": "Acte de naissance d’Alexis Dano, Guéhenno, 12 août 1892",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf4419a270f4527d8/daogrp/0/49"
+    },
+    {
+     "nom": "Acte de mariage Dano – Le Glévic, Helléan, 3 mai 1921",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta63ad8ced1df0ae06/daogrp/0/9"
+    }
+   ],
+   "naissance": "30 novembre 1859",
+   "metier": "Cultivatrice",
+   "lieu_naissance": "Guéhenno",
+   "description": "Cultivatrice à Château-Neuf, à Guéhenno, avant son mariage."
+  },
+  {
+   "sosa": 22,
+   "prenoms": "Pierre",
+   "nom": "Le Glévic",
+   "naissance": "6 janvier 1845",
+   "metier": "Laboureur",
+   "preuve": "acte",
+   "bref": "Laboureur à Kator",
+   "note": "Cinquante-trois ans à la naissance d’Adrienne, en 1898 ; c’est lui qui déclare la naissance.",
+   "sources": [
+    {
+     "nom": "Acte de naissance d’Adrienne Le Glévic, Saint-Allouestre, 18 juin 1898",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448875696bac/daogrp/0/51"
+    }
+   ],
+   "lieu_naissance": "Saint-Allouestre",
+   "description": "Laboureur au village de Kator. Veuf de Louise Marie Rio, morte le 30 octobre 1886, il se remarie le 26 juin 1887."
+  },
+  {
+   "sosa": 23,
+   "prenoms": "Marie Julienne",
+   "nom": "Guillo",
+   "naissance": "9 février 1858",
+   "metier": "Ménagère",
+   "preuve": "acte",
+   "bref": "Ménagère à Kator",
+   "note": "Quarante ans à la naissance d’Adrienne, en 1898.",
+   "sources": [
+    {
+     "nom": "Acte de naissance d’Adrienne Le Glévic, Saint-Allouestre, 18 juin 1898",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448875696bac/daogrp/0/51"
+    }
+   ],
+   "lieu_naissance": "Pleugriffet",
+   "description": "Cultivatrice à Kerbernard, à Saint-Allouestre, avant son mariage."
+  },
+  {
+   "sosa": 32,
+   "prenoms": "Mathurin",
+   "nom": "Le Cadre",
+   "deces": "7 octobre 1879",
+   "lieu_deces": "Rivaterre-Neuve, Saint-Jean-Brévelay",
+   "preuve": "acte",
+   "bref": "Mort quatorze ans avant le mariage de son fils",
+   "note": "Nommé dans l’acte de mariage de Joseph, en 1893, qui donne la date et la commune de sa mort.",
+   "sources": [
+    {
+     "nom": "Acte de mariage Le Cadre – Perrin, Saint-Malo-des-Trois-Fontaines, 11 janvier 1893",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83"
+    }
+   ],
+   "naissance": "vers 1833",
+   "lieu_naissance": "Guéhenno",
+   "description": "Cultivateur à Rivaterre-Neuve. Né à Guéhenno vers 1833, mort à 46 ans le 7 octobre 1879, époux de Marie Morvan."
+  },
+  {
+   "sosa": 33,
+   "prenoms": "Marie",
+   "nom": "Morvan",
+   "naissance": "vers 1845",
+   "metier": "Cultivatrice",
+   "preuve": "acte",
+   "bref": "Veuve, présente au mariage de son fils",
+   "note": "Quarante-huit ans en 1893, veuve, domiciliée à Saint-Malo-des-Trois-Fontaines, présente et consentante au mariage de Joseph.",
+   "sources": [
+    {
+     "nom": "Acte de mariage Le Cadre – Perrin, Saint-Malo-des-Trois-Fontaines, 11 janvier 1893",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83"
+    }
+   ]
+  },
+  {
+   "sosa": 34,
+   "prenoms": "Jean François",
+   "nom": "Perrin",
+   "deces": "20 août 1875",
+   "preuve": "acte",
+   "bref": "Mort quand sa fille avait douze ans",
+   "note": "Nommé dans l’acte de mariage de Marie Françoise, en 1893, qui donne la date de sa mort.",
+   "sources": [
+    {
+     "nom": "Acte de mariage Le Cadre – Perrin, Saint-Malo-des-Trois-Fontaines, 11 janvier 1893",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83"
+    }
+   ]
+  },
+  {
+   "sosa": 35,
+   "prenoms": "Marie Anne",
+   "nom": "Breteseille",
+   "deces": "17 janvier 1890",
+   "lieu_deces": "Saint-Malo-des-Trois-Fontaines, Morbihan",
+   "preuve": "acte",
+   "bref": "Morte trois ans avant le mariage de sa fille",
+   "note": "Nommée dans l’acte de mariage de Marie Françoise, en 1893. Son nom est difficile à lire ; l’orthographe reste à confirmer.",
+   "sources": [
+    {
+     "nom": "Acte de mariage Le Cadre – Perrin, Saint-Malo-des-Trois-Fontaines, 11 janvier 1893",
+     "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83"
+    }
+   ]
+  },
+  {
+   "sosa": 40,
+   "prenom": "Vincent",
+   "nom": "Dano",
+   "description": "Cultivateur au village de Kerloi, à Guéhenno. Marié le 16 février 1862, à 30 ans.",
+   "preuve": "acte",
+   "naissance": "12 avril 1832",
+   "lieu_naissance": "Guéhenno"
+  },
+  {
+   "sosa": 41,
+   "prenom": "Perrine Marie",
+   "nom": "Ratiel",
+   "description": "Cultivatrice au village de Kerloi, à Guéhenno. Mariée le 16 février 1862, à 20 ans.",
+   "preuve": "acte",
+   "naissance": "8 juin 1841",
+   "lieu_naissance": "Guéhenno"
+  },
+  {
+   "sosa": 42,
+   "prenom": "Mathurin",
+   "nom": "Charlo",
+   "description": "Son nom est donné au mariage de sa fille Andrée, à Guéhenno, le 2 novembre 1890.",
+   "preuve": "acte"
+  },
+  {
+   "sosa": 43,
+   "prenom": "Jeanne Marie",
+   "nom": "Martin",
+   "description": "Son nom est donné au mariage de sa fille Andrée, à Guéhenno, le 2 novembre 1890.",
+   "preuve": "acte"
+  },
+  {
+   "sosa": 44,
+   "prenom": "François",
+   "nom": "Le Glévic",
+   "deces": "2 février 1871",
+   "lieu_deces": "Saint-Allouestre",
+   "description": "Mort à Saint-Allouestre le 2 février 1871, seize ans avant le second mariage de son fils Pierre.",
+   "preuve": "acte"
+  },
+  {
+   "sosa": 45,
+   "prenom": "Jeanne Marie",
+   "nom": "Le Brazil",
+   "description": "Ménagère au village de Coffornot, à Saint-Allouestre. Présente et consentante au mariage de son fils le 26 juin 1887. Le nom est difficile à lire sur l'acte.",
+   "preuve": "acte"
+  },
+  {
+   "sosa": 46,
+   "prenom": "Yves",
+   "nom": "Guillo",
+   "deces": "23 novembre 1875",
+   "lieu_deces": "Saint-Allouestre",
+   "description": "Mort à Saint-Allouestre le 23 novembre 1875, douze ans avant le mariage de sa fille Marie Julienne.",
+   "preuve": "acte"
+  },
+  {
+   "sosa": 47,
+   "prenom": "Brigitte",
+   "nom": "Maugan",
+   "description": "Ménagère à Kerbernard, à Saint-Allouestre. Présente et consentante au mariage de sa fille le 26 juin 1887. Le nom est difficile à lire sur l'acte.",
+   "preuve": "acte"
+  },
+  {
+   "sosa": 64,
+   "prenom": "Mathurin",
+   "nom": "Le Cadre",
+   "description": "Déjà mort en 1879, quand on déclare le décès de son fils Mathurin à Saint-Jean-Brévelay.",
+   "preuve": "acte"
+  },
+  {
+   "sosa": 65,
+   "prenom": "Marie",
+   "nom": "Caudal",
+   "description": "Déjà morte en 1879, quand on déclare le décès de son fils Mathurin à Saint-Jean-Brévelay.",
+   "preuve": "acte"
+  },
+  {
+   "sosa": 80,
+   "prenom": "Aubin",
+   "nom": "Dano",
+   "description": "Cultivateur au village de la Villéon, à Guéhenno. Vivant au mariage de son fils, le 16 février 1862.",
+   "preuve": "acte"
+  },
+  {
+   "sosa": 81,
+   "prenom": "Marie",
+   "nom": "Nouvel",
+   "description": "Cultivatrice au village de la Villéon, à Guéhenno. Vivante au mariage de son fils, le 16 février 1862.",
+   "preuve": "acte"
+  },
+  {
+   "sosa": 82,
+   "prenom": "Vincent",
+   "nom": "Ratiel",
+   "description": "Cultivateur à Châteauneuf, à Guéhenno. Vivant au mariage de sa fille, le 16 février 1862.",
+   "preuve": "acte"
+  },
+  {
+   "sosa": 83,
+   "prenom": "Marie",
+   "nom": "Evry",
+   "description": "Cultivatrice à Châteauneuf, à Guéhenno. Vivante au mariage de sa fille, le 16 février 1862.",
+   "preuve": "acte"
+  }
+ ],
+ "pistes": [
+  {
+   "sosa": 4,
+   "titre": "Prouver la naissance d'Émile en 1933",
+   "texte": "L'acte de naissance de 1933 n'est pas en ligne. Il faut l'écrire à la mairie de Saint-Malo-des-Trois-Fontaines."
+  },
+  {
+   "sosa": 3,
+   "titre": "Le nom de famille de Chantal",
+   "texte": "Son mariage a moins de soixante-quinze ans, il n'est pas consultable. Un faire-part ou la famille le donnera."
+  },
+  {
+   "sosa": 33,
+   "titre": "Les parents de Marie Morvan",
+   "texte": "Son mariage avec Mathurin Le Cadre n'est ni à Saint-Jean-Brévelay ni dans les tables de 1863 à 1872. Il est sans doute dans sa commune à elle."
+  },
+  {
+   "sosa": 32,
+   "titre": "La naissance de Mathurin Le Cadre à Guéhenno",
+   "texte": "Il est né à Guéhenno vers 1833. L'acte donnera l'âge et le métier de ses parents."
+  },
+  {
+   "sosa": 80,
+   "titre": "Le mariage d'Aubin Dano et de Marie Nouvel",
+   "texte": "À Guéhenno, avant 1832. Les tables décennales de 1823 à 1832 restent à lire."
+  },
+  {
+   "sosa": 44,
+   "titre": "Le mariage de François Le Glévic et de Jeanne Marie Le Brazil",
+   "texte": "À Saint-Allouestre, avant 1845. Les tables de 1833 à 1842 restent à lire."
+  },
+  {
+   "sosa": 46,
+   "titre": "Le mariage d'Yves Guillo et de Brigitte Maugan",
+   "texte": "À Pleugriffet, avant 1858. Les tables de 1843 à 1852 restent à lire."
+  }
+ ],
+ "parcours": [],
+ "lieux": {
+  "Saint-Malo-des-Trois-Fontaines": [
+   48.0145,
+   -2.4741
+  ],
+  "Helléan": [
+   47.9676,
+   -2.4808
+  ],
+  "Ploërmel": [
+   47.9167,
+   -2.3769
+  ],
+  "Guillac": [
+   47.9188,
+   -2.4861
+  ],
+  "Saint-Allouestre": [
+   47.9092,
+   -2.7349
+  ],
+  "Saint-Jean-Brévelay": [
+   47.8314,
+   -2.7243
+  ],
+  "Guéhenno": [
+   47.8868,
+   -2.6534
+  ],
+  "Pleugriffet": [
+   47.9924,
+   -2.6896
+  ]
+ },
+ "sources": [
+  "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta198ad3f4553dc250/daogrp/0/100",
+  "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5e778f8deaff403f/daogrp/0/146",
+  "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755f242b/daogrp/0/77"
+ ],
+ "actes": [
+  {
+   "date": "16 février 1862",
+   "titre": "Mariage de Vincent Dano et de Perrine Marie Ratiel",
+   "commune": "Guéhenno",
+   "dit": "Vincent Dano, 30 ans, est fils d'Aubin Dano et de Marie Nouvel. Perrine Marie Ratiel, 20 ans, est fille de Vincent Ratiel et de Marie Evry.",
+   "fichier": "actes/1862-mariage-dano-ratiel-guehenno.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/405"
+  },
+  {
+   "date": "7 octobre 1879",
+   "titre": "Décès de Mathurin Le Cadre",
+   "commune": "Saint-Jean-Brévelay",
+   "dit": "Mathurin Le Cadre, 46 ans, né à Guéhenno, époux de Marie Morvan, est fils de feu Mathurin Le Cadre et de feue Marie Caudal.",
+   "fichier": "actes/1879-deces-mathurin-le-cadre-saint-jean-brevelay.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta198ad3f4553dc250/daogrp/0/100"
+  },
+  {
+   "date": "26 juin 1887",
+   "titre": "Mariage de Pierre Le Glévic et de Marie Julienne Guillo",
+   "commune": "Saint-Allouestre",
+   "dit": "Pierre Le Glévic, né le 6 janvier 1845, est fils de feu François Le Glévic et de Jeanne Marie Le Brazil. Marie Julienne Guillo, née à Pleugriffet le 9 février 1858, est fille de feu Yves Guillo et de Brigitte Maugan.",
+   "fichier": "actes/1887-mariage-le-glevic-guillo-saint-allouestre.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755f242b/daogrp/0/77"
+  },
+  {
+   "date": "2 novembre 1890",
+   "titre": "Mariage de Vincent Marie Dano et d'Andrée Marie Julienne Charlo",
+   "commune": "Guéhenno",
+   "dit": "Vincent Marie Dano, né le 15 mai 1862, est fils de Vincent Dano et de Marie Perrine Ratiel. Andrée Marie Julienne Charlo, née le 30 novembre 1859, est fille de Mathurin Charlo et de Jeanne Marie Martin.",
+   "fichier": "actes/1890-mariage-dano-charlo-guehenno.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5e778f8deaff403f/daogrp/0/146"
+  },
+  {
+   "date": "13 août 1892",
+   "titre": "Naissance d'Alexis Vincent Marie Dano",
+   "commune": "Guéhenno",
+   "dit": "Né à la Ville-Sotte le 12 août 1892, fils de Vincent Dano, 30 ans, et d'Andrée Marie Julienne Charlo, 32 ans.",
+   "fichier": "actes/1892-naissance-alexis-dano-guehenno.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf4419a270f4527d8/daogrp/0/49"
+  },
+  {
+   "date": "11 janvier 1893",
+   "titre": "Mariage de Joseph Marie Le Cadre et de Marie Françoise Perrin",
+   "commune": "Saint-Malo-des-Trois-Fontaines",
+   "dit": "Joseph Marie Le Cadre, 26 ans, né à Saint-Jean-Brévelay le 8 août 1866, est fils de feu Mathurin Le Cadre et de Marie Morvan. Marie Françoise Perrin, 30 ans, est fille de feu Jean François Perrin et de feue Marie Anne Breteseille.",
+   "fichier": "actes/1893-mariage-le-cadre-perrin-saint-malo-des-trois-fontaines.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83"
+  },
+  {
+   "date": "18 juin 1898",
+   "titre": "Naissance d'Adrienne Marie Josèphe Le Glévic",
+   "commune": "Saint-Allouestre",
+   "dit": "Née au village de Kator, fille de Pierre Le Glévic, 53 ans, laboureur, et de Marie Julienne Guillo, 40 ans.",
+   "fichier": "actes/1898-naissance-adrienne-le-glevic-saint-allouestre.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448875696bac/daogrp/0/51"
+  },
+  {
+   "date": "23 janvier 1907",
+   "titre": "Naissance d'Émile Joseph Jean Marie Le Cadre",
+   "commune": "Saint-Malo-des-Trois-Fontaines",
+   "dit": "Né au Bois-Hervé, fils de Joseph Marie Le Cadre, 40 ans, cultivateur, et de Marie Françoise Perrin, 44 ans.",
+   "fichier": "actes/1907-naissance-emile-le-cadre-saint-malo-des-trois-fontaines.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880168ca5/daogrp/0/72"
+  },
+  {
+   "date": "3 mai 1921",
+   "titre": "Mariage d'Alexis Dano et d'Adrienne Le Glévic",
+   "commune": "Helléan",
+   "dit": "Alexis Vincent Marie Dano, né à Guéhenno le 12 août 1892, cultivateur au Fiellenc, fils de Vincent Dano et d'Andrée Marie Julienne Charlo, présents.",
+   "fichier": "actes/1921-mariage-dano-le-glevic-hellean.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta63ad8ced1df0ae06/daogrp/0/9"
+  },
+  {
+   "date": "16 septembre 1928",
+   "titre": "Mariage d'Émile Le Cadre et de Berthe Gicquel",
+   "commune": "Saint-Malo-des-Trois-Fontaines",
+   "dit": "Émile Le Cadre, couvreur, épouse Berthe Marie Françoise Gicquel, lingère, née à Guillac le 27 décembre 1904, fille de Jean Marie Gicquel et de Françoise Martin, cultivateurs au Bois-Hervé.",
+   "fichier": "actes/1928-mariage-le-cadre-gicquel-saint-malo-des-trois-fontaines.jpg",
+   "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta3028f30326eaa59b/daogrp/0/119"
+  }
+ ]
+}
