@@ -386,7 +386,7 @@ $("vue").addEventListener("pointerdown", (e) => {
 $("vue").addEventListener("click", (e) => { if ($("vue").classList.contains("tire")) e.stopPropagation(); }, true);
 $("q").addEventListener("input", lister);
 
-fetch(fichier ? `arbre-${encodeURIComponent(fichier)}.json` : "arbre.json").then((r) => r.json()).then((data) => {
+fetch(fichier ? `arbre-${encodeURIComponent(fichier)}.json` : "arbre.json", { cache: "no-cache" }).then((r) => r.json()).then((data) => {
   for (const p of data.personnes) gens.set(p.sosa, p);
   ({ lieux, parcours } = data);
   if (fichier) {
