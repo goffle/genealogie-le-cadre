@@ -544,7 +544,7 @@
     {
       "sosa": 66,
       "nom": "Morvan",
-      "description": "Laboureur au village de Kervau, à Saint-Jean-Brévelay. Trente et un ans à la naissance de sa fille Marie, en décembre 1843. Il est le seul de l'acte à savoir signer ; les témoins déclarent ne pas savoir.",
+      "description": "Laboureur au village de Kervau en 1843, maçon à sa mort. Il meurt à cinq heures du matin, le 8 août 1869, à cinquante-huit ans, à Rivaterre-Neuve, le hameau où sa fille Marie tiendra plus tard la ferme avec Mathurin Le Cadre.",
       "preuve": "acte",
       "sources": [
         {
@@ -554,17 +554,25 @@
         {
           "nom": "Acte de naissance de Marie Morvan, Saint-Jean-Brévelay, 17 décembre 1843",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/19"
+        },
+        {
+          "nom": "Acte de décès d'Yves Morvan, Saint-Jean-Brévelay, 9 août 1869",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/81"
         }
       ],
-      "naissance": "vers 1812",
-      "metier": "Laboureur",
-      "prenoms": "Yves"
+      "naissance": "vers 1811",
+      "metier": "Maçon",
+      "prenoms": "Yves",
+      "lieu_naissance": "Saint-Jean-Brévelay",
+      "deces": "8 août 1869",
+      "lieu_deces": "Rivaterre-Neuve, Saint-Jean-Brévelay",
+      "bref": "Mort à Rivaterre-Neuve"
     },
     {
       "sosa": 67,
       "nom": "Jéhanno",
-      "description": "Trente-six ans à la naissance de sa fille Marie, en décembre 1843, à Kervau. L'acte de décès de Marie, en 1901, nomme sa mère Jeanne Anot : les deux actes ne disent pas la même chose.",
-      "preuve": "recoupe",
+      "description": "Trente-six ans à la naissance de sa fille Marie, en décembre 1843, à Kervau. Deux actes la nomment comme femme d'Yves Morvan, celui de 1843 et celui de son décès en 1869. L'acte de décès de Marie, en 1901, nomme sa mère Jeanne Anot : ce dernier se trompe.",
+      "preuve": "acte",
       "sources": [
         {
           "nom": "Acte de naissance de Marie Morvan, Saint-Jean-Brévelay, 17 décembre 1843",
@@ -573,10 +581,42 @@
         {
           "nom": "Acte de décès de Marie Morvan, Saint-Malo-des-Trois-Fontaines, 29 juillet 1901",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/17"
+        },
+        {
+          "nom": "Acte de décès d'Yves Morvan, Saint-Jean-Brévelay, 9 août 1869",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/81"
         }
       ],
       "naissance": "vers 1807",
       "prenoms": "Françoise"
+    },
+    {
+      "sosa": 132,
+      "prenoms": "Joseph",
+      "nom": "Morvan",
+      "preuve": "acte",
+      "bref": "Mort avant 1869",
+      "description": "Déjà mort en août 1869, quand on déclare le décès de son fils Yves à Saint-Jean-Brévelay.",
+      "sources": [
+        {
+          "nom": "Acte de décès d'Yves Morvan, Saint-Jean-Brévelay, 9 août 1869",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/81"
+        }
+      ]
+    },
+    {
+      "sosa": 133,
+      "prenoms": "Perrine",
+      "nom": "Le Clézio",
+      "preuve": "acte",
+      "bref": "Nommée au décès de son fils",
+      "description": "Nommée dans l'acte de décès de son fils Yves, en août 1869. Son prénom se lit mal, Perrine ou Brigitte.",
+      "sources": [
+        {
+          "nom": "Acte de décès d'Yves Morvan, Saint-Jean-Brévelay, 9 août 1869",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/81"
+        }
+      ]
     }
   ],
   "pistes": [
@@ -611,9 +651,14 @@
       "texte": "À Pleugriffet, avant 1858. Les tables de 1843 à 1852 restent à lire."
     },
     {
+      "sosa": 132,
+      "titre": "Remonter chez les Morvan de Rivaterre-Neuve",
+      "texte": "Joseph Morvan et Perrine Le Clézio ont eu Yves vers 1811 à Saint-Jean-Brévelay. Leur mariage et la naissance d'Yves sont à chercher dans les registres d'avant 1813."
+    },
+    {
       "sosa": 67,
-      "titre": "La mère de Marie Morvan",
-      "texte": "Sa naissance en 1843 nomme Françoise Jéhanno, son décès en 1901 nomme Jeanne Anot. Le mariage d'Yves Morvan, à chercher à Saint-Jean-Brévelay avant 1843, tranchera."
+      "titre": "Les parents de Françoise Jéhanno",
+      "texte": "Elle est née vers 1807. Son mariage avec Yves Morvan n'est pas à Saint-Jean-Brévelay entre 1823 et 1842 : il est sans doute dans sa commune à elle, qui reste à trouver."
     }
   ],
   "parcours": [],
@@ -752,6 +797,14 @@
       "dit": "Acte n°103. Yves Morvan, trente et un ans, laboureur au village de Kervau, présente une fille née la veille vers minuit, de lui et de Françoise Jéhanno, trente-six ans, son épouse. On lui donne le prénom de Marie. Mathurin Morvan, quarante ans, maçon du même village, est témoin.",
       "fichier": "actes/1843-naissance-marie-morvan-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/19"
+    },
+    {
+      "date": "9 août 1869",
+      "titre": "Décès d'Yves Morvan",
+      "commune": "Saint-Jean-Brévelay",
+      "dit": "Acte n°34. Yves Morvan, né à Saint-Jean-Brévelay, cinquante-huit ans, maçon, mort la veille à cinq heures du matin à Rivaterre-Neuve, époux de Françoise Jéhanno, fils de feu Joseph Morvan et de Perrine Le Clézio.",
+      "fichier": "actes/1869-deces-yves-morvan-saint-jean-brevelay.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/81"
     }
   ]
 }
