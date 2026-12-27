@@ -20,13 +20,18 @@ header a { color: var(--muted); text-decoration: none; }
 h1 { margin: 0; font-size: 1.6rem; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; text-align: left; }
 :focus-visible { outline: 2px solid var(--c); outline-offset: 2px; }
-.rail { position: fixed; z-index: 10; left: 12px; top: 12px; bottom: 12px; width: 76px; display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 18px 0; background: var(--bg); border: 1px solid var(--line); border-radius: 26px; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 6px 20px rgba(0,0,0,.03); }
-.rail button { position: relative; width: 46px; height: 46px; display: grid; place-items: center; border-radius: 14px; color: var(--muted); }
+.rail { position: fixed; z-index: 10; left: 12px; top: 12px; bottom: 12px; width: 84px; display: flex; flex-direction: column; justify-content: center; gap: 2px; padding: 18px 10px; background: var(--bg); border: 1px solid var(--line); border-radius: 26px; box-shadow: 0 1px 2px rgba(0,0,0,.04), 0 6px 20px rgba(0,0,0,.03); overflow: hidden; transition: width .3s cubic-bezier(.2,.8,.2,1); }
+.rail:hover, .rail:focus-within { width: 262px; }
+.rail button { position: relative; display: flex; align-items: baseline; gap: 14px; width: 100%; height: 56px; padding: 0 10px; border-radius: 16px; color: var(--muted); text-align: left; }
 .rail button:hover { background: var(--hover); color: var(--ink); }
-.rail button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
-.rail svg { width: 22px; height: 22px; }
-.rail .tip { display: none; position: absolute; left: calc(100% + 12px); top: 50%; transform: translateY(-50%); white-space: nowrap; background: var(--ink); color: var(--bg); font-size: 13px; font-weight: 500; padding: 6px 10px; border-radius: 10px; box-shadow: 0 4px 14px rgba(0,0,0,.15); pointer-events: none; }
-.rail button:hover .tip { display: block; }
+.rail button[aria-pressed="true"] { color: var(--ink); }
+.rail button[aria-pressed="true"] .chiffre { color: var(--ink); }
+.rail button[aria-pressed="true"]::before { content: ""; position: absolute; left: 0; top: 14px; bottom: 14px; width: 3px; border-radius: 2px; background: var(--ink); }
+.rail .chiffre { flex: none; width: 44px; text-align: right; font-family: var(--serif); font-size: 26px; line-height: 56px; letter-spacing: -.02em; color: var(--muted); font-variant-numeric: tabular-nums; }
+.rail .mot { min-width: 0; opacity: 0; transform: translateX(-6px); transition: opacity .22s ease .04s, transform .3s cubic-bezier(.2,.8,.2,1); white-space: nowrap; }
+.rail:hover .mot, .rail:focus-within .mot { opacity: 1; transform: none; }
+.rail .mot b { display: block; font-size: 14px; font-weight: 600; line-height: 1.2; }
+.rail .mot span { display: block; font-size: 12px; color: var(--muted); line-height: 1.5; }
 main { padding-left: 104px; }
 .tabs { display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 16px; }
 .tabs button { padding: 6px 14px; border-radius: 999px; color: var(--muted); }
@@ -92,8 +97,11 @@ td button:hover { color: var(--c); }
 .pistes p { margin: 2px 0; }
 .pistes button { color: var(--c); padding: 0; }
 @media (max-width: 760px) {
-  .rail { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; height: 62px; flex-direction: row; justify-content: space-around; padding: 0 6px; border-radius: 20px; }
-  .rail .tip { display: none !important; }
+  .rail, .rail:hover, .rail:focus-within { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; height: 66px; flex-direction: row; justify-content: space-around; padding: 0 6px; border-radius: 20px; }
+  .rail button { width: auto; height: 100%; padding: 0 12px; justify-content: center; }
+  .rail button::before { display: none; }
+  .rail .chiffre { width: auto; font-size: 22px; }
+  .rail .mot { display: none; }
   main { padding-left: 10px; padding-right: 10px; padding-bottom: 94px; }
 }
 @media (max-width: 900px) { .arbre { grid-template-columns: minmax(0, 1fr); } .vue { height: 55vh; min-height: 0; } .fiche { position: static; } .parcours { grid-template-columns: minmax(0, 1fr); } .parcours .carte-geo, .carte-geo { position: static; height: 45vh; min-height: 0; } }
@@ -118,7 +126,7 @@ td button:hover { color: var(--c); }
 </style>
 </head>
 <body>
-<nav class="rail" aria-label="Vues"><button data-vue="arbre" aria-label="Arbre" title="Arbre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-5M6 16h12M6 16v-3M18 16v-3M3 8h6M15 8h6M3 8V5M9 8V5M15 8V5M21 8V5M6 13V8M18 13V8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">Arbre</span></button><button data-vue="personnes" aria-label="Personnes" title="Personnes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">Personnes</span></button><button data-vue="lieux" aria-label="Carte" title="Carte"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.6 7-11a7 7 0 1 0-14 0c0 5.4 7 11 7 11Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="10" r="2.6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="tip">Carte</span></button><button data-vue="parcours" aria-label="Soldats" title="Soldats"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.4-3 8.3-7 10-4-1.7-7-5.6-7-10V6l7-3Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="tip">Soldats</span></button><button data-vue="actes" aria-label="Actes" title="Actes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7V3Z" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M14 3v4h4M10 12h6M10 16h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">Actes</span></button><button data-vue="pistes" aria-label="À trouver" title="À trouver"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M16 16l4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span class="tip">À trouver</span></button></nav>
+<nav class="rail" aria-label="Vues"><button data-vue="arbre" aria-label="Arbre"><span class="chiffre" data-compte="arbre">·</span><span class="mot"><b>Arbre</b><span>Qui descend de qui</span></span></button><button data-vue="personnes" aria-label="Personnes"><span class="chiffre" data-compte="personnes">·</span><span class="mot"><b>Personnes</b><span>Tout le monde, par ordre</span></span></button><button data-vue="lieux" aria-label="Carte"><span class="chiffre" data-compte="lieux">·</span><span class="mot"><b>Carte</b><span>Où ils ont vécu</span></span></button><button data-vue="parcours" aria-label="Soldats"><span class="chiffre" data-compte="parcours">·</span><span class="mot"><b>Soldats</b><span>Ceux qui sont partis</span></span></button><button data-vue="actes" aria-label="Actes"><span class="chiffre" data-compte="actes">·</span><span class="mot"><b>Actes</b><span>Ce qu'on a lu de nos yeux</span></span></button><button data-vue="pistes" aria-label="À trouver"><span class="chiffre" data-compte="pistes">·</span><span class="mot"><b>À trouver</b><span>Ce qu'on ne sait pas encore</span></span></button></nav>
 <main>
   <header><h1 id="titre">Généalogie</h1>
     
@@ -395,6 +403,13 @@ fetch(fichier ? `arbre-${encodeURIComponent(fichier)}.json` : "arbre.json").then
   document.querySelector('[data-vue="actes"]').hidden = !actes.length;
   $("actes").innerHTML = actes.map((a) => `<li><p class="lien">${esc(a.date)} · ${esc(a.commune)}</p><h2>${esc(a.titre)}</h2><p>${esc(a.dit)}</p><p><a href="${esc(a.lien)}" target="_blank" rel="noreferrer">Voir aux archives du Morbihan</a></p>${a.fichier ? `<img src="${esc(a.fichier)}" alt="${esc(a.titre)}" loading="lazy" onerror="this.remove()">` : ""}</li>`).join("");
   $("pistes").innerHTML = data.pistes.map((x) => `<li><h2>${esc(x.titre)}</h2><p>${esc(x.texte)}</p><button data-aller="${x.sosa}">Voir ${esc(nomComplet(gens.get(x.sosa)))} dans l'arbre</button></li>`).join("");
+  const compte = (k, n) => { const e = document.querySelector(`[data-compte="${k}"]`); if (e) e.textContent = n; };
+  compte("arbre", new Set([...gens.values()].map((p) => generation(p.sosa))).size);
+  compte("personnes", gens.size);
+  compte("lieux", Object.keys(lieux).length);
+  compte("parcours", parcours.length);
+  compte("actes", actes.length);
+  compte("pistes", data.pistes.length);
   lister();
   montrer("arbre");
   depart();

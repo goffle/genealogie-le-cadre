@@ -544,7 +544,7 @@
     {
       "sosa": 66,
       "nom": "Morvan",
-      "description": "Laboureur au village de Kervau en 1843, maçon à sa mort. Il meurt à cinq heures du matin, le 8 août 1869, à cinquante-huit ans, à Rivaterre-Neuve, le hameau où sa fille Marie tiendra plus tard la ferme avec Mathurin Le Cadre.",
+      "description": "Né le 26 mai 1812 à Saint-Jean-Brévelay. Laboureur au village de Kervau, maçon à la fin de sa vie. Il épouse Françoise Jéhanno à Bignan le 22 novembre 1840, à vingt-huit ans ; son père Joseph est là et donne son consentement. Il meurt à cinquante-huit ans, le 8 août 1869, à Rivaterre-Neuve, le hameau où sa fille Marie tiendra plus tard la ferme avec Mathurin Le Cadre.",
       "preuve": "acte",
       "sources": [
         {
@@ -558,9 +558,13 @@
         {
           "nom": "Acte de décès d'Yves Morvan, Saint-Jean-Brévelay, 9 août 1869",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/81"
+        },
+        {
+          "nom": "Acte de mariage d'Yves Morvan et Françoise Jéhanno, Bignan, 22 novembre 1840",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/524"
         }
       ],
-      "naissance": "vers 1811",
+      "naissance": "26 mai 1812",
       "metier": "Maçon",
       "prenoms": "Yves",
       "lieu_naissance": "Saint-Jean-Brévelay",
@@ -571,7 +575,7 @@
     {
       "sosa": 67,
       "nom": "Jéhanno",
-      "description": "Trente-six ans à la naissance de sa fille Marie, en décembre 1843, à Kervau. Deux actes la nomment comme femme d'Yves Morvan, celui de 1843 et celui de son décès en 1869. L'acte de décès de Marie, en 1901, nomme sa mère Jeanne Anot : ce dernier se trompe.",
+      "description": "Née à Bignan, cultivatrice au village de Guérignon. Elle a trente-quatre ans quand elle épouse Yves Morvan, le 22 novembre 1840, et trente-six à la naissance de Marie. Ni elle ni son mari ne savaient signer. L'acte de décès de Marie, en 1901, nomme sa mère Jeanne Anot : il se trompe.",
       "preuve": "acte",
       "sources": [
         {
@@ -585,36 +589,83 @@
         {
           "nom": "Acte de décès d'Yves Morvan, Saint-Jean-Brévelay, 9 août 1869",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/81"
+        },
+        {
+          "nom": "Acte de mariage d'Yves Morvan et Françoise Jéhanno, Bignan, 22 novembre 1840",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/524"
         }
       ],
-      "naissance": "vers 1807",
-      "prenoms": "Françoise"
+      "naissance": "pluviôse an XIII (début 1805)",
+      "prenoms": "Françoise",
+      "lieu_naissance": "Bignan"
     },
     {
       "sosa": 132,
       "prenoms": "Joseph",
       "nom": "Morvan",
       "preuve": "acte",
-      "bref": "Mort avant 1869",
-      "description": "Déjà mort en août 1869, quand on déclare le décès de son fils Yves à Saint-Jean-Brévelay.",
+      "bref": "Cultivateur à Kervau",
+      "description": "Cultivateur au village de Kervau, à Saint-Jean-Brévelay. Il est présent au mariage de son fils Yves, à Bignan, le 22 novembre 1840, et y donne son consentement. Il était mort en 1869.",
       "sources": [
         {
           "nom": "Acte de décès d'Yves Morvan, Saint-Jean-Brévelay, 9 août 1869",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/81"
+        },
+        {
+          "nom": "Acte de mariage d'Yves Morvan et Françoise Jéhanno, Bignan, 22 novembre 1840",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/524"
         }
-      ]
+      ],
+      "metier": "Cultivateur"
     },
     {
       "sosa": 133,
       "prenoms": "Perrine",
-      "nom": "Le Clézio",
+      "nom": "Cloirec",
       "preuve": "acte",
-      "bref": "Nommée au décès de son fils",
-      "description": "Nommée dans l'acte de décès de son fils Yves, en août 1869. Son prénom se lit mal, Perrine ou Brigitte.",
+      "bref": "Morte en 1822",
+      "description": "Morte à Saint-Jean-Brévelay le 15 mars 1822, quand son fils Yves avait neuf ans. Le mariage de 1840 l'appelle Cloirec.",
       "sources": [
         {
           "nom": "Acte de décès d'Yves Morvan, Saint-Jean-Brévelay, 9 août 1869",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/81"
+        },
+        {
+          "nom": "Acte de mariage d'Yves Morvan et Françoise Jéhanno, Bignan, 22 novembre 1840",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/524"
+        }
+      ],
+      "deces": "15 mars 1822",
+      "lieu_deces": "Saint-Jean-Brévelay"
+    },
+    {
+      "sosa": 134,
+      "prenoms": "Mathurin",
+      "nom": "Jéhanno",
+      "deces": "août 1829",
+      "lieu_deces": "Cruguel",
+      "preuve": "acte",
+      "bref": "Mort à Cruguel",
+      "description": "Mort à Cruguel en août 1829. Son extrait de décès a été envoyé par le maire de Cruguel pour le mariage de sa fille Françoise, onze ans plus tard.",
+      "sources": [
+        {
+          "nom": "Acte de mariage d'Yves Morvan et Françoise Jéhanno, Bignan, 22 novembre 1840",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/524"
+        }
+      ]
+    },
+    {
+      "sosa": 135,
+      "prenoms": "Marie-Jeanne",
+      "nom": "Suel",
+      "metier": "Journalière",
+      "preuve": "acte",
+      "bref": "Journalière à Kerguinos",
+      "description": "Journalière au village de Kerguinos, à Bignan. Veuve, elle est présente au mariage de sa fille Françoise en 1840 et y donne son consentement.",
+      "sources": [
+        {
+          "nom": "Acte de mariage d'Yves Morvan et Françoise Jéhanno, Bignan, 22 novembre 1840",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/524"
         }
       ]
     }
@@ -651,14 +702,14 @@
       "texte": "À Pleugriffet, avant 1858. Les tables de 1843 à 1852 restent à lire."
     },
     {
-      "sosa": 67,
-      "titre": "Les parents de Françoise Jéhanno",
-      "texte": "Elle est née vers 1807. Son mariage avec Yves Morvan n'est pas à Saint-Jean-Brévelay entre 1823 et 1842 : il est sans doute dans sa commune à elle, qui reste à trouver."
+      "sosa": 132,
+      "titre": "Les parents de Joseph Morvan",
+      "texte": "Joseph Morvan est vivant à Kervau en novembre 1840 et mort en 1869. Il n'est dans aucune table des décès de Saint-Jean-Brévelay de 1843 à 1872 : son décès est donc entre 1841 et 1842, ou ailleurs. Son mariage avec Perrine Cloirec, vers 1805, reste à trouver."
     },
     {
-      "sosa": 132,
-      "titre": "Remonter chez les Morvan de Rivaterre-Neuve",
-      "texte": "Joseph Morvan et Perrine Le Clézio ont eu Yves vers 1811. Leur mariage n'est pas dans la table des mariages de Saint-Jean-Brévelay de 1802 à 1812, et Joseph n'est dans aucune table des décès de la commune de 1823 à 1872. Il reste les registres d'avant 1813 et les communes voisines."
+      "sosa": 134,
+      "titre": "Les Jéhanno de Cruguel",
+      "texte": "Mathurin Jéhanno est mort à Cruguel en août 1829. Son acte de décès et son mariage avec Marie-Jeanne Suel, vers 1804, donneront deux générations de plus."
     }
   ],
   "parcours": [],
@@ -805,6 +856,14 @@
       "dit": "Acte n°34. Yves Morvan, né à Saint-Jean-Brévelay, cinquante-huit ans, maçon, mort la veille à cinq heures du matin à Rivaterre-Neuve, époux de Françoise Jéhanno, fils de feu Joseph Morvan et de Perrine Le Clézio.",
       "fichier": "actes/1869-deces-yves-morvan-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/81"
+    },
+    {
+      "date": "22 novembre 1840",
+      "titre": "Mariage d'Yves Morvan et Françoise Jéhanno",
+      "commune": "Bignan",
+      "dit": "Acte n°142. Yves Morvant, vingt-huit ans, né à Saint-Jean-Brévelay le 26 mai 1812, cultivateur à Kervau, fils de Joseph Morvan, présent, et de feue Perrine Cloirec, morte le 15 mars 1822. Françoise Jéhanno, trente-quatre ans, née à Bignan, cultivatrice à Guérignon, fille de feu Mathurin Jéhanno, mort à Cruguel en août 1829, et de Marie-Jeanne Suel, journalière à Kerguinos, présente. Témoin : Mathurin Morvan, trente-sept ans, cultivateur à Kervau. Les mariés ne savaient pas signer.",
+      "fichier": "actes/1840-mariage-yves-morvan-francoise-jehanno-bignan.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/524"
     }
   ]
 }
