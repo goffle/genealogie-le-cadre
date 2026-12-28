@@ -112,6 +112,10 @@
         {
           "nom": "Recensement de 1921, Saint-Malo-des-Trois-Fontaines",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550464/daogrp/0/12"
+        },
+        {
+          "nom": "Recensement de la famille Le Cadre au Bois-Hervé, Saint-Malo-des-Trois-Fontaines, 1911",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550463/daogrp/0/7"
         }
       ],
       "preuve": "acte",
@@ -236,6 +240,10 @@
         {
           "nom": "Fiche militaire de Joseph Marie Le Cadre, Vannes, classe 1886",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/2781109/daogrp/0/1"
+        },
+        {
+          "nom": "Recensement de la famille Le Cadre au Bois-Hervé, Saint-Malo-des-Trois-Fontaines, 1911",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550463/daogrp/0/7"
         }
       ],
       "preuve": "acte",
@@ -274,6 +282,10 @@
         {
           "nom": "Naissance de Marie Françoise Perrin, Saint-Malo-des-Trois-Fontaines, 11 novembre 1862",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880198f6e/daogrp/0/47"
+        },
+        {
+          "nom": "Recensement de la famille Le Cadre au Bois-Hervé, Saint-Malo-des-Trois-Fontaines, 1911",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550463/daogrp/0/7"
         }
       ],
       "preuve": "acte",
@@ -4923,6 +4935,14 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880168ca5/daogrp/0/72"
     },
     {
+      "date": "1911",
+      "titre": "Recensement de la famille Le Cadre au Bois-Hervé",
+      "commune": "Saint-Malo-des-Trois-Fontaines",
+      "dit": "Joseph Le Cadre et Marie Françoise Perrin, leurs sept enfants et leur neveu Robert, huit ans, né à Paris. Émile est le dernier. L'aîné est déjà maçon.",
+      "fichier": "actes/1911-recensement-le-cadre-bois-herve.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550463/daogrp/0/7"
+    },
+    {
       "date": "classe 1912",
       "titre": "Fiche militaire d’Alexis Dano",
       "commune": "Vannes",
@@ -5140,6 +5160,11 @@
           "sosa": 9,
           "titre": "Berthe Gicquel et le fils du sabotier naissent le même jour au bourg de Guillac, en 1904",
           "texte": "Le 27 décembre 1904, Émile Le Roy naît à trois heures du matin et Berthe à deux heures de l'après-midi. Chacun des deux pères sert de témoin à l'autre à la mairie."
+        },
+        {
+          "sosa": 8,
+          "titre": "Émile Le Cadre est le plus jeune des sept enfants à la maison, en 1911",
+          "texte": "Le recensement compte dix personnes dans la maison : les parents, sept enfants et un neveu de huit ans, Robert, né à Paris. Émile a quatre ans. Son frère aîné, Joseph Marie, est déjà maçon, comme leur grand-père Perrin."
         }
       ]
     },
