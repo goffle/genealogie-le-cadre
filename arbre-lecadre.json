@@ -270,14 +270,20 @@
       "metier": "Cultivateur",
       "preuve": "acte",
       "bref": "Cultivateur au Bois-Hervé",
-      "note": "Présent et consentant au mariage de sa fille Berthe, en 1928. La famille a quitté Guillac pour le Bois-Hervé.",
+      "note": "Présent et consentant au mariage de sa fille Berthe, en 1928.",
       "sources": [
         {
           "nom": "Acte de mariage Le Cadre – Gicquel, Saint-Malo-des-Trois-Fontaines, 16 septembre 1928",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta3028f30326eaa59b/daogrp/0/119"
+        },
+        {
+          "nom": "Mariage de Jean Marie Gicquel et Françoise Martin, Helléan, 21 juin 1887",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta79cf8c7b0cb03bd0/daogrp/0/62"
         }
       ],
-      "description": "Cultivateur au Bois-Hervé. La famille a quitté Guillac, où Berthe est née en 1904, pour le Bois-Hervé, où elle se marie en 1928."
+      "description": "Il naît au Bois-Hervé et il y est cultivateur. Il épouse Françoise Martin à Helléan le 21 juin 1887. La famille passe par Guillac, où Berthe naît en 1904. Elle est revenue au Bois-Hervé quand Berthe se marie, en 1928.",
+      "naissance": "14 juillet 1860",
+      "lieu_naissance": "Saint-Malo-des-Trois-Fontaines"
     },
     {
       "sosa": 19,
@@ -291,9 +297,19 @@
         {
           "nom": "Acte de mariage Le Cadre – Gicquel, Saint-Malo-des-Trois-Fontaines, 16 septembre 1928",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta3028f30326eaa59b/daogrp/0/119"
+        },
+        {
+          "nom": "Naissance de Françoise Martin, Helléan, 14 février 1863",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1fe7eaf06535efab/daogrp/0/317"
+        },
+        {
+          "nom": "Mariage de Jean Marie Gicquel et Françoise Martin, Helléan, 21 juin 1887",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta79cf8c7b0cb03bd0/daogrp/0/62"
         }
       ],
-      "description": "Cultivatrice au Bois-Hervé, présente et consentante au mariage de sa fille Berthe en 1928."
+      "description": "Elle naît au village du Val, à Helléan, d'un père inconnu. C'est son parrain, un tailleur d'habits, qui déclare sa naissance. Elle épouse Jean Marie Gicquel le 21 juin 1887. Elle est présente au mariage de sa fille Berthe en 1928.",
+      "naissance": "14 février 1863",
+      "lieu_naissance": "Helléan"
     },
     {
       "sosa": 20,
@@ -460,6 +476,69 @@
         }
       ],
       "description": "Morte à Saint-Malo-des-Trois-Fontaines le 17 janvier 1890, trois ans avant le mariage de sa fille. Son nom est difficile à lire dans l'acte."
+    },
+    {
+      "sosa": 36,
+      "prenoms": "Guillaume Marie",
+      "nom": "Gicquel",
+      "preuve": "acte",
+      "bref": "Cultivateur au Bois-Hervé",
+      "description": "Il naît à Mohon. Il perd son père à dix ans. Il épouse Françoise Martin à Helléan le 3 février 1857, à vingt-cinq ans. En 1887, il est au mariage de son fils Jean Marie.",
+      "sources": [
+        {
+          "nom": "Mariage de Guillaume Marie Gicquel et Françoise Martin, Helléan, 3 février 1857",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1fe7eaf06535efab/daogrp/0/282"
+        },
+        {
+          "nom": "Mariage de Jean Marie Gicquel et Françoise Martin, Helléan, 21 juin 1887",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta79cf8c7b0cb03bd0/daogrp/0/62"
+        }
+      ],
+      "naissance": "vers septembre 1831",
+      "lieu_naissance": "Mohon",
+      "metier": "Cultivateur",
+      "note": "L'acte de mariage lui donne vingt-cinq ans, quatre mois et dix jours. Sa naissance n'est pas dans le registre de Mohon entre le 16 septembre et le 6 octobre 1831."
+    },
+    {
+      "sosa": 37,
+      "prenoms": "Marie Françoise",
+      "nom": "Martin",
+      "preuve": "acte",
+      "bref": "Cultivatrice au Bois-Hervé",
+      "description": "Elle est de Helléan. Ses parents sont morts au village du Val quand elle épouse Guillaume Gicquel, le 3 février 1857, à vingt-neuf ans. En 1887, elle est au mariage de son fils Jean Marie.",
+      "sources": [
+        {
+          "nom": "Mariage de Guillaume Marie Gicquel et Françoise Martin, Helléan, 3 février 1857",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1fe7eaf06535efab/daogrp/0/282"
+        },
+        {
+          "nom": "Mariage de Jean Marie Gicquel et Françoise Martin, Helléan, 21 juin 1887",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta79cf8c7b0cb03bd0/daogrp/0/62"
+        }
+      ],
+      "naissance": "vers juin 1827",
+      "lieu_naissance": "Helléan",
+      "metier": "Cultivatrice"
+    },
+    {
+      "sosa": 39,
+      "prenoms": "Mathurine",
+      "nom": "Martin",
+      "preuve": "acte",
+      "bref": "Elle élève seule sa fille",
+      "description": "Cultivatrice au village du Val, à Helléan. Elle a Françoise à trente-deux ans, en 1863, sans être mariée. Vingt-quatre ans plus tard, elle est présente au mariage de sa fille.",
+      "sources": [
+        {
+          "nom": "Naissance de Françoise Martin, Helléan, 14 février 1863",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1fe7eaf06535efab/daogrp/0/317"
+        },
+        {
+          "nom": "Mariage de Jean Marie Gicquel et Françoise Martin, Helléan, 21 juin 1887",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta79cf8c7b0cb03bd0/daogrp/0/62"
+        }
+      ],
+      "naissance": "vers 1831",
+      "metier": "Cultivatrice"
     },
     {
       "sosa": 40,
@@ -662,6 +741,101 @@
       "prenoms": "Françoise",
       "lieu_naissance": "Bignan",
       "bref": "Née en pluviôse an XIII"
+    },
+    {
+      "sosa": 72,
+      "prenoms": "Julien",
+      "nom": "Gicquel",
+      "preuve": "acte",
+      "bref": "Né un 25 décembre",
+      "description": "Il naît au Bois-Hervé, à Mohon, le 25 décembre 1782. Il perd sa mère à presque sept ans. Il épouse Julienne Perrin à Taupont le 4 février 1815. L'année suivante, il déclare la mort de son père.",
+      "sources": [
+        {
+          "nom": "Mariage de Julien Gicquel et Julienne Perrin, Taupont, 4 février 1815",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544889080ea3e/daogrp/0/2"
+        },
+        {
+          "nom": "Décès de Guillaume Gicquel, Mohon, 27 février 1816",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c97e984/daogrp/0/14"
+        },
+        {
+          "nom": "Mariage de Guillaume Marie Gicquel et Françoise Martin, Helléan, 3 février 1857",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1fe7eaf06535efab/daogrp/0/282"
+        }
+      ],
+      "naissance": "25 décembre 1782",
+      "lieu_naissance": "Mohon",
+      "deces": "17 mars 1842",
+      "lieu_deces": "Mohon",
+      "metier": "Cultivateur"
+    },
+    {
+      "sosa": 73,
+      "prenoms": "Julienne Yvonne",
+      "nom": "Perrin",
+      "preuve": "acte",
+      "bref": "Mariée à Taupont en 1815",
+      "description": "Elle vit chez ses parents, à Taupont, quand elle épouse Julien Gicquel le 4 février 1815, à vingt-neuf ans. Elle meurt au Bois-Hervé, douze ans après son mari.",
+      "sources": [
+        {
+          "nom": "Mariage de Julien Gicquel et Julienne Perrin, Taupont, 4 février 1815",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544889080ea3e/daogrp/0/2"
+        },
+        {
+          "nom": "Mariage de Guillaume Marie Gicquel et Françoise Martin, Helléan, 3 février 1857",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1fe7eaf06535efab/daogrp/0/282"
+        }
+      ],
+      "naissance": "25 mars 1785",
+      "lieu_naissance": "Taupont",
+      "deces": "31 janvier 1854",
+      "lieu_deces": "Mohon",
+      "metier": "Cultivatrice"
+    },
+    {
+      "sosa": 74,
+      "prenoms": "Pierre",
+      "nom": "Martin",
+      "preuve": "acte",
+      "bref": "Veuf, remarié en 1822",
+      "description": "Cultivateur à Helléan. Veuf de Marie Anne Moulac, il épouse Marie Boulé le 25 juin 1822, à trente-neuf ans. Il ne sait pas signer. Il meurt au village du Val.",
+      "sources": [
+        {
+          "nom": "Mariage de Pierre Martin et Marie Boulé, Helléan, 25 juin 1822",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1fe7eaf06535efab/daogrp/0/17"
+        },
+        {
+          "nom": "Mariage de Guillaume Marie Gicquel et Françoise Martin, Helléan, 3 février 1857",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1fe7eaf06535efab/daogrp/0/282"
+        }
+      ],
+      "naissance": "vers 1783",
+      "lieu_naissance": "Helléan",
+      "deces": "26 octobre 1854",
+      "lieu_deces": "Helléan",
+      "metier": "Cultivateur"
+    },
+    {
+      "sosa": 75,
+      "prenoms": "Marie",
+      "nom": "Boulé",
+      "preuve": "acte",
+      "bref": "Mariée à vingt-quatre ans",
+      "description": "Elle naît à Guillac. Elle épouse Pierre Martin, un veuf de quinze ans de plus qu'elle, à Helléan le 25 juin 1822. Elle meurt au village du Val.",
+      "sources": [
+        {
+          "nom": "Mariage de Pierre Martin et Marie Boulé, Helléan, 25 juin 1822",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1fe7eaf06535efab/daogrp/0/17"
+        },
+        {
+          "nom": "Mariage de Guillaume Marie Gicquel et Françoise Martin, Helléan, 3 février 1857",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1fe7eaf06535efab/daogrp/0/282"
+        }
+      ],
+      "naissance": "vers 1798",
+      "lieu_naissance": "Guillac",
+      "deces": "2 juin 1856",
+      "lieu_deces": "Helléan"
     },
     {
       "sosa": 80,
@@ -1007,18 +1181,167 @@
       ]
     },
     {
+      "sosa": 144,
+      "prenoms": "Guillaume",
+      "nom": "Gicquel",
+      "preuve": "acte",
+      "bref": "Laboureur au Bois-Hervé",
+      "description": "Il épouse Michelle Renard à Mohon le 2 juillet 1777. Elle meurt en 1789. Il se remarie avec Anne Guilloux. Il meurt au Bois-Hervé à soixante-huit ans, le 27 février 1816, à six heures du soir.",
+      "sources": [
+        {
+          "nom": "Mariage de Guillaume Gicquel et Michelle Renard, Mohon, 2 juillet 1777",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c155962/daogrp/0/479"
+        },
+        {
+          "nom": "Mariage de Julien Gicquel et Julienne Perrin, Taupont, 4 février 1815",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544889080ea3e/daogrp/0/2"
+        },
+        {
+          "nom": "Décès de Guillaume Gicquel, Mohon, 27 février 1816",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c97e984/daogrp/0/14"
+        }
+      ],
+      "naissance": "vers 1748",
+      "deces": "27 février 1816",
+      "lieu_deces": "Mohon",
+      "metier": "Laboureur"
+    },
+    {
+      "sosa": 145,
+      "prenoms": "Michelle",
+      "nom": "Renard",
+      "preuve": "acte",
+      "bref": "Morte en 1789",
+      "description": "De Mohon. Elle épouse Guillaume Gicquel le 2 juillet 1777. Elle meurt au Bois-Hervé en décembre 1789. Son fils Julien n'a pas encore sept ans.",
+      "sources": [
+        {
+          "nom": "Mariage de Guillaume Gicquel et Michelle Renard, Mohon, 2 juillet 1777",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c155962/daogrp/0/479"
+        },
+        {
+          "nom": "Mariage de Julien Gicquel et Julienne Perrin, Taupont, 4 février 1815",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544889080ea3e/daogrp/0/2"
+        }
+      ],
+      "deces": "décembre 1789",
+      "lieu_deces": "Mohon"
+    },
+    {
+      "sosa": 146,
+      "prenoms": "Julien",
+      "nom": "Perrin",
+      "preuve": "acte",
+      "bref": "Au mariage de sa fille, en 1815",
+      "description": "Cultivateur à Taupont. Le 4 février 1815, à soixante-neuf ans, il donne son accord au mariage de sa fille Julienne et il en est le témoin.",
+      "sources": [
+        {
+          "nom": "Mariage de Julien Gicquel et Julienne Perrin, Taupont, 4 février 1815",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544889080ea3e/daogrp/0/2"
+        }
+      ],
+      "naissance": "vers 1746",
+      "metier": "Cultivateur"
+    },
+    {
+      "sosa": 147,
+      "prenoms": "Magdeleine",
+      "nom": "Prioux",
+      "preuve": "acte",
+      "bref": "Au mariage de sa fille, en 1815",
+      "description": "Elle vit à Taupont avec son mari, Julien Perrin. Elle donne son accord au mariage de sa fille Julienne, le 4 février 1815.",
+      "sources": [
+        {
+          "nom": "Mariage de Julien Gicquel et Julienne Perrin, Taupont, 4 février 1815",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544889080ea3e/daogrp/0/2"
+        }
+      ]
+    },
+    {
+      "sosa": 148,
+      "prenoms": "Jean",
+      "nom": "Martin",
+      "preuve": "acte",
+      "bref": "Mort avant 1822",
+      "description": "Père de Pierre Martin, de Helléan. Il est mort quand son fils se remarie, le 25 juin 1822.",
+      "sources": [
+        {
+          "nom": "Mariage de Pierre Martin et Marie Boulé, Helléan, 25 juin 1822",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1fe7eaf06535efab/daogrp/0/17"
+        }
+      ]
+    },
+    {
+      "sosa": 149,
+      "prenoms": "Perrine",
+      "nom": "Meslé",
+      "preuve": "acte",
+      "bref": "Morte avant 1822",
+      "description": "Mère de Pierre Martin, de Helléan. Elle est morte quand son fils se remarie, le 25 juin 1822.",
+      "sources": [
+        {
+          "nom": "Mariage de Pierre Martin et Marie Boulé, Helléan, 25 juin 1822",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1fe7eaf06535efab/daogrp/0/17"
+        }
+      ]
+    },
+    {
+      "sosa": 150,
+      "prenoms": "Jean",
+      "nom": "Boulé",
+      "preuve": "acte",
+      "bref": "Mort avant 1822",
+      "description": "Père de Marie Boulé, de Guillac. Il est mort quand sa fille se marie, le 25 juin 1822.",
+      "sources": [
+        {
+          "nom": "Mariage de Pierre Martin et Marie Boulé, Helléan, 25 juin 1822",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1fe7eaf06535efab/daogrp/0/17"
+        }
+      ]
+    },
+    {
+      "sosa": 151,
+      "prenoms": "Étiennette",
+      "nom": "Provost",
+      "preuve": "acte",
+      "bref": "Au mariage de sa fille, en 1822",
+      "description": "Veuve de Jean Boulé. Elle est présente et consentante au mariage de sa fille Marie à Helléan, le 25 juin 1822.",
+      "sources": [
+        {
+          "nom": "Mariage de Pierre Martin et Marie Boulé, Helléan, 25 juin 1822",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1fe7eaf06535efab/daogrp/0/17"
+        }
+      ]
+    },
+    {
       "sosa": 160,
       "prenoms": "Mathurin",
       "nom": "Dano",
       "preuve": "acte",
-      "bref": "Présent au mariage de son fils, en 1823",
-      "description": "Il vit à Guéhenno. Veuf depuis vingt ans, il est présent et consentant au mariage de son fils Aubin, le 21 juin 1823. Il ne sait pas signer.",
+      "bref": "Marié le même jour que son frère, avec deux sœurs",
+      "description": "Il naît et meurt à la Villéon, à Guéhenno. Le 20 février 1784, à Guégon, il épouse Yvonne Oger. Le même jour, son frère François Marie épouse Mathurine, la sœur d'Yvonne. Veuf en 1803, il est présent au mariage de son fils Aubin en 1823. Il meurt à soixante-treize ans. L'acte de décès lui en donne soixante-dix-sept.",
       "sources": [
         {
           "nom": "Mariage d'Aubin Dano et Marie Nouvel, Guéhenno, 21 juin 1823",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/340"
+        },
+        {
+          "nom": "Baptême de Mathurin Dano, Guéhenno, 11 décembre 1751",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab1f64bcb1c374a8d/daogrp/0/28"
+        },
+        {
+          "nom": "Mariage de Mathurin Dano et Yvonne Oger, Guégon, 20 février 1784",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8454b0178d5a38dd/daogrp/0/592"
+        },
+        {
+          "nom": "Décès de Mathurin Dano, Guéhenno, 1er mars 1825",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/370"
         }
-      ]
+      ],
+      "naissance": "10 décembre 1751",
+      "lieu_naissance": "Guéhenno",
+      "deces": "1er mars 1825",
+      "lieu_deces": "Guéhenno",
+      "metier": "Laboureur"
     },
     {
       "sosa": 161,
@@ -1026,14 +1349,20 @@
       "nom": "Oger",
       "preuve": "acte",
       "bref": "Morte en 1803",
-      "description": "Mère d'Aubin Dano. Elle meurt le 9 thermidor an XI, le 28 juillet 1803. L'acte de mariage de son fils donne la date.",
+      "description": "Elle est de Guégon. Elle a vingt-six ans quand elle épouse Mathurin Dano, le 20 février 1784. Sa sœur Mathurine épouse le frère de Mathurin le même jour. Elle meurt le 9 thermidor an XI, le 28 juillet 1803.",
       "sources": [
         {
           "nom": "Mariage d'Aubin Dano et Marie Nouvel, Guéhenno, 21 juin 1823",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/340"
+        },
+        {
+          "nom": "Mariage de Mathurin Dano et Yvonne Oger, Guégon, 20 février 1784",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8454b0178d5a38dd/daogrp/0/592"
         }
       ],
-      "deces": "28 juillet 1803"
+      "deces": "28 juillet 1803",
+      "naissance": "vers 1758",
+      "lieu_naissance": "Guégon"
     },
     {
       "sosa": 162,
@@ -1423,6 +1752,164 @@
       "note": "L'acte de mariage ne donne ni son âge ni le nom de sa mère. Aucune autre Marguerite Morice n'a été trouvée dans les baptêmes de Bignan de 1743 à 1755."
     },
     {
+      "sosa": 288,
+      "prenoms": "Mathurin",
+      "nom": "Gicquel",
+      "preuve": "acte",
+      "bref": "Déjà au Bois-Hervé en 1775",
+      "description": "Il épouse Jeanne Picard à Mohon le 8 février 1739. Veuf, il meurt au Bois-Hervé à soixante-huit ans. Il est enterré le 1er août 1775. Son arrière-arrière-arrière-petite-fille Berthe y vit encore en 1928.",
+      "sources": [
+        {
+          "nom": "Mariage de Mathurin Gicquel et Jeanne Picard, Mohon, 8 février 1739",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882bfd4b1f/daogrp/0/149"
+        },
+        {
+          "nom": "Enterrement de Mathurin Gicquel, Mohon, 1er août 1775",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c155962/daogrp/0/417"
+        }
+      ],
+      "naissance": "vers 1707",
+      "deces": "1er août 1775",
+      "lieu_deces": "Mohon",
+      "note": "La date de décès est celle de l'enterrement."
+    },
+    {
+      "sosa": 289,
+      "prenoms": "Jeanne",
+      "nom": "Picard",
+      "preuve": "acte",
+      "bref": "Mariée en 1739",
+      "description": "Elle épouse Mathurin Gicquel à Mohon le 8 février 1739. Elle meurt avant lui, donc avant août 1775.",
+      "sources": [
+        {
+          "nom": "Mariage de Mathurin Gicquel et Jeanne Picard, Mohon, 8 février 1739",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882bfd4b1f/daogrp/0/149"
+        },
+        {
+          "nom": "Enterrement de Mathurin Gicquel, Mohon, 1er août 1775",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c155962/daogrp/0/417"
+        }
+      ]
+    },
+    {
+      "sosa": 290,
+      "prenoms": "Guillaume",
+      "nom": "Renard",
+      "preuve": "acte",
+      "bref": "Au mariage de sa fille, en 1777",
+      "description": "De Mohon. Le 2 juillet 1777, sa fille Michelle épouse Guillaume Gicquel. Un Guillaume Renard est parmi les témoins.",
+      "sources": [
+        {
+          "nom": "Mariage de Guillaume Gicquel et Michelle Renard, Mohon, 2 juillet 1777",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c155962/daogrp/0/479"
+        }
+      ]
+    },
+    {
+      "sosa": 291,
+      "prenoms": "Perrine",
+      "nom": "Moigne",
+      "preuve": "acte",
+      "bref": "Mère de Michelle Renard",
+      "description": "De Mohon. Sa fille Michelle se marie le 2 juillet 1777. Deux témoins, Jacques et Vincent Moigne, portent son nom.",
+      "sources": [
+        {
+          "nom": "Mariage de Guillaume Gicquel et Michelle Renard, Mohon, 2 juillet 1777",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c155962/daogrp/0/479"
+        }
+      ]
+    },
+    {
+      "sosa": 320,
+      "prenoms": "Louis",
+      "nom": "Dano",
+      "preuve": "acte",
+      "bref": "Laboureur à la Villéon",
+      "description": "Il épouse Yvonne Dinahet à Guéhenno le 21 février 1735. Il vit dans la métairie noble de la Villéon. Il y meurt le 17 avril 1780. Quatre de ses fils sont à l'enterrement : Jean, Joseph, Mathurin et François.",
+      "sources": [
+        {
+          "nom": "Mariage de Louis Dano et Yvonne Dinahet, Guéhenno, 21 février 1735",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/418"
+        },
+        {
+          "nom": "Baptême de Mathurin Dano, Guéhenno, 11 décembre 1751",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab1f64bcb1c374a8d/daogrp/0/28"
+        },
+        {
+          "nom": "Décès de Louis Dano, Guéhenno, 17 avril 1780",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab1f64bcb1c374a8d/daogrp/0/431"
+        }
+      ],
+      "naissance": "vers 1710",
+      "deces": "17 avril 1780",
+      "lieu_deces": "Guéhenno",
+      "metier": "Laboureur",
+      "note": "L'acte de décès lui donne environ soixante-dix ans. Un Louis Dano est baptisé à Guéhenno le 6 mars 1714 : c'est probablement lui, mais son acte de mariage ne nomme pas ses parents."
+    },
+    {
+      "sosa": 321,
+      "prenoms": "Yvonne",
+      "nom": "Dinahet",
+      "preuve": "acte",
+      "bref": "Mariée en 1735",
+      "description": "De Guéhenno. Elle épouse Louis Dano le 21 février 1735 et vit avec lui à la Villéon, où naît Mathurin en 1751. L'acte de décès de son mari laisse son prénom en blanc. Veuve, elle donne son accord au mariage de ses fils Mathurin et François Marie, en 1784.",
+      "sources": [
+        {
+          "nom": "Mariage de Louis Dano et Yvonne Dinahet, Guéhenno, 21 février 1735",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/418"
+        },
+        {
+          "nom": "Baptême de Mathurin Dano, Guéhenno, 11 décembre 1751",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab1f64bcb1c374a8d/daogrp/0/28"
+        },
+        {
+          "nom": "Décès de Louis Dano, Guéhenno, 17 avril 1780",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab1f64bcb1c374a8d/daogrp/0/431"
+        },
+        {
+          "nom": "Mariage de Mathurin Dano et Yvonne Oger, Guégon, 20 février 1784",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8454b0178d5a38dd/daogrp/0/592"
+        }
+      ]
+    },
+    {
+      "sosa": 322,
+      "prenoms": "Julien",
+      "nom": "Oger",
+      "preuve": "acte",
+      "bref": "Marié à Guégon en 1744",
+      "description": "De la paroisse de Sérent. Il a environ vingt-huit ans quand il épouse Vincente Eveno à Guégon, le 10 février 1744. Il est mort quand ses filles Yvonne et Mathurine se marient, en 1784.",
+      "sources": [
+        {
+          "nom": "Mariage de Julien Oger et Vincente Eveno, Guégon, 10 février 1744",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/392"
+        },
+        {
+          "nom": "Mariage de Mathurin Dano et Yvonne Oger, Guégon, 20 février 1784",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8454b0178d5a38dd/daogrp/0/592"
+        }
+      ],
+      "naissance": "vers 1716"
+    },
+    {
+      "sosa": 323,
+      "prenoms": "Vincente",
+      "nom": "Eveno",
+      "preuve": "acte",
+      "bref": "Deux filles mariées le même jour",
+      "description": "De Guégon. Elle épouse Julien Oger le 10 février 1744. Veuve, elle donne son accord au mariage de ses filles Yvonne et Mathurine avec deux frères Dano, le 20 février 1784.",
+      "sources": [
+        {
+          "nom": "Mariage de Julien Oger et Vincente Eveno, Guégon, 10 février 1744",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/392"
+        },
+        {
+          "nom": "Mariage de Mathurin Dano et Yvonne Oger, Guégon, 20 février 1784",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8454b0178d5a38dd/daogrp/0/592"
+        }
+      ]
+    },
+    {
       "sosa": 332,
       "prenoms": "Charles",
       "nom": "Even",
@@ -1793,6 +2280,65 @@
       "lieu_deces": "Bignan"
     },
     {
+      "sosa": 578,
+      "prenoms": "Pierre",
+      "nom": "Picard",
+      "preuve": "acte",
+      "bref": "Il sait signer, en 1739",
+      "description": "Il est présent au mariage de sa fille Jeanne à Mohon, le 8 février 1739. Il signe « Pierre Picart », d'une belle écriture.",
+      "sources": [
+        {
+          "nom": "Mariage de Mathurin Gicquel et Jeanne Picard, Mohon, 8 février 1739",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882bfd4b1f/daogrp/0/149"
+        }
+      ]
+    },
+    {
+      "sosa": 640,
+      "prenoms": "Louis",
+      "nom": "Dano",
+      "preuve": "recoupe",
+      "bref": "Père probable de Louis",
+      "description": "Il épouse Julienne Hervo à Guéhenno le 20 février 1708. Leur fils Louis est baptisé le 6 mars 1714. Un Louis Dano d'environ soixante-cinq ans meurt au bourg le 29 avril 1736 et il est enterré dans l'église.",
+      "sources": [
+        {
+          "nom": "Mariage de Louis Dano et Julienne Hervo, Guéhenno, 20 février 1708",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/142"
+        },
+        {
+          "nom": "Baptême de Louis Dano, Guéhenno, 6 mars 1714",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/201"
+        },
+        {
+          "nom": "Décès de Louis Dano, Guéhenno, 29 avril 1736",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/424"
+        }
+      ],
+      "naissance": "vers 1671",
+      "deces": "29 avril 1736",
+      "lieu_deces": "Guéhenno",
+      "note": "Le mariage de 1735 ne nomme pas les parents de Louis Dano. Ce couple est retenu parce qu'il a un fils Louis à Guéhenno en 1714."
+    },
+    {
+      "sosa": 641,
+      "prenoms": "Julienne",
+      "nom": "Hervo",
+      "preuve": "recoupe",
+      "bref": "Mère probable de Louis",
+      "description": "De Guéhenno. Elle épouse Louis Dano le 20 février 1708. Leur fils Louis naît le 6 mars 1714. La marraine, Renée Hervo, porte son nom.",
+      "sources": [
+        {
+          "nom": "Mariage de Louis Dano et Julienne Hervo, Guéhenno, 20 février 1708",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/142"
+        },
+        {
+          "nom": "Baptême de Louis Dano, Guéhenno, 6 mars 1714",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/201"
+        }
+      ],
+      "note": "Le mariage de 1735 ne nomme pas les parents de Louis Dano. Ce couple est retenu parce qu'il a un fils Louis à Guéhenno en 1714."
+    },
+    {
       "sosa": 1024,
       "prenoms": "Julien",
       "nom": "Le Cadre",
@@ -2070,7 +2616,7 @@
     {
       "sosa": 162,
       "titre": "Les parents de Mathurin Nouvel et de Renée Guillo",
-      "texte": "Ils se marient avant 1814, sans doute à Guéhenno. Les registres d'avant 1793 restent à lire."
+      "texte": "Un arbre publié sur Geneanet dit qu'ils se marient à Guéhenno le 19 avril 1790. L'acte reste à lire."
     },
     {
       "sosa": 2049,
@@ -2096,6 +2642,26 @@
       "sosa": 65,
       "titre": "Le mariage de Mathurin Le Cadre et de Marie Caudal",
       "texte": "Avant 1836. Il n'est pas dans les tables de Guéhenno de 1823 à 1842."
+    },
+    {
+      "sosa": 320,
+      "titre": "Prouver les parents de Louis Dano",
+      "texte": "Son mariage de 1735 ne les nomme pas. Il faut vérifier qu'il n'y a pas d'autre Louis Dano baptisé à Guéhenno entre 1705 et 1715."
+    },
+    {
+      "sosa": 641,
+      "titre": "Le baptême de Julienne Hervo",
+      "texte": "Un arbre publié sur Geneanet le place à Guéhenno le 6 février 1681 et remonte encore deux générations. Rien de tout ça n'est encore lu dans les registres."
+    },
+    {
+      "sosa": 36,
+      "titre": "La naissance de Guillaume Marie Gicquel",
+      "texte": "Vers septembre 1831, à Mohon. Les arbres publiés disent 1821 ou 1832. Les tables décennales de Mohon trancheraient."
+    },
+    {
+      "sosa": 288,
+      "titre": "Les parents de Mathurin Gicquel",
+      "texte": "Il naît vers 1707. Son mariage de 1739 ne nomme pas ses parents. Son baptême est peut-être dans le registre de Mohon de 1694 à 1732."
     }
   ],
   "parcours": [],
@@ -2143,6 +2709,18 @@
     "Radenac": [
       47.958,
       -2.713
+    ],
+    "Mohon": [
+      48.0497,
+      -2.5236
+    ],
+    "Taupont": [
+      47.9594,
+      -2.4403
+    ],
+    "Guégon": [
+      47.9367,
+      -2.5653
     ]
   },
   "sources": [
@@ -2238,6 +2816,14 @@
       "dit": "Registre de la paroisse, au milieu de la page. Née la veille de Mathurin Jéhanno et de Mathurine Lidurin (écrit Lydevin), laboureurs au village de Kerguignas. C'est une sœur de Jean Jéhanno. Le parrain est Guillaume Tanguy, procureur fiscal de Bignan. Le père signe.",
       "fichier": "actes/1706-bapteme-renee-jehanno-bignan.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2ff71e7c8/daogrp/0/50"
+    },
+    {
+      "date": "20 février 1708",
+      "titre": "Mariage de Louis Dano et de Julienne Hervo",
+      "commune": "Guéhenno",
+      "dit": "Registre de la paroisse, page de droite, en haut. Les deux époux sont de Guéhenno. L'acte ne nomme pas leurs parents. Un témoin s'appelle Charles Hervo.",
+      "fichier": "actes/1708-mariage-dano-hervo-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/142"
     },
     {
       "date": "9 février 1720",
@@ -2746,6 +3332,11 @@
           "sosa": 20,
           "titre": "Chez les Dano et les Le Cadre, on se marie à huit heures du matin",
           "texte": "Vincent Dano se marie à huit heures du matin en 1890. Son fils Alexis fait pareil en 1921. Émile Le Cadre et Berthe Gicquel aussi, en 1928."
+        },
+        {
+          "sosa": 160,
+          "titre": "Deux frères Dano épousent deux sœurs Oger le même jour, en 1784",
+          "texte": "Le 20 février 1784, à Guégon, François Marie Dano épouse Mathurine Oger et son frère Mathurin épouse Yvonne Oger."
         }
       ]
     },
@@ -2796,6 +3387,11 @@
           "sosa": 4,
           "titre": "Émile Le Cadre et sa femme Yvonne Dano sont nés tous les deux un 6",
           "texte": "Émile et Yvonne sont nés tous les deux un 6 : lui le 6 mai 1933, elle le 6 décembre 1935."
+        },
+        {
+          "sosa": 19,
+          "titre": "La naissance de Françoise Martin est déclarée par son parrain, en 1863",
+          "texte": "Son père est inconnu. Un tailleur d'habits du bourg de Helléan, son parrain, va la déclarer. Le maire adjoint raye huit mots imprimés, prévus pour le père."
         }
       ]
     },
@@ -2936,6 +3532,11 @@
           "sosa": 128,
           "titre": "Simon Le Cadre meurt le 15 ou le 29 mars 1831, selon l'acte",
           "texte": "Son acte de décès, écrit le lendemain, dit le 29. L'acte de mariage de son fils, quinze ans plus tard, dit le 15."
+        },
+        {
+          "sosa": 320,
+          "titre": "Le curé se trompe de cinq ans au mariage de Louis Dano, en 1735",
+          "texte": "Il écrit « mil sept cent trente ». L'acte est pourtant dans le registre de 1735, entre deux autres mariages du même jour."
         }
       ]
     }
