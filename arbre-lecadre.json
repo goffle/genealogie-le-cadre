@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-27",
+  "mis_a_jour": "2026-12-28",
   "personnes": [
     {
       "sosa": 1,
@@ -1798,8 +1798,12 @@
       "nom": "Le Cadre",
       "preuve": "acte",
       "bref": "Mort dans l'incendie de sa maison",
-      "description": "Il se marie vers dix-huit ans, le 1er mars 1683, avec son père à ses côtés. Il vit au village de Resto. Le 23 avril 1701, il meurt « étouffé du feu et de la fumée de l'incendie et embrasement de sa maison ». Il est enterré dans le chœur de l'église. Sa fille Guillemette naît sept mois plus tard.",
+      "description": "Baptisé le jour de sa naissance, le 3 février 1669. Il se marie à quatorze ans, le 1er mars 1683, avec son père à ses côtés. Il vit au village de Resto. Le 23 avril 1701, à trente-deux ans, il meurt « étouffé du feu et de la fumée de l'incendie et embrasement de sa maison ». Il est enterré dans le chœur de l'église. Sa fille Guillemette naît sept mois plus tard.",
       "sources": [
+        {
+          "nom": "Baptême de Julien Le Cadre, Saint-Jean-Brévelay, 3 février 1669",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad908475fde044550/daogrp/0/46"
+        },
         {
           "nom": "Mariage de Julien Le Cadre et Jeanne Le Roch, Saint-Jean-Brévelay, 1er mars 1683",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad908475fde044550/daogrp/0/580"
@@ -1821,10 +1825,11 @@
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta589ad4bf9f8f0397/daogrp/0/392"
         }
       ],
-      "naissance": "vers 1665",
+      "naissance": "3 février 1669",
       "deces": "23 avril 1701",
       "lieu_deces": "Resto, Saint-Jean-Brévelay",
-      "note": "L'acte d'enterrement lui donne trente ans. D'après son mariage, il en a environ trente-six."
+      "note": "Son mariage lui donne environ dix-huit ans, son enterrement trente. Son baptême de 1669 est le seul trouvé à ce nom dans la paroisse entre 1663 et 1669, et il nomme le même père que le mariage.",
+      "lieu_naissance": "Saint-Jean-Brévelay"
     },
     {
       "sosa": 1025,
@@ -1968,7 +1973,7 @@
       "nom": "Le Cadre",
       "preuve": "acte",
       "bref": "Le plus ancien Le Cadre connu",
-      "description": "Il est au mariage de son fils Julien, le 1er mars 1683, à Saint-Jean-Brévelay. Un Jean Le Cadre y fait baptiser trois enfants avec Perrine Conan : André en 1660, Michelle en 1663 et Guillaume en 1666.",
+      "description": "Il est au mariage de son fils Julien, le 1er mars 1683, à Saint-Jean-Brévelay. Il y a fait baptiser quatre enfants avec Perrine Conan : André en 1660, Michelle en 1663, Guillaume en 1666 et Julien en 1669. Il ne sait pas signer.",
       "sources": [
         {
           "nom": "Mariage de Julien Le Cadre et Jeanne Le Roch, Saint-Jean-Brévelay, 1er mars 1683",
@@ -1981,6 +1986,10 @@
         {
           "nom": "Baptême de Guillaume Le Cadre, Saint-Jean-Brévelay, 7 février 1666",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad6ebbe67eec7d063/daogrp/0/375"
+        },
+        {
+          "nom": "Baptême de Julien Le Cadre, Saint-Jean-Brévelay, 3 février 1669",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad908475fde044550/daogrp/0/46"
         }
       ]
     },
@@ -1988,10 +1997,14 @@
       "sosa": 2049,
       "prenoms": "Perrine",
       "nom": "Conan",
-      "preuve": "recoupe",
-      "bref": "Mère probable de Julien",
-      "description": "Femme de Jean Le Cadre. Elle a André en septembre 1660, Michelle en février 1663 et Guillaume en février 1666, à Saint-Jean-Brévelay.",
+      "preuve": "acte",
+      "bref": "Mère de quatre enfants baptisés",
+      "description": "Femme de Jean Le Cadre. Elle a André en septembre 1660, Michelle en février 1663, Guillaume en février 1666 et Julien en février 1669, à Saint-Jean-Brévelay.",
       "sources": [
+        {
+          "nom": "Baptême de Julien Le Cadre, Saint-Jean-Brévelay, 3 février 1669",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad908475fde044550/daogrp/0/46"
+        },
         {
           "nom": "Baptême d'André Le Cadre, Saint-Jean-Brévelay, 18 septembre 1660",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad6ebbe67eec7d063/daogrp/0/222"
@@ -2000,8 +2013,7 @@
           "nom": "Baptême de Guillaume Le Cadre, Saint-Jean-Brévelay, 7 février 1666",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad6ebbe67eec7d063/daogrp/0/375"
         }
-      ],
-      "note": "Le mariage de Julien nomme son père, pas sa mère. Les dates concordent, mais son baptême, vers 1665, n'est pas trouvé."
+      ]
     }
   ],
   "pistes": [
@@ -2059,11 +2071,6 @@
       "sosa": 162,
       "titre": "Les parents de Mathurin Nouvel et de Renée Guillo",
       "texte": "Ils se marient avant 1814, sans doute à Guéhenno. Les registres d'avant 1793 restent à lire."
-    },
-    {
-      "sosa": 2048,
-      "titre": "Le baptême de Julien Le Cadre",
-      "texte": "Vers 1665. On ne le voit pas dans les marges du registre de Saint-Jean-Brévelay, de 1659 à début 1670. Il prouverait que sa mère est bien Perrine Conan."
     },
     {
       "sosa": 2049,
@@ -2159,6 +2166,14 @@
       "dit": "Registre des baptêmes, en bas de la page. Né la veille de Jean Le Cadre et de Perrine Conan. Le parrain, Guillaume Conan, signe.",
       "fichier": "actes/1666-bapteme-guillaume-le-cadre-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad6ebbe67eec7d063/daogrp/0/375"
+    },
+    {
+      "date": "3 février 1669",
+      "titre": "Baptême de Julien Le Cadre",
+      "commune": "Saint-Jean-Brévelay",
+      "dit": "Registre de la paroisse, en bas de la page de gauche. Né le jour même de Jean Le Cadre et de Perrine Conan. Parrain maître Julien Dusang, qui signe. Marraine Anne Le Page. Le père est là et ne signe pas.",
+      "fichier": "actes/1669-bapteme-julien-le-cadre-saint-jean-brevelay.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad908475fde044550/daogrp/0/46"
     },
     {
       "date": "1er mars 1683",
@@ -2644,8 +2659,8 @@
         },
         {
           "sosa": 1024,
-          "titre": "Julien Le Cadre et Jeanne Le Roch se marient à dix-huit et dix-sept ans, en 1683",
-          "texte": "Le 1er mars 1683, cinq couples se marient ensemble à Saint-Jean-Brévelay. Julien vient avec son père, Jean Le Cadre."
+          "titre": "Julien Le Cadre se marie à quatorze ans, en 1683",
+          "texte": "Il est baptisé le 3 février 1669 et épouse Jeanne Le Roch le 1er mars 1683, à Saint-Jean-Brévelay. Son père, Jean Le Cadre, est là. Quatre autres couples se marient en même temps."
         },
         {
           "sosa": 128,
@@ -2872,6 +2887,11 @@
     {
       "section": "Les erreurs dans les actes",
       "faits": [
+        {
+          "sosa": 1024,
+          "titre": "Le mariage de Julien Le Cadre, en 1683, lui donne quatre ans de trop",
+          "texte": "L'acte dit « environ dix-huit ans ». Il est baptisé le 3 février 1669 : il en a quatorze."
+        },
         {
           "sosa": 128,
           "titre": "Simon Le Cadre vieillit de huit ans le jour de sa mort, en 1831",
