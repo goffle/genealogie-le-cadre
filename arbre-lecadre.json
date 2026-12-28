@@ -134,6 +134,10 @@
         {
           "nom": "Recensement de 1931, Saint-Malo-des-Trois-Fontaines",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550466/daogrp/0/14"
+        },
+        {
+          "nom": "Naissance de Berthe Gicquel, Guillac, 27 décembre 1904",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e5d29b56/daogrp/0/168"
         }
       ],
       "preuve": "acte",
@@ -145,7 +149,7 @@
       "nom": "Dano",
       "naissance": "12 août 1892",
       "metier": "Cultivateur",
-      "bref": "Cultivateur au Fiellenc",
+      "bref": "Quatre ans prisonnier en Allemagne",
       "note": "Né au village de la Ville-Sotte, à Guéhenno. Il habite le Fiellenc, en Helléan, quand il épouse Adrienne le 3 mai 1921.",
       "sources": [
         {
@@ -159,11 +163,15 @@
         {
           "nom": "Recensement de 1931, Helléan",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3565455/daogrp/0/4"
+        },
+        {
+          "nom": "Fiche militaire d’Alexis Dano, Vannes, classe 1912",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtadde10213512fb914/daogrp/0/1"
         }
       ],
       "preuve": "acte",
       "lieu_naissance": "Guéhenno, Morbihan",
-      "description": "Né au village de la Ville-Sotte, à Guéhenno, le 12 août 1892. Il a quitté Guéhenno pour le Fiellenc, en Helléan, où il se marie en 1921. Il y meurt le 8 janvier 1966, à soixante-treize ans.",
+      "description": "Né au village de la Ville-Sotte, à Guéhenno. À vingt ans, il est domestique dans l'Eure. Fait prisonnier le 8 septembre 1914, il est interné à Erfurt, en Allemagne, et rentre fin décembre 1918. Il se marie en 1921 à Helléan, où il est cultivateur au Fiellenc. Il y meurt le 8 janvier 1966, à soixante-treize ans.",
       "deces": "8 janvier 1966",
       "lieu_deces": "Helléan"
     },
@@ -202,7 +210,7 @@
       "naissance": "8 août 1866",
       "lieu_naissance": "Saint-Jean-Brévelay, Morbihan",
       "metier": "Cultivateur",
-      "bref": "Cultivateur au Bois-Hervé",
+      "bref": "Clairon, puis cultivateur au Bois-Hervé",
       "note": "Vingt-six ans à son mariage, en 1893 ; son père est alors mort depuis quatorze ans. Il déclare lui-même la naissance d’Émile en 1907.",
       "sources": [
         {
@@ -224,10 +232,14 @@
         {
           "nom": "Recensement de 1931, Saint-Malo-des-Trois-Fontaines",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550466/daogrp/0/14"
+        },
+        {
+          "nom": "Fiche militaire de Joseph Marie Le Cadre, Vannes, classe 1886",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/2781109/daogrp/0/1"
         }
       ],
       "preuve": "acte",
-      "description": "Cultivateur au Bois-Hervé. Son père est mort quatorze ans avant son mariage ; c'est sa mère, veuve, qui est présente et consentante à l'acte."
+      "description": "Cultivateur au Bois-Hervé. Son père est mort quatorze ans avant son mariage ; c'est sa mère, veuve, qui est présente et consentante à l'acte. Il fait son service au 62e régiment d'infanterie, où il devient clairon en 1889."
     },
     {
       "sosa": 17,
@@ -258,6 +270,10 @@
         {
           "nom": "Recensement de 1931, Saint-Malo-des-Trois-Fontaines",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550466/daogrp/0/14"
+        },
+        {
+          "nom": "Naissance de Marie Françoise Perrin, Saint-Malo-des-Trois-Fontaines, 11 novembre 1862",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880198f6e/daogrp/0/47"
         }
       ],
       "preuve": "acte",
@@ -279,9 +295,21 @@
         {
           "nom": "Mariage de Jean Marie Gicquel et Françoise Martin, Helléan, 21 juin 1887",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta79cf8c7b0cb03bd0/daogrp/0/62"
+        },
+        {
+          "nom": "Naissance de Jean Marie Gicquel, Saint-Malo-des-Trois-Fontaines, 14 juillet 1860",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880198f6e/daogrp/0/21"
+        },
+        {
+          "nom": "Fiche militaire de Jean Marie Gicquel, Vannes, classe 1880",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/2745874/daogrp/0/1"
+        },
+        {
+          "nom": "Naissance de Berthe Gicquel, Guillac, 27 décembre 1904",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e5d29b56/daogrp/0/168"
         }
       ],
-      "description": "Il naît au Bois-Hervé et il y est cultivateur. Il épouse Françoise Martin à Helléan le 21 juin 1887. La famille passe par Guillac, où Berthe naît en 1904. Elle est revenue au Bois-Hervé quand Berthe se marie, en 1928.",
+      "description": "Il naît au Bois-Hervé et il y est cultivateur. Avec son mètre quarante-huit, l'armée le trouve trop petit. Il épouse Françoise Martin à Helléan le 21 juin 1887. La famille est à Guillac à partir de janvier 1899 et Berthe y naît en 1904. Elle est revenue au Bois-Hervé quand Berthe se marie, en 1928.",
       "naissance": "14 juillet 1860",
       "lieu_naissance": "Saint-Malo-des-Trois-Fontaines"
     },
@@ -305,6 +333,10 @@
         {
           "nom": "Mariage de Jean Marie Gicquel et Françoise Martin, Helléan, 21 juin 1887",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta79cf8c7b0cb03bd0/daogrp/0/62"
+        },
+        {
+          "nom": "Naissance de Berthe Gicquel, Guillac, 27 décembre 1904",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e5d29b56/daogrp/0/168"
         }
       ],
       "description": "Elle naît au village du Val, à Helléan, d'un père inconnu. C'est son parrain, un tailleur d'habits, qui déclare sa naissance. Elle épouse Jean Marie Gicquel le 21 juin 1887. Elle est présente au mariage de sa fille Berthe en 1928.",
@@ -326,12 +358,16 @@
         {
           "nom": "Acte de mariage Dano – Le Glévic, Helléan, 3 mai 1921",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta63ad8ced1df0ae06/daogrp/0/9"
+        },
+        {
+          "nom": "Fiche militaire de Vincent Dano, Vannes, classe 1882",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/2760364/daogrp/0/1"
         }
       ],
       "naissance": "15 mai 1862",
       "metier": "Cultivateur",
       "lieu_naissance": "Guéhenno",
-      "description": "Cultivateur à la Ville-Éon, puis à la Ville-Sotte, à Guéhenno. Ses deux parents sont présents à son mariage, le 2 novembre 1890. Ce jour-là, il reconnaît avec Andrée leur fille Marie, née en 1883."
+      "description": "Cultivateur à la Ville-Éon, puis à la Ville-Sotte, à Guéhenno. Ses deux parents sont présents à son mariage, le 2 novembre 1890. Ce jour-là, il reconnaît avec Andrée leur fille Marie, née en 1883. L'armée l'a réformé pour une bronchite chronique."
     },
     {
       "sosa": 21,
@@ -450,15 +486,21 @@
       "nom": "Perrin",
       "deces": "20 août 1875",
       "preuve": "acte",
-      "bref": "Mort quand sa fille avait douze ans",
+      "bref": "Maçon au Bois-Hervé",
       "note": "Nommé dans l’acte de mariage de Marie Françoise, en 1893, qui donne la date de sa mort.",
       "sources": [
         {
           "nom": "Acte de mariage Le Cadre – Perrin, Saint-Malo-des-Trois-Fontaines, 11 janvier 1893",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83"
+        },
+        {
+          "nom": "Naissance de Marie Françoise Perrin, Saint-Malo-des-Trois-Fontaines, 11 novembre 1862",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880198f6e/daogrp/0/47"
         }
       ],
-      "description": "Mort le 20 août 1875, quand sa fille Marie Françoise avait douze ans. Elle était orpheline de père et de mère à son mariage."
+      "description": "Maçon. Il a cinquante-six ans à la naissance de sa fille Marie Françoise, en 1862, et il signe l'acte lui-même. Il meurt le 20 août 1875, quand elle a douze ans.",
+      "metier": "Maçon",
+      "naissance": "vers 1806"
     },
     {
       "sosa": 35,
@@ -473,9 +515,15 @@
         {
           "nom": "Acte de mariage Le Cadre – Perrin, Saint-Malo-des-Trois-Fontaines, 11 janvier 1893",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83"
+        },
+        {
+          "nom": "Naissance de Marie Françoise Perrin, Saint-Malo-des-Trois-Fontaines, 11 novembre 1862",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880198f6e/daogrp/0/47"
         }
       ],
-      "description": "Morte à Saint-Malo-des-Trois-Fontaines le 17 janvier 1890, trois ans avant le mariage de sa fille. Son nom est difficile à lire dans l'acte."
+      "description": "Cultivatrice au Bois-Hervé. Elle a quarante-cinq ans à la naissance de sa fille Marie Françoise, en 1862. Elle meurt à Saint-Malo-des-Trois-Fontaines le 17 janvier 1890, trois ans avant le mariage de sa fille. Son nom est difficile à lire dans les actes.",
+      "metier": "Cultivatrice",
+      "naissance": "vers 1817"
     },
     {
       "sosa": 36,
@@ -492,6 +540,10 @@
         {
           "nom": "Mariage de Jean Marie Gicquel et Françoise Martin, Helléan, 21 juin 1887",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta79cf8c7b0cb03bd0/daogrp/0/62"
+        },
+        {
+          "nom": "Naissance de Jean Marie Gicquel, Saint-Malo-des-Trois-Fontaines, 14 juillet 1860",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880198f6e/daogrp/0/21"
         }
       ],
       "naissance": "vers septembre 1831",
@@ -514,6 +566,10 @@
         {
           "nom": "Mariage de Jean Marie Gicquel et Françoise Martin, Helléan, 21 juin 1887",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta79cf8c7b0cb03bd0/daogrp/0/62"
+        },
+        {
+          "nom": "Naissance de Jean Marie Gicquel, Saint-Malo-des-Trois-Fontaines, 14 juillet 1860",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880198f6e/daogrp/0/21"
         }
       ],
       "naissance": "vers juin 1827",
@@ -4723,12 +4779,28 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/316"
     },
     {
+      "date": "14 juillet 1860",
+      "titre": "Naissance de Jean Marie Gicquel",
+      "commune": "Saint-Malo-des-Trois-Fontaines",
+      "dit": "L'acte commence en bas d'une page et finit sur la suivante. Né au Bois-Hervé, fils de Guillaume Marie Gicquel, laboureur, et de Marie Françoise Martin, 33 ans.",
+      "fichier": "actes/1860-naissance-jean-marie-gicquel-saint-malo-des-trois-fontaines.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880198f6e/daogrp/0/21"
+    },
+    {
       "date": "16 février 1862",
       "titre": "Mariage de Vincent Dano et de Perrine Marie Ratiel",
       "commune": "Guéhenno",
       "dit": "Vincent Dano, 30 ans, est fils d'Aubin Dano et de Marie Nouvel. Perrine Marie Ratiel, 20 ans, est fille de Vincent Ratiel et de Marie Evry.",
       "fichier": "actes/1862-mariage-dano-ratiel-guehenno.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/406"
+    },
+    {
+      "date": "11 novembre 1862",
+      "titre": "Naissance de Marie Françoise Perrin",
+      "commune": "Saint-Malo-des-Trois-Fontaines",
+      "dit": "Née à neuf heures du soir au Bois-Hervé, fille de Jean François Perrin, 56 ans, maçon, et de Marie Anne Breteseille, 45 ans, cultivatrice. Le père signe en grosses capitales.",
+      "fichier": "actes/1862-naissance-marie-francoise-perrin-saint-malo-des-trois-fontaines.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880198f6e/daogrp/0/47"
     },
     {
       "date": "14 février 1863",
@@ -4753,6 +4825,30 @@
       "dit": "Mathurin Le Cadre, 46 ans, né à Guéhenno, époux de Marie Morvan, est fils de feu Mathurin Le Cadre et de feue Marie Caudal.",
       "fichier": "actes/1879-deces-mathurin-le-cadre-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta198ad3f4553dc250/daogrp/0/100"
+    },
+    {
+      "date": "classe 1880",
+      "titre": "Fiche militaire de Jean Marie Gicquel",
+      "commune": "Vannes",
+      "dit": "Domestique, yeux bleus, 1 m 48. Il ne sait ni lire ni écrire. Classé dans les services auxiliaires pour « défaut de taille ».",
+      "fichier": "actes/1880-fiche-militaire-jean-marie-gicquel.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/2745874/daogrp/0/1"
+    },
+    {
+      "date": "classe 1882",
+      "titre": "Fiche militaire de Vincent Dano",
+      "commune": "Vannes",
+      "dit": "Laboureur, cheveux bruns, yeux bleus, 1 m 57. Il part au 103e régiment d'infanterie le 6 décembre 1883, puis il est réformé pour une bronchite chronique. En bas : « Décédé le 4 9bre 1902 à Rennes ».",
+      "fichier": "actes/1882-fiche-militaire-vincent-dano.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/2760364/daogrp/0/1"
+    },
+    {
+      "date": "classe 1886",
+      "titre": "Fiche militaire de Joseph Marie Le Cadre",
+      "commune": "Vannes",
+      "dit": "Laboureur, cheveux bruns, yeux bleus, 1 m 69. Il sait lire, écrire et compter. Soldat au 62e régiment d'infanterie en novembre 1887, clairon le 17 novembre 1889.",
+      "fichier": "actes/1886-fiche-militaire-joseph-marie-le-cadre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/2781109/daogrp/0/1"
     },
     {
       "date": "21 juin 1887",
@@ -4811,12 +4907,28 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/18"
     },
     {
+      "date": "27 décembre 1904",
+      "titre": "Naissance de Berthe Gicquel",
+      "commune": "Guillac",
+      "dit": "Née à deux heures de l'après-midi au bourg de Guillac, fille de Jean Marie Gicquel, 45 ans, et de Françoise Marie Martin, 40 ans, cultivateurs. Le père déclare ne pas savoir signer.",
+      "fichier": "actes/1904-naissance-berthe-gicquel-guillac.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e5d29b56/daogrp/0/168"
+    },
+    {
       "date": "23 janvier 1907",
       "titre": "Naissance d'Émile Joseph Jean Marie Le Cadre",
       "commune": "Saint-Malo-des-Trois-Fontaines",
       "dit": "Né au Bois-Hervé, fils de Joseph Marie Le Cadre, 40 ans, cultivateur, et de Marie Françoise Perrin, 44 ans.",
       "fichier": "actes/1907-naissance-emile-le-cadre-saint-malo-des-trois-fontaines.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880168ca5/daogrp/0/72"
+    },
+    {
+      "date": "classe 1912",
+      "titre": "Fiche militaire d’Alexis Dano",
+      "commune": "Vannes",
+      "dit": "Domestique au Val-David, dans l'Eure. Parti aux armées en août 1914. « Fait prisonnier le 8 septembre 1914 à la Fère-Champenoise. Interné à Erfurt. » Rapatrié par Dunkerque le 28 décembre 1918.",
+      "fichier": "actes/1912-fiche-militaire-alexis-dano.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtadde10213512fb914/daogrp/0/1"
     },
     {
       "date": "3 mai 1921",
@@ -5023,6 +5135,11 @@
           "sosa": 19,
           "titre": "La naissance de Françoise Martin est déclarée par son parrain, en 1863",
           "texte": "Son père est inconnu. Un tailleur d'habits du bourg de Helléan, son parrain, va la déclarer. Le maire adjoint raye huit mots imprimés, prévus pour le père."
+        },
+        {
+          "sosa": 9,
+          "titre": "Berthe Gicquel et le fils du sabotier naissent le même jour au bourg de Guillac, en 1904",
+          "texte": "Le 27 décembre 1904, Émile Le Roy naît à trois heures du matin et Berthe à deux heures de l'après-midi. Chacun des deux pères sert de témoin à l'autre à la mairie."
         }
       ]
     },
@@ -5088,6 +5205,11 @@
           "sosa": 644,
           "titre": "Pierre Oger sait signer en 1710, sa femme et ses témoins non",
           "texte": "Le 3 mai 1710, à Quily, le curé note que la mariée et les témoins ne savent pas signer. Le marié écrit « Pierre Oger » en bas de l'acte."
+        },
+        {
+          "sosa": 34,
+          "titre": "Jean François Perrin, maçon, signe la naissance de sa fille en grosses capitales, en 1862",
+          "texte": "Il a cinquante-six ans. Il est le seul de son groupe à savoir signer : les deux témoins ne signent pas."
         }
       ]
     },
@@ -5208,6 +5330,31 @@
           "sosa": 2590,
           "titre": "Un bébé est trouvé dans un if du cimetière de Guégon, en octobre 1680",
           "texte": "Il est baptisé le 29 octobre. On lui donne le prénom de son parrain, Julien Guillaume. Le curé ne sait pas qui sont les parents."
+        }
+      ]
+    },
+    {
+      "section": "À l'armée",
+      "faits": [
+        {
+          "sosa": 10,
+          "titre": "Alexis Dano passe quatre ans prisonnier en Allemagne, de 1914 à 1918",
+          "texte": "Il part aux armées en août 1914. Il est pris le 8 septembre à La Fère-Champenoise, pendant la bataille de la Marne. Il est interné à Erfurt. Il ne rentre que le 28 décembre 1918, par Dunkerque."
+        },
+        {
+          "sosa": 16,
+          "titre": "Joseph Marie Le Cadre devient clairon au régiment, en 1889",
+          "texte": "Il est soldat au 62e régiment d'infanterie depuis novembre 1887. Sa fiche note qu'il passe clairon le 17 novembre 1889 : c'est lui qui sonne les ordres."
+        },
+        {
+          "sosa": 18,
+          "titre": "L'armée trouve Jean Marie Gicquel trop petit, en 1880",
+          "texte": "Il mesure 1 m 48. Le conseil de révision l'envoie dans les services auxiliaires, avec ce motif : « défaut de taille »."
+        },
+        {
+          "sosa": 20,
+          "titre": "Vincent Dano est noté mort en 1902, mais il est au mariage de son fils en 1921",
+          "texte": "Sa fiche militaire porte en bas « Décédé le 4 novembre 1902 à Rennes ». Le 3 mai 1921, à Helléan, l'acte de mariage d'Alexis le dit présent et consentant. L'armée a sans doute noté la mort d'un autre Vincent Dano."
         }
       ]
     }
