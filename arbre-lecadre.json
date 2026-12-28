@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-28",
+  "mis_a_jour": "2026-12-29",
   "personnes": [
     {
       "sosa": 1,
@@ -3074,7 +3074,7 @@
       "nom": "Farault",
       "preuve": "acte",
       "bref": "Mariée à dix-huit ans",
-      "description": "Elle épouse Julien Charlot le 22 février 1700. Leur fille Jeanne naît au bourg de Guégon en 1707. Perrine meurt au bourg.",
+      "description": "Elle épouse Julien Charlot le 22 février 1700, dix-huit jours après ses fiançailles. Leur fille Jeanne naît au bourg de Guégon en 1707. Perrine meurt au bourg.",
       "sources": [
         {
           "nom": "Mariage de Julien Charlot et Perrine Farault, Guégon, 22 février 1700",
@@ -3087,6 +3087,18 @@
         {
           "nom": "Inhumation de Perrine Farault, Guégon, 17 mars 1736",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/210"
+        },
+        {
+          "nom": "Fiançailles de Julien Charlot et Perrine Farault, Guégon, 4 février 1700",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/291"
+        },
+        {
+          "nom": "Baptême d'Olivier Charlot, Guégon, 2 mars 1710",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/450"
+        },
+        {
+          "nom": "Baptême de Perrine Charlot, Guégon, 15 janvier 1718",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/588"
         }
       ],
       "naissance": "vers 1682",
@@ -3312,6 +3324,146 @@
       "deces": "décembre 1605",
       "lieu_deces": "Guégon",
       "note": "Le baptême de 1602 est sans doute celui de la femme d'Yves Eveno. Elle est enterrée comme habitante des Touches, le village où vivait Guillaume Dubot. La marraine de son fils s'appelle Salouart, comme sa mère."
+    },
+    {
+      "sosa": 2590,
+      "prenoms": "Julien",
+      "nom": "Farault",
+      "preuve": "recoupe",
+      "bref": "Marié à dix-huit ans",
+      "description": "Il naît au village de Poulbou. Il épouse Mathurine Le Douarin le 27 février 1680 et s'installe à Couesmean, le village de sa femme. Il meurt six mois après son père. Il est enterré dans le chœur de l'église.",
+      "sources": [
+        {
+          "nom": "Baptême de Julien Farault, Guégon, 22 janvier 1662",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/599"
+        },
+        {
+          "nom": "Mariage de Julien Farault et Mathurine Le Douarin, Guégon, 27 février 1680",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/239"
+        },
+        {
+          "nom": "Baptême de Julien Farault, le premier enfant, Guégon, 23 mai 1681",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/277"
+        },
+        {
+          "nom": "Baptême de Julienne Farault, Guégon, 19 février 1688",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/115"
+        },
+        {
+          "nom": "Baptême d'Olivier Farault, Guégon, 27 janvier 1690",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/148"
+        },
+        {
+          "nom": "Inhumation de Julien Farault, Guégon, 29 juin 1707",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/408"
+        }
+      ],
+      "naissance": "21 janvier 1662",
+      "lieu_naissance": "Guégon",
+      "deces": "juin 1707",
+      "lieu_deces": "Guégon",
+      "note": "Le baptême de Perrine n'a pas été retrouvé et son mariage ne nomme pas ses parents. Quatre indices mènent à cette famille. Le parrain de son fils, en 1710, s'appelle Olivier Farault, comme un fils de Julien né en 1690. La marraine de sa fille, en 1718, est une fille de Julien Farault. Un prêtre, Pierre Farault, est à ses fiançailles et marie sa fille Jeanne : il meurt à Couesmean, le village de Julien. Entre les enfants de 1681 et de 1685, il y a la place pour Perrine. Son mariage ne nomme pas ses parents non plus. Certains arbres publiés sur Geneanet le font naître en 1635, fils de Perrine Malherbe : il aurait eu soixante-dix ans à la naissance de sa dernière fille."
+    },
+    {
+      "sosa": 2591,
+      "prenoms": "Mathurine",
+      "nom": "Le Douarin",
+      "preuve": "recoupe",
+      "bref": "Mariée à seize ans",
+      "description": "Elle est du village de Couesmean. Elle a seize ans quand elle épouse Julien Farault, le 27 février 1680. Leur premier enfant, Julien, est baptisé en mai 1681.",
+      "sources": [
+        {
+          "nom": "Baptême de Mathurine Le Douarin, Guégon, 4 juin 1663",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/615"
+        },
+        {
+          "nom": "Mariage de Julien Farault et Mathurine Le Douarin, Guégon, 27 février 1680",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/239"
+        },
+        {
+          "nom": "Baptême de Julien Farault, le premier enfant, Guégon, 23 mai 1681",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/277"
+        },
+        {
+          "nom": "Baptême de Julienne Farault, Guégon, 19 février 1688",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/115"
+        }
+      ],
+      "naissance": "vers le 4 juin 1663",
+      "lieu_naissance": "Guégon",
+      "note": "Le baptême de Perrine n'a pas été retrouvé et son mariage ne nomme pas ses parents. Quatre indices mènent à cette famille. Le parrain de son fils, en 1710, s'appelle Olivier Farault, comme un fils de Julien né en 1690. La marraine de sa fille, en 1718, est une fille de Julien Farault. Un prêtre, Pierre Farault, est à ses fiançailles et marie sa fille Jeanne : il meurt à Couesmean, le village de Julien. Entre les enfants de 1681 et de 1685, il y a la place pour Perrine."
+    },
+    {
+      "sosa": 5180,
+      "prenoms": "Louis",
+      "nom": "Farault",
+      "preuve": "recoupe",
+      "bref": "Du village de Poulbou",
+      "description": "Mari de Guillemette Le Breton. Leur fils Julien naît à Poulbou en janvier 1662. Veuf en 1688, il vit encore dix-neuf ans.",
+      "sources": [
+        {
+          "nom": "Baptême de Julien Farault, Guégon, 22 janvier 1662",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/599"
+        },
+        {
+          "nom": "Inhumation de Louis Farault, Guégon, 3 janvier 1707",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/402"
+        }
+      ],
+      "deces": "janvier 1707",
+      "lieu_deces": "Guégon",
+      "note": "Le lien passe par Julien, dont le mariage de 1680 ne nomme pas les parents. L'enterrement de 1707 ne nomme pas sa femme, mais il donne le même village."
+    },
+    {
+      "sosa": 5181,
+      "prenoms": "Guillemette",
+      "nom": "Le Breton",
+      "preuve": "recoupe",
+      "bref": "Enterrée dans le chœur de l'église",
+      "description": "Femme de Louis Farault, au village de Poulbou. Leur fils Julien naît en janvier 1662.",
+      "sources": [
+        {
+          "nom": "Baptême de Julien Farault, Guégon, 22 janvier 1662",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/599"
+        },
+        {
+          "nom": "Inhumation de Guillemette Le Breton, Guégon, 6 février 1688",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/114"
+        }
+      ],
+      "deces": "5 février 1688",
+      "lieu_deces": "Guégon",
+      "note": "Le lien passe par Julien, dont le mariage de 1680 ne nomme pas les parents. L'enterrement de 1688 ne nomme pas son mari, mais il donne le même village."
+    },
+    {
+      "sosa": 5182,
+      "prenoms": "Jacques",
+      "nom": "Le Douarin",
+      "preuve": "recoupe",
+      "bref": "Du village de Couesmean",
+      "description": "Mari de Jeanne Viannay. Leur fille Mathurine est baptisée le 4 juin 1663.",
+      "sources": [
+        {
+          "nom": "Baptême de Mathurine Le Douarin, Guégon, 4 juin 1663",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/615"
+        }
+      ],
+      "note": "Le lien passe par Mathurine, dont le mariage de 1680 ne nomme pas les parents."
+    },
+    {
+      "sosa": 5183,
+      "prenoms": "Jeanne",
+      "nom": "Viannay",
+      "preuve": "recoupe",
+      "bref": "Mère de Mathurine",
+      "description": "Femme de Jacques Le Douarin, au village de Couesmean. Au baptême de leur fille Mathurine, le parrain et la marraine s'appellent Viannay comme elle.",
+      "sources": [
+        {
+          "nom": "Baptême de Mathurine Le Douarin, Guégon, 4 juin 1663",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/615"
+        }
+      ],
+      "note": "Le lien passe par Mathurine, dont le mariage de 1680 ne nomme pas les parents."
     }
   ],
   "pistes": [
@@ -3432,8 +3584,13 @@
     },
     {
       "sosa": 1295,
-      "titre": "Les parents de Perrine Farault",
-      "texte": "Son mariage de 1700 ne les nomme pas. Elle a dix-huit ans : son baptême serait vers 1682, à Guégon."
+      "titre": "Le baptême de Perrine Farault",
+      "texte": "Il n'apparaît pas dans les pages de Guégon lues de janvier 1681 à février 1685. Le registre semble avoir des trous au printemps et en octobre 1683. Une autre famille reste possible : Louis Farault et sa femme Nizan, mariés en 1675."
+    },
+    {
+      "sosa": 5180,
+      "titre": "Les parents de Louis Farault",
+      "texte": "Des arbres publiés sur Geneanet disent qu'il est le fils d'Étienne Farault et de Jeanne Bourlot, né en 1605 ou en 1619. Rien ne le prouve : son enterrement de 1707 ne donne pas son âge."
     }
   ],
   "parcours": [],
@@ -3614,6 +3771,22 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/588"
     },
     {
+      "date": "22 janvier 1662",
+      "titre": "Baptême de Julien Farault",
+      "commune": "Guégon",
+      "dit": "Page de gauche, deuxième acte. Né la veille au village de Poulbou. Fils de Louis Farault et de Guillemette Le Breton.",
+      "fichier": "actes/1662-bapteme-julien-farault-guegon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/599"
+    },
+    {
+      "date": "4 juin 1663",
+      "titre": "Baptême de Mathurine Le Douarin",
+      "commune": "Guégon",
+      "dit": "En bas de la page de gauche. Fille de Jacques Le Douarin et de Jeanne Viannay, du village de Couesmean.",
+      "fichier": "actes/1663-bapteme-mathurine-le-douarin-guegon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/615"
+    },
+    {
       "date": "7 février 1666",
       "titre": "Baptême de Guillaume Le Cadre",
       "commune": "Saint-Jean-Brévelay",
@@ -3662,12 +3835,52 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/216"
     },
     {
+      "date": "27 février 1680",
+      "titre": "Mariage de Julien Farault et Mathurine Le Douarin",
+      "commune": "Guégon",
+      "dit": "Page de droite. L'acte marie plusieurs couples à la suite. Il ne donne ni les âges ni les parents.",
+      "fichier": "actes/1680-mariage-farault-le-douarin-guegon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/239"
+    },
+    {
+      "date": "mars 1680",
+      "titre": "Le Parlement fait détruire les chenilles",
+      "commune": "Guégon",
+      "dit": "Page de gauche. Le curé note l'ordre du Parlement de brûler ou d'enterrer les chenilles, « qui étaient dans les arbres en très grande quantité ».",
+      "fichier": "actes/1680-chenilles-guegon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/274"
+    },
+    {
+      "date": "29 octobre 1680",
+      "titre": "Baptême d'un enfant trouvé dans un if",
+      "commune": "Guégon",
+      "dit": "Page de gauche, sous la note sur les chenilles. L'enfant a été trouvé dans un des ifs du cimetière. Il reçoit le nom de Julien.",
+      "fichier": "actes/1680-bapteme-enfant-trouve-guegon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/274"
+    },
+    {
+      "date": "décembre 1680",
+      "titre": "Une comète au-dessus de Guégon",
+      "commune": "Guégon",
+      "dit": "Page de gauche. Le curé écrit, entre un baptême et un enterrement : « Sur la fin de cette année il parut une comète prodigieuse vers soleil couchant. »",
+      "fichier": "actes/1680-comete-guegon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/265"
+    },
+    {
       "date": "6 février 1681",
       "titre": "Baptême de Julienne Hervo, fille de François",
       "commune": "Guéhenno",
       "dit": "En bas de la page de gauche. Fille de François Hervo et d'une femme Golvet : le curé a laissé un blanc à la place de son prénom. C'est la première des deux Julienne Hervo de 1681.",
       "fichier": "actes/1681-bapteme-julienne-hervo-golvet-guehenno.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta4e124e76a32b1a81/daogrp/0/10"
+    },
+    {
+      "date": "23 mai 1681",
+      "titre": "Baptême de Julien Farault, le premier enfant",
+      "commune": "Guégon",
+      "dit": "En bas de la page de gauche. Fils de Julien Farault et de Mathurine Le Douarin, du village de Couesmean. Jeanne Farault est la marraine.",
+      "fichier": "actes/1681-bapteme-julien-farault-fils-guegon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/277"
     },
     {
       "date": "31 juillet 1681",
@@ -3718,6 +3931,30 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/28"
     },
     {
+      "date": "6 février 1688",
+      "titre": "Inhumation de Guillemette Le Breton",
+      "commune": "Guégon",
+      "dit": "Page de droite. Du village de Poulbou, morte la veille. Elle est enterrée dans le chœur de l'église. Le curé avait d'abord écrit janvier.",
+      "fichier": "actes/1688-inhumation-guillemette-le-breton-guegon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/114"
+    },
+    {
+      "date": "19 février 1688",
+      "titre": "Baptême de Julienne Farault",
+      "commune": "Guégon",
+      "dit": "Page de droite. Née la veille à Couesmean. Fille de Julien Farault et de Mathurine Le Douarin.",
+      "fichier": "actes/1688-bapteme-julienne-farault-guegon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/115"
+    },
+    {
+      "date": "27 janvier 1690",
+      "titre": "Baptême d'Olivier Farault",
+      "commune": "Guégon",
+      "dit": "Tout en bas de la page de droite. Né la veille, fils de Julien Farault. L'acte continue sur la vue suivante.",
+      "fichier": "actes/1690-bapteme-olivier-farault-guegon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/148"
+    },
+    {
       "date": "18 février 1693",
       "titre": "Décès de Jean Oger",
       "commune": "Le Roc-Saint-André",
@@ -3756,6 +3993,14 @@
       "dit": "Registre de la paroisse, page de gauche. Né la veille au village de Resto. Parrain Pierre Le Roch, marraine Jacquette Estoré. Personne ne sait signer.",
       "fichier": "actes/1699-bapteme-pierre-le-cadre-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta589ad4bf9f8f0397/daogrp/0/339"
+    },
+    {
+      "date": "4 février 1700",
+      "titre": "Fiançailles de Julien Charlot et Perrine Farault",
+      "commune": "Guégon",
+      "dit": "Page de gauche. Missire Pierre Farault est présent et signe. René et Mathurin de Kerpédron aussi sont là.",
+      "fichier": "actes/1700-fiancailles-charlot-farault-guegon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/291"
     },
     {
       "date": "22 février 1700",
@@ -3822,12 +4067,28 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2ff71e7c8/daogrp/0/50"
     },
     {
+      "date": "3 janvier 1707",
+      "titre": "Inhumation de Louis Farault",
+      "commune": "Guégon",
+      "dit": "En bas de la page de droite. Du village de Poulbou. Il est enterré dans la première tombe devant saint Pierre. L'acte ne donne pas son âge.",
+      "fichier": "actes/1707-inhumation-louis-farault-guegon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/402"
+    },
+    {
       "date": "7 février 1707",
       "titre": "Baptême de Jeanne Charlot",
       "commune": "Guégon",
       "dit": "En bas de la page de gauche. Née le jour même au bourg. Fille de Julien Charlot et de Perrine Farault.",
       "fichier": "actes/1707-bapteme-jeanne-charlot-guegon.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/404"
+    },
+    {
+      "date": "29 juin 1707",
+      "titre": "Inhumation de Julien Farault",
+      "commune": "Guégon",
+      "dit": "Page de gauche. Du village de Couesmean. Il est enterré dans la première tombe du chœur, devant saint Pierre. L'acte enterre aussi Julienne Danet.",
+      "fichier": "actes/1707-inhumation-julien-farault-guegon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/408"
     },
     {
       "date": "20 février 1708",
@@ -3852,6 +4113,14 @@
       "dit": "Page de gauche, à l'encre pâle. Elle est enterrée dans la troisième tombe devant saint Pierre.",
       "fichier": "actes/1709-inhumation-michelle-perrotin-guegon.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/433"
+    },
+    {
+      "date": "2 mars 1710",
+      "titre": "Baptême d'Olivier Charlot",
+      "commune": "Guégon",
+      "dit": "En bas de la page de gauche. Né la veille au bourg. Fils de Julien Charlot et de Perrine Farault. Son parrain est Olivier Farault.",
+      "fichier": "actes/1710-bapteme-olivier-charlot-guegon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/450"
     },
     {
       "date": "3 mai 1710",
@@ -3884,6 +4153,14 @@
       "dit": "Page de droite. Fils de Pierre Oger et de Marie Lefeuvre, du bourg. Le parrain, Julien Emeraud, signe.",
       "fichier": "actes/1717-bapteme-julien-oger-le-roc-saint-andre.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtae87beafa4857db7c/daogrp/0/4"
+    },
+    {
+      "date": "15 janvier 1718",
+      "titre": "Baptême de Perrine Charlot",
+      "commune": "Guégon",
+      "dit": "En haut de la page de droite. Née le jour même au bourg. Fille de Julien Charlot et de Perrine Farault. Sa marraine est une autre Perrine Farault, fille de Julien.",
+      "fichier": "actes/1718-bapteme-perrine-charlot-guegon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/588"
     },
     {
       "date": "5 avril 1718",
@@ -3972,6 +4249,14 @@
       "dit": "Registre de la paroisse, en bas de la page de droite. Il est de Bignan et a vingt-huit ans. Jacques Jeffredo, père de la mariée, est présent. Un second couple se marie en même temps.",
       "fichier": "actes/1734-mariage-michel-le-bard-marie-jeffredo-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta61cf5b9e49401957/daogrp/0/227"
+    },
+    {
+      "date": "2 mai 1734",
+      "titre": "Inhumation du prêtre Pierre Farault",
+      "commune": "Guégon",
+      "dit": "Page de gauche. Missire Pierre Farault, du village de Couesmean, soixante-seize ans, mort la veille.",
+      "fichier": "actes/1734-inhumation-pierre-farault-pretre-guegon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/178"
     },
     {
       "date": "21 février 1735",
@@ -4678,6 +4963,11 @@
           "sosa": 1294,
           "titre": "Julien Charlot se marie en même temps que trois autres couples, en 1700",
           "texte": "Le 22 février 1700, le recteur de Guégon interroge et marie quatre couples dans le même acte. Une des mariées, Vincente Olivier, a treize ans."
+        },
+        {
+          "sosa": 1295,
+          "titre": "Un prêtre Farault est aux fiançailles de Perrine, puis marie sa fille, en 1700 et en 1722",
+          "texte": "Pierre Farault signe aux fiançailles de Perrine Farault, le 4 février 1700. Vingt-deux ans plus tard, il célèbre le mariage de sa fille Jeanne Charlot."
         }
       ]
     },
@@ -4823,6 +5113,11 @@
           "sosa": 85,
           "titre": "Anne Cadoret meurt sept semaines après le mariage de son fils, en 1857",
           "texte": "Elle est présente le 5 juillet au mariage de Mathurin Charlo. C'est lui qui déclare sa mort, le 22 août."
+        },
+        {
+          "sosa": 2590,
+          "titre": "Julien Farault meurt six mois après son père, en 1707",
+          "texte": "Louis Farault est enterré en janvier, dans la première tombe devant saint Pierre. Son fils Julien est enterré fin juin, dans la première tombe du chœur, devant saint Pierre aussi."
         }
       ]
     },
@@ -4888,6 +5183,31 @@
           "sosa": 2576,
           "titre": "Le curé se trompe de dix ans en écrivant la mort de Jean Oger, en 1693",
           "texte": "Il écrit « mil six cent quatre vingt trois ». L'acte suivant, quatre jours plus tard, est daté de quatre-vingt-treize."
+        },
+        {
+          "sosa": 5181,
+          "titre": "Le curé se trompe de mois en écrivant la mort de Guillemette Le Breton, en 1688",
+          "texte": "Il écrit janvier, le raye et met février au-dessus. Il fait la même correction sur d'autres actes de la page."
+        }
+      ]
+    },
+    {
+      "section": "Ce que le curé de Guégon note en 1680",
+      "faits": [
+        {
+          "sosa": 2590,
+          "titre": "Une comète passe au-dessus de Guégon l'année du mariage de Julien Farault, en 1680",
+          "texte": "Entre un baptême et un enterrement, le curé écrit : « Sur la fin de cette année il parut une comète prodigieuse vers soleil couchant. »"
+        },
+        {
+          "sosa": 2590,
+          "titre": "Le Parlement ordonne de brûler ou d'enterrer les chenilles, en mars 1680",
+          "texte": "Le curé note qu'elles étaient dans les arbres en très grande quantité. Julien Farault et Mathurine Le Douarin viennent de se marier dans la paroisse."
+        },
+        {
+          "sosa": 2590,
+          "titre": "Un bébé est trouvé dans un if du cimetière de Guégon, en octobre 1680",
+          "texte": "Il est baptisé le 29 octobre. On lui donne le prénom de son parrain, Julien Guillaume. Le curé ne sait pas qui sont les parents."
         }
       ]
     }
