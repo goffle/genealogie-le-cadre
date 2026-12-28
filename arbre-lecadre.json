@@ -1877,8 +1877,8 @@
       "prenoms": "Julien",
       "nom": "Oger",
       "preuve": "acte",
-      "bref": "Marié à Guégon en 1744",
-      "description": "De la paroisse de Sérent. Il a environ vingt-huit ans quand il épouse Vincente Eveno à Guégon, le 10 février 1744. Il est mort quand ses filles Yvonne et Mathurine se marient, en 1784.",
+      "bref": "Laboureur au bourg de Guégon",
+      "description": "Il naît au bourg du Roc-Saint-André, qui dépend alors de Sérent. Il épouse Vincente Eveno à Guégon, le 10 février 1744. Il meurt au bourg de Guégon à soixante-deux ans.",
       "sources": [
         {
           "nom": "Mariage de Julien Oger et Vincente Eveno, Guégon, 10 février 1744",
@@ -1887,9 +1887,22 @@
         {
           "nom": "Mariage de Mathurin Dano et Yvonne Oger, Guégon, 20 février 1784",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8454b0178d5a38dd/daogrp/0/592"
+        },
+        {
+          "nom": "Baptême de Julien Oger, Le Roc-Saint-André, 23 février 1717",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtae87beafa4857db7c/daogrp/0/4"
+        },
+        {
+          "nom": "Décès de Julien Oger, Guégon, 1er mars 1779",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8454b0178d5a38dd/daogrp/0/455"
         }
       ],
-      "naissance": "vers 1716"
+      "naissance": "23 février 1717",
+      "lieu_naissance": "Le Roc-Saint-André",
+      "deces": "1er mars 1779",
+      "lieu_deces": "Guégon",
+      "metier": "Laboureur",
+      "note": "Le mariage de Julien en 1744 ne nomme pas ses parents. Il le dit de la paroisse de Sérent, dont dépendait Le Roc-Saint-André. Julien meurt à soixante-deux ans le 1er mars 1779, l'âge exact de l'enfant baptisé en février 1717."
     },
     {
       "sosa": 323,
@@ -2358,6 +2371,68 @@
       "note": "L'acte de décès lui donne quarante-cinq ans. Deux Julienne Hervo sont baptisées à Guéhenno en 1681, et aucun acte lu ne dit si elle est l'une des deux. Le mariage de 1735 ne nomme pas les parents de Louis Dano. Ce couple est retenu parce qu'il a un fils Louis, baptisé à Guéhenno en 1714. Un fils Louis est vivant en 1730."
     },
     {
+      "sosa": 644,
+      "prenoms": "Pierre",
+      "nom": "Oger",
+      "preuve": "recoupe",
+      "bref": "Il signe à son mariage, en 1710",
+      "description": "Il naît au village de Bolain, au Roc-Saint-André. Il a environ vingt-six ans quand il épouse Marie Lefeuvre à Quily, le 3 mai 1710. Il sait signer. Il meurt à Bolain.",
+      "sources": [
+        {
+          "nom": "Baptême de Pierre Oger, Le Roc-Saint-André, 25 septembre 1683",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtadefb985717a1ab45/daogrp/0/38"
+        },
+        {
+          "nom": "Mariage de Pierre Oger et Marie Lefeuvre, Quily, 3 mai 1710",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/190"
+        },
+        {
+          "nom": "Baptême de Julien Oger, Le Roc-Saint-André, 23 février 1717",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtae87beafa4857db7c/daogrp/0/4"
+        },
+        {
+          "nom": "Décès de Pierre Oger, Le Roc-Saint-André, 17 avril 1741",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtae87beafa4857db7c/daogrp/0/182"
+        }
+      ],
+      "naissance": "25 septembre 1683",
+      "lieu_naissance": "Le Roc-Saint-André",
+      "deces": "17 avril 1741",
+      "lieu_deces": "Le Roc-Saint-André",
+      "note": "Le mariage de Julien en 1744 ne nomme pas ses parents. Il le dit de la paroisse de Sérent, dont dépendait Le Roc-Saint-André. Julien meurt à soixante-deux ans le 1er mars 1779, l'âge exact de l'enfant baptisé en février 1717."
+    },
+    {
+      "sosa": 645,
+      "prenoms": "Marie",
+      "nom": "Lefeuvre",
+      "preuve": "recoupe",
+      "bref": "Mariée à quinze ans",
+      "description": "Baptisée à Quily, elle épouse Pierre Oger le 3 mai 1710, un mois après ses quinze ans. Leur fils Julien naît sept ans plus tard. Elle meurt au village de Bolain, un an et demi après son mari.",
+      "sources": [
+        {
+          "nom": "Baptême de Marie Lefeuvre, Quily, 30 mars 1695",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/86"
+        },
+        {
+          "nom": "Mariage de Pierre Oger et Marie Lefeuvre, Quily, 3 mai 1710",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/190"
+        },
+        {
+          "nom": "Baptême de Julien Oger, Le Roc-Saint-André, 23 février 1717",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtae87beafa4857db7c/daogrp/0/4"
+        },
+        {
+          "nom": "Décès de Marie Lefeuvre, Le Roc-Saint-André, 21 octobre 1742",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtae87beafa4857db7c/daogrp/0/194"
+        }
+      ],
+      "naissance": "30 mars 1695",
+      "lieu_naissance": "Quily",
+      "deces": "21 octobre 1742",
+      "lieu_deces": "Le Roc-Saint-André",
+      "note": "Le mariage de Julien en 1744 ne nomme pas ses parents. Il le dit de la paroisse de Sérent, dont dépendait Le Roc-Saint-André. Julien meurt à soixante-deux ans le 1er mars 1779, l'âge exact de l'enfant baptisé en février 1717."
+    },
+    {
       "sosa": 1024,
       "prenoms": "Julien",
       "nom": "Le Cadre",
@@ -2533,6 +2608,136 @@
       "metier": "Laboureuse"
     },
     {
+      "sosa": 1288,
+      "prenoms": "Laurent",
+      "nom": "Oger",
+      "preuve": "acte",
+      "bref": "Enterré dans l'église du Roc-Saint-André",
+      "description": "Il a dix-sept ans quand il épouse Perrine Guého à Guillac, le 23 février 1675. Il est à l'enterrement de Jean Oger en 1693. Il meurt au bourg à soixante ans.",
+      "sources": [
+        {
+          "nom": "Baptême de Laurent Oger, Le Roc-Saint-André, 19 août 1657",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/202"
+        },
+        {
+          "nom": "Mariage de Laurent Oger et Perrine Guého, Guillac, 23 février 1675",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e57530c1/daogrp/0/25"
+        },
+        {
+          "nom": "Baptême de Pierre Oger, Le Roc-Saint-André, 25 septembre 1683",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtadefb985717a1ab45/daogrp/0/38"
+        },
+        {
+          "nom": "Mariage de Pierre Oger et Marie Lefeuvre, Quily, 3 mai 1710",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/190"
+        },
+        {
+          "nom": "Décès de Laurent Oger, Le Roc-Saint-André, 5 avril 1718",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtae87beafa4857db7c/daogrp/0/12"
+        }
+      ],
+      "naissance": "19 août 1657",
+      "lieu_naissance": "Le Roc-Saint-André",
+      "deces": "5 avril 1718",
+      "lieu_deces": "Le Roc-Saint-André"
+    },
+    {
+      "sosa": 1289,
+      "prenoms": "Perrine",
+      "nom": "Guého",
+      "preuve": "acte",
+      "bref": "Morte à quatre-vingts ans",
+      "description": "De la paroisse de Guillac à son mariage avec Laurent Oger, le 23 février 1675. Leur fils Pierre naît en 1683. Elle meurt au village de la Touche, quatorze ans après son mari.",
+      "sources": [
+        {
+          "nom": "Baptême de Perrine Guého, Le Roc-Saint-André, 23 août 1651",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/176"
+        },
+        {
+          "nom": "Mariage de Laurent Oger et Perrine Guého, Guillac, 23 février 1675",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e57530c1/daogrp/0/25"
+        },
+        {
+          "nom": "Baptême de Pierre Oger, Le Roc-Saint-André, 25 septembre 1683",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtadefb985717a1ab45/daogrp/0/38"
+        },
+        {
+          "nom": "Mariage de Pierre Oger et Marie Lefeuvre, Quily, 3 mai 1710",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/190"
+        },
+        {
+          "nom": "Décès de Perrine Guého, Le Roc-Saint-André, 21 mars 1732",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtae87beafa4857db7c/daogrp/0/116"
+        }
+      ],
+      "naissance": "23 août 1651",
+      "lieu_naissance": "Le Roc-Saint-André",
+      "deces": "21 mars 1732",
+      "lieu_deces": "Le Roc-Saint-André"
+    },
+    {
+      "sosa": 1290,
+      "prenoms": "Guillaume",
+      "nom": "Lefeuvre",
+      "preuve": "acte",
+      "bref": "Marié avec une dispense",
+      "description": "De Quily. Il épouse Julienne Esmeraud, sa parente au quatrième degré, le 7 juin 1685. Il meurt au village de Bolain, trois mois après sa femme. Son gendre Pierre Oger est à l'enterrement.",
+      "sources": [
+        {
+          "nom": "Mariage de Guillaume Lefeuvre et Julienne Esmeraud, Quily, 7 juin 1685",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/28"
+        },
+        {
+          "nom": "Baptême de Marie Lefeuvre, Quily, 30 mars 1695",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/86"
+        },
+        {
+          "nom": "Mariage de Pierre Oger et Marie Lefeuvre, Quily, 3 mai 1710",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/190"
+        },
+        {
+          "nom": "Inhumation de Julienne Esmeraud, Quily, 7 novembre 1728",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/288"
+        },
+        {
+          "nom": "Décès de Guillaume Lefeuvre, Le Roc-Saint-André, 1er février 1729",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtae87beafa4857db7c/daogrp/0/95"
+        }
+      ],
+      "naissance": "vers 1659",
+      "deces": "1er février 1729",
+      "lieu_deces": "Le Roc-Saint-André"
+    },
+    {
+      "sosa": 1291,
+      "prenoms": "Julienne",
+      "nom": "Esmeraud",
+      "preuve": "acte",
+      "bref": "Veuve remariée à un parent",
+      "description": "Veuve de Gilles Bernard, elle épouse Guillaume Lefeuvre à Quily, le 7 juin 1685. Elle est du village de Cronnelay quand elle meurt. L'acte l'appelle « honnorable femme ».",
+      "sources": [
+        {
+          "nom": "Mariage de Guillaume Lefeuvre et Julienne Esmeraud, Quily, 7 juin 1685",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/28"
+        },
+        {
+          "nom": "Baptême de Marie Lefeuvre, Quily, 30 mars 1695",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/86"
+        },
+        {
+          "nom": "Mariage de Pierre Oger et Marie Lefeuvre, Quily, 3 mai 1710",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/190"
+        },
+        {
+          "nom": "Inhumation de Julienne Esmeraud, Quily, 7 novembre 1728",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/288"
+        }
+      ],
+      "deces": "novembre 1728",
+      "lieu_deces": "Quily",
+      "note": "L'acte de 1728 lui donne environ soixante ans. Elle aurait alors eu dix-sept ans et un premier mari déjà mort en 1685 : l'âge est sans doute trop bas."
+    },
+    {
       "sosa": 2048,
       "prenoms": "Jean",
       "nom": "Le Cadre",
@@ -2579,6 +2784,128 @@
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad6ebbe67eec7d063/daogrp/0/375"
         }
       ]
+    },
+    {
+      "sosa": 2576,
+      "prenoms": "Jean",
+      "nom": "Oger",
+      "preuve": "acte",
+      "bref": "Mort à soixante-douze ans",
+      "description": "Il épouse Anne Le Dean au Roc-Saint-André, le 17 octobre 1650. Leur fils Laurent naît en 1657. Il meurt au village de Bolain, où est né son petit-fils Pierre.",
+      "sources": [
+        {
+          "nom": "Baptême de Jean Oger, Le Roc-Saint-André, 24 juin 1621",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/50"
+        },
+        {
+          "nom": "Mariage de Jean Oger et Anne Le Dean, Le Roc-Saint-André, 17 octobre 1650",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf57932476bb62681/daogrp/0/14"
+        },
+        {
+          "nom": "Baptême de Laurent Oger, Le Roc-Saint-André, 19 août 1657",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/202"
+        },
+        {
+          "nom": "Décès de Jean Oger, Le Roc-Saint-André, 18 février 1693",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtadefb985717a1ab45/daogrp/0/126"
+        }
+      ],
+      "naissance": "24 juin 1621",
+      "lieu_naissance": "Le Roc-Saint-André",
+      "deces": "18 février 1693",
+      "lieu_deces": "Le Roc-Saint-André"
+    },
+    {
+      "sosa": 2577,
+      "prenoms": "Anne",
+      "nom": "Le Dean",
+      "preuve": "acte",
+      "bref": "Mariée en 1650",
+      "description": "Du Roc-Saint-André. Elle épouse Jean Oger le 17 octobre 1650, devant Jean Le Dean. Leur fils Laurent naît en août 1657.",
+      "sources": [
+        {
+          "nom": "Mariage de Jean Oger et Anne Le Dean, Le Roc-Saint-André, 17 octobre 1650",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf57932476bb62681/daogrp/0/14"
+        },
+        {
+          "nom": "Baptême de Laurent Oger, Le Roc-Saint-André, 19 août 1657",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/202"
+        }
+      ]
+    },
+    {
+      "sosa": 2578,
+      "prenoms": "Gilles",
+      "nom": "Guého",
+      "preuve": "recoupe",
+      "bref": "Père de Perrine",
+      "description": "Mari de Simone Baluare. Leur fille Perrine est baptisée au Roc-Saint-André le 23 août 1651.",
+      "sources": [
+        {
+          "nom": "Baptême de Perrine Guého, Le Roc-Saint-André, 23 août 1651",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/176"
+        }
+      ],
+      "note": "Le mariage de 1675 dit Perrine de la paroisse de Guillac, alors que ce baptême est au Roc-Saint-André. L'âge concorde : elle meurt à quatre-vingts ans en mars 1732."
+    },
+    {
+      "sosa": 2579,
+      "prenoms": "Simone",
+      "nom": "Baluare",
+      "preuve": "recoupe",
+      "bref": "Mère de Perrine",
+      "description": "Femme de Gilles Guého. Elle met au monde Perrine le 23 août 1651.",
+      "sources": [
+        {
+          "nom": "Baptême de Perrine Guého, Le Roc-Saint-André, 23 août 1651",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/176"
+        }
+      ],
+      "note": "Le mariage de 1675 dit Perrine de la paroisse de Guillac, alors que ce baptême est au Roc-Saint-André. L'âge concorde : elle meurt à quatre-vingts ans en mars 1732."
+    },
+    {
+      "sosa": 2580,
+      "prenoms": "François",
+      "nom": "Lefeuvre",
+      "preuve": "acte",
+      "bref": "Nommé au mariage de son fils",
+      "description": "Père de Guillaume. Un François Lefeuvre est présent au mariage de Guillaume, à Quily, le 7 juin 1685.",
+      "sources": [
+        {
+          "nom": "Mariage de Guillaume Lefeuvre et Julienne Esmeraud, Quily, 7 juin 1685",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/28"
+        }
+      ]
+    },
+    {
+      "sosa": 5152,
+      "prenoms": "Jean",
+      "nom": "Oger",
+      "preuve": "recoupe",
+      "bref": "Le plus ancien Oger connu",
+      "description": "Son fils Jean est baptisé au Roc-Saint-André le 24 juin 1621. Le curé écrit l'acte en latin.",
+      "sources": [
+        {
+          "nom": "Baptême de Jean Oger, Le Roc-Saint-André, 24 juin 1621",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/50"
+        }
+      ],
+      "note": "Le mariage de 1650 ne nomme pas les parents de Jean. L'acte de décès de 1693 lui donne environ soixante-douze ans, ce qui correspond à ce baptême de juin 1621."
+    },
+    {
+      "sosa": 5153,
+      "prenoms": "Yvonne",
+      "nom": "Vailland",
+      "preuve": "recoupe",
+      "bref": "Mère d'un enfant né en 1621",
+      "description": "Femme de Jean Oger. L'acte de baptême de leur fils Jean, en latin, l'appelle « Yvona Vailland ».",
+      "sources": [
+        {
+          "nom": "Baptême de Jean Oger, Le Roc-Saint-André, 24 juin 1621",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/50"
+        }
+      ],
+      "note": "Le mariage de 1650 ne nomme pas les parents de Jean. L'acte de décès de 1693 lui donne environ soixante-douze ans, ce qui correspond à ce baptême de juin 1621."
     }
   ],
   "pistes": [
@@ -2681,6 +3008,16 @@
       "sosa": 288,
       "titre": "Les parents de Mathurin Gicquel",
       "texte": "Il naît vers 1707. Son mariage de 1739 ne nomme pas ses parents. Son baptême est peut-être dans le registre de Mohon de 1694 à 1732."
+    },
+    {
+      "sosa": 322,
+      "titre": "Vérifier que Julien Oger est bien celui du Roc-Saint-André",
+      "texte": "Le registre de Sérent de 1705 à 1724 n'a pas de lien pour l'ouvrir sur le site des archives. Il dirait si un autre Julien Oger y est né vers 1717."
+    },
+    {
+      "sosa": 1291,
+      "titre": "Les parents de Julienne Esmeraud",
+      "texte": "Son mariage de 1685 ne nomme que son premier mari, Gilles Bernard. Son premier mariage, avant 1685, donnerait peut-être ses parents."
     }
   ],
   "parcours": [],
@@ -2740,6 +3077,14 @@
     "Guégon": [
       47.9367,
       -2.5653
+    ],
+    "Le Roc-Saint-André": [
+      47.8653,
+      -2.4478
+    ],
+    "Quily": [
+      47.8906,
+      -2.4681
     ]
   },
   "sources": [
@@ -2748,6 +3093,38 @@
     "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755f242b/daogrp/0/77"
   ],
   "actes": [
+    {
+      "date": "24 juin 1621",
+      "titre": "Baptême de Jean Oger",
+      "commune": "Le Roc-Saint-André",
+      "dit": "L'acte est en latin, en bas de la page de gauche. « Joannes », fils légitime de « Joannis Ogé » et d'« Yvona Vailland ».",
+      "fichier": "actes/1621-bapteme-jean-oger-le-roc-saint-andre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/50"
+    },
+    {
+      "date": "17 octobre 1650",
+      "titre": "Mariage de Jean Oger et Anne Le Dean",
+      "commune": "Le Roc-Saint-André",
+      "dit": "En bas de la page de gauche. Tous les deux sont du Roc-Saint-André. Jean Le Dean est présent.",
+      "fichier": "actes/1650-mariage-oger-le-dean-le-roc-saint-andre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf57932476bb62681/daogrp/0/14"
+    },
+    {
+      "date": "23 août 1651",
+      "titre": "Baptême de Perrine Guého",
+      "commune": "Le Roc-Saint-André",
+      "dit": "Page de gauche, troisième acte. Fille de Gilles Guého et de Simone Baluare. Le parrain est Pierre Guého.",
+      "fichier": "actes/1651-bapteme-perrine-gueho-le-roc-saint-andre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/176"
+    },
+    {
+      "date": "19 août 1657",
+      "titre": "Baptême de Laurent Oger",
+      "commune": "Le Roc-Saint-André",
+      "dit": "Page de gauche. Fils de Jean Oger et d'Anne Le Dean. Le parrain est Laurent Le Petit et la marraine Perrine Oger.",
+      "fichier": "actes/1657-bapteme-laurent-oger-le-roc-saint-andre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/202"
+    },
     {
       "date": "18 septembre 1660",
       "titre": "Baptême d'André Le Cadre",
@@ -2771,6 +3148,14 @@
       "dit": "Registre de la paroisse, en bas de la page de gauche. Né le jour même de Jean Le Cadre et de Perrine Conan. Parrain maître Julien Dusang, qui signe. Marraine Anne Le Page. Le père est là et ne signe pas.",
       "fichier": "actes/1669-bapteme-julien-le-cadre-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad908475fde044550/daogrp/0/46"
+    },
+    {
+      "date": "23 février 1675",
+      "titre": "Mariage de Laurent Oger et Perrine Guého",
+      "commune": "Guillac",
+      "dit": "Page de gauche. Laurent est de la trève du Roc-Saint-André, Perrine de la paroisse de Guillac. Le recteur de Quily les marie.",
+      "fichier": "actes/1675-mariage-oger-gueho-guillac.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e57530c1/daogrp/0/25"
     },
     {
       "date": "6 février 1681",
@@ -2797,12 +3182,44 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad908475fde044550/daogrp/0/580"
     },
     {
+      "date": "25 septembre 1683",
+      "titre": "Baptême de Pierre Oger",
+      "commune": "Le Roc-Saint-André",
+      "dit": "Page de droite. Fils de Laurent Oger et de Perrine Guého, du village de Bolain. Né le jour même.",
+      "fichier": "actes/1683-bapteme-pierre-oger-le-roc-saint-andre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtadefb985717a1ab45/daogrp/0/38"
+    },
+    {
       "date": "6 août 1684",
       "titre": "Baptême de Julien Hervo",
       "commune": "Guéhenno",
       "dit": "Dernier acte de la page. Fils de Louis Hervo et de Marie Bily, né la veille. C'est peut-être lui le parrain de Julienne Dano en 1711.",
       "fichier": "actes/1684-bapteme-julien-hervo-guehenno.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta4e124e76a32b1a81/daogrp/0/38"
+    },
+    {
+      "date": "7 juin 1685",
+      "titre": "Mariage de Guillaume Lefeuvre et Julienne Esmeraud",
+      "commune": "Quily",
+      "dit": "Page de droite. Les mariés sont parents au quatrième degré. L'évêque de Vannes leur a donné une dispense le 4 août 1684. Julienne est veuve de Gilles Bernard.",
+      "fichier": "actes/1685-mariage-lefeuvre-esmeraud-quily.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/28"
+    },
+    {
+      "date": "18 février 1693",
+      "titre": "Décès de Jean Oger",
+      "commune": "Le Roc-Saint-André",
+      "dit": "En haut de la page de gauche. Du village de Bolain, environ soixante-douze ans. Laurent Oger est à l'enterrement. Le curé a écrit 1683 par erreur : l'acte suivant est de 1693.",
+      "fichier": "actes/1693-deces-jean-oger-le-roc-saint-andre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtadefb985717a1ab45/daogrp/0/126"
+    },
+    {
+      "date": "30 mars 1695",
+      "titre": "Baptême de Marie Lefeuvre",
+      "commune": "Quily",
+      "dit": "Page de gauche. Fille de Guillaume Lefeuvre et de Julienne Esmeraud. Pierre Esmeraud signe.",
+      "fichier": "actes/1695-bapteme-marie-lefeuvre-quily.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/86"
     },
     {
       "date": "8 septembre 1696",
@@ -2877,6 +3294,14 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/151"
     },
     {
+      "date": "3 mai 1710",
+      "titre": "Mariage de Pierre Oger et Marie Lefeuvre",
+      "commune": "Quily",
+      "dit": "Page de gauche. L'acte nomme les quatre parents. Pierre a environ vingt-six ans, Marie quinze ans. Pierre signe, Marie ne sait pas signer.",
+      "fichier": "actes/1710-mariage-oger-lefeuvre-quily.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/190"
+    },
+    {
       "date": "18 juin 1711",
       "titre": "Baptême de Julienne Dano",
       "commune": "Guéhenno",
@@ -2893,12 +3318,44 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/201"
     },
     {
+      "date": "23 février 1717",
+      "titre": "Baptême de Julien Oger",
+      "commune": "Le Roc-Saint-André",
+      "dit": "Page de droite. Fils de Pierre Oger et de Marie Lefeuvre, du bourg. Le parrain, Julien Emeraud, signe.",
+      "fichier": "actes/1717-bapteme-julien-oger-le-roc-saint-andre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtae87beafa4857db7c/daogrp/0/4"
+    },
+    {
+      "date": "5 avril 1718",
+      "titre": "Décès de Laurent Oger",
+      "commune": "Le Roc-Saint-André",
+      "dit": "En haut de la page de droite. Du bourg, soixante ans. Il est enterré le lendemain dans l'église.",
+      "fichier": "actes/1718-deces-laurent-oger-le-roc-saint-andre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtae87beafa4857db7c/daogrp/0/12"
+    },
+    {
       "date": "9 février 1720",
       "titre": "Mariage de Pierre Le Cadre et Guillemette Jahier",
       "commune": "Saint-Jean-Brévelay",
       "dit": "Registre de la paroisse, page de droite. Dix couples se marient à la même cérémonie. François Jahier, frère de la mariée, est témoin.",
       "fichier": "actes/1720-mariage-pierre-le-cadre-guillemette-jahier-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta61cf5b9e49401957/daogrp/0/20"
+    },
+    {
+      "date": "7 novembre 1728",
+      "titre": "Inhumation de Julienne Esmeraud",
+      "commune": "Quily",
+      "dit": "En haut de la page de gauche. L'acte l'appelle « honnorable femme ». Son mari Guillaume Lefeuvre et son gendre Guillaume Ruaud sont là.",
+      "fichier": "actes/1728-inhumation-julienne-esmeraud-quily.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/288"
+    },
+    {
+      "date": "1er février 1729",
+      "titre": "Décès de Guillaume Lefeuvre",
+      "commune": "Le Roc-Saint-André",
+      "dit": "Page de gauche, deuxième acte. Du village de Bolain, environ soixante-dix ans. Pierre Oger est à l'enterrement.",
+      "fichier": "actes/1729-deces-guillaume-lefeuvre-le-roc-saint-andre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtae87beafa4857db7c/daogrp/0/95"
     },
     {
       "date": "8 février 1730",
@@ -2915,6 +3372,14 @@
       "dit": "Table des mariages de 1660 à 1792, page 41, colonne de gauche. L'acte n'est pas en ligne : les premières pages du registre de 1732, avant le 14 février, n'ont pas été photographiées.",
       "fichier": "actes/1732-table-mariage-morvan-jossic-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa66a33d7c4cc30a/daogrp/0/44"
+    },
+    {
+      "date": "21 mars 1732",
+      "titre": "Décès de Perrine Guého",
+      "commune": "Le Roc-Saint-André",
+      "dit": "En bas de la page de droite. Du village de la Touche, quatre-vingts ans. Un Julien Oger est à l'enterrement.",
+      "fichier": "actes/1732-deces-perrine-gueho-le-roc-saint-andre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtae87beafa4857db7c/daogrp/0/116"
     },
     {
       "date": "5 mars 1734",
@@ -2957,12 +3422,28 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/430"
     },
     {
+      "date": "17 avril 1741",
+      "titre": "Décès de Pierre Oger",
+      "commune": "Le Roc-Saint-André",
+      "dit": "Page de gauche. Du village de Bolain, environ soixante ans. Un Julien Oger est à l'enterrement.",
+      "fichier": "actes/1741-deces-pierre-oger-le-roc-saint-andre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtae87beafa4857db7c/daogrp/0/182"
+    },
+    {
       "date": "12 février 1742",
       "titre": "Baptême de Mathurin Morvan",
       "commune": "Bignan",
       "dit": "Registre de la paroisse, en bas de la page de droite. Né le jour même de Mathurin Morvan et de Michelle Jossic. Parrain Louis Le Callonec, de Saint-Jean-Brévelay, marraine Anne Morvan. Ils ne savent pas signer.",
       "fichier": "actes/1742-bapteme-mathurin-morvan-bignan.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/474"
+    },
+    {
+      "date": "21 octobre 1742",
+      "titre": "Décès de Marie Lefeuvre",
+      "commune": "Le Roc-Saint-André",
+      "dit": "Page de gauche. Du village de Bolain, environ cinquante ans. Le jour est corrigé au-dessus de la ligne.",
+      "fichier": "actes/1742-deces-marie-lefeuvre-le-roc-saint-andre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtae87beafa4857db7c/daogrp/0/194"
     },
     {
       "date": "10 février 1744",
@@ -3107,6 +3588,14 @@
       "dit": "Les parents de Guillaume, Mathurin Gicquel et Jeanne Picard, sont morts. Michelle est la fille de Guillaume Renard et de Perrine Moigne.",
       "fichier": "actes/1777-mariage-gicquel-renard-mohon.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c155962/daogrp/0/479"
+    },
+    {
+      "date": "1er mars 1779",
+      "titre": "Décès de Julien Oger",
+      "commune": "Guégon",
+      "dit": "En bas de la page de gauche. Époux de Vincente Eveno, laboureur au bourg, soixante-deux ans.",
+      "fichier": "actes/1779-deces-julien-oger-guegon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8454b0178d5a38dd/daogrp/0/455"
     },
     {
       "date": "17 avril 1780",
@@ -3540,6 +4029,16 @@
           "sosa": 160,
           "titre": "Deux frères Dano épousent deux sœurs Oger le même jour, en 1784",
           "texte": "Le 20 février 1784, à Guégon, François Marie Dano épouse Mathurine Oger et son frère Mathurin épouse Yvonne Oger."
+        },
+        {
+          "sosa": 645,
+          "titre": "Marie Lefeuvre se marie à quinze ans, en 1710",
+          "texte": "Elle est baptisée à Quily le 30 mars 1695. Elle épouse Pierre Oger, environ vingt-six ans, le 3 mai 1710."
+        },
+        {
+          "sosa": 1290,
+          "titre": "Guillaume Lefeuvre et Julienne Esmeraud, parents entre eux, se marient avec l'accord de l'Église, en 1685",
+          "texte": "Le curé de Quily découvre qu'ils sont parents au quatrième degré. L'évêque de Vannes leur donne une dispense le 4 août 1684, avec le pouvoir reçu de Rome. Ils se marient dix mois plus tard, le 7 juin 1685."
         }
       ]
     },
@@ -3655,6 +4154,11 @@
           "sosa": 133,
           "titre": "Perrine Le Cloirec change de nom à chaque acte",
           "texte": "Le Clère en 1804, Le Cloirec en 1822, Cloirec en 1840, Le Cloërec en 1869."
+        },
+        {
+          "sosa": 644,
+          "titre": "Pierre Oger sait signer en 1710, sa femme et ses témoins non",
+          "texte": "Le 3 mai 1710, à Quily, le curé note que la mariée et les témoins ne savent pas signer. Le marié écrit « Pierre Oger » en bas de l'acte."
         }
       ]
     },
@@ -3740,6 +4244,11 @@
           "sosa": 320,
           "titre": "Le curé se trompe de cinq ans au mariage de Louis Dano, en 1735",
           "texte": "Il écrit « mil sept cent trente ». L'acte est pourtant dans le registre de 1735, entre deux autres mariages du même jour."
+        },
+        {
+          "sosa": 2576,
+          "titre": "Le curé se trompe de dix ans en écrivant la mort de Jean Oger, en 1693",
+          "texte": "Il écrit « mil six cent quatre vingt trois ». L'acte suivant, quatre jours plus tard, est daté de quatre-vingt-treize."
         }
       ]
     }
