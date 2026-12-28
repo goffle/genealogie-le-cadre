@@ -2939,5 +2939,44 @@
         }
       ]
     }
+  ],
+  "journaux": [
+    {
+      "section": "Les naissances",
+      "articles": [
+        {
+          "sosa": 8,
+          "date": "7 février 1907",
+          "journal": "Nouvelliste du Morbihan",
+          "titre": "La naissance d’Émile Le Cadre, dans le journal deux semaines après",
+          "texte": "Le journal donne l’état civil de la semaine, commune par commune. À Saint-Malo-des-Trois-Fontaines, on lit « Emile Lecadre, à Bois Herné » : c’est Émile, né le 23 janvier 1907 au Bois-Hervé, avec une faute au nom du village.",
+          "fichier": "journaux/1907-naissance-emile.jpg",
+          "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta523d3077e9dad/daogrp/0/3"
+        }
+      ]
+    },
+    {
+      "section": "Les coups de fourche de 1937",
+      "articles": [
+        {
+          "sosa": 10,
+          "date": "20 mai 1937",
+          "journal": "L’Ouest républicain",
+          "titre": "Alexis Dano porte plainte contre son voisin, à Helléan",
+          "texte": "Le 3 mai, vers 18 heures, Alexis part chercher de la lande avec sa charrette. En passant devant chez un voisin, il est insulté, puis frappé à coups de fourche. Le voisin monte même dans la charrette pour continuer. Aux gendarmes, il parle d’une mésentente à propos de passages. C’est très probablement notre Alexis : même nom, même commune, même métier. Le journal lui donne 45 ans, il en a 44, et il le situe à la Vallée alors qu’il habitait le Fiellenc en 1931.",
+          "fichier": "journaux/1937-plainte-alexis-dano.jpg",
+          "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta523d2c1ec3dbe/daogrp/0/7"
+        },
+        {
+          "sosa": 10,
+          "date": "6 juin 1937",
+          "journal": "Le Progrès du Morbihan",
+          "titre": "L’affaire Alexis Dano arrive au tribunal de Ploërmel",
+          "texte": "Le voisin se disputait avec sa femme quand Alexis est passé. Alexis lui répond qu’il n’a rien à voir dans cette discussion, et l’autre attrape une fourche sur un tas de fumier. « La femme Dano », sans doute Adrienne, accourt. À l’audience, le voisin reconnaît les faits et dit qu’il avait bu. L’article ne donne pas la peine. Le 3 mai, jour des coups, était aussi l’anniversaire de mariage d’Alexis et Adrienne, mariés le 3 mai 1921.",
+          "fichier": "journaux/1937-tribunal-alexis-dano.jpg",
+          "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta523d2eeede19a/daogrp/0/3"
+        }
+      ]
+    }
   ]
 }
