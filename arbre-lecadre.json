@@ -2312,12 +2312,16 @@
         {
           "nom": "Décès de Louis Dano, Guéhenno, 29 avril 1736",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/424"
+        },
+        {
+          "nom": "Décès de Julienne Hervo, Guéhenno, 8 février 1730",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/363"
         }
       ],
       "naissance": "vers 1671",
       "deces": "29 avril 1736",
       "lieu_deces": "Guéhenno",
-      "note": "Le mariage de 1735 ne nomme pas les parents de Louis Dano. Ce couple est retenu parce qu'il a un fils Louis à Guéhenno en 1714."
+      "note": "Le mariage de 1735 ne nomme pas les parents de Louis Dano. Ce couple est retenu parce qu'il a un fils Louis, baptisé à Guéhenno en 1714. Un fils Louis est vivant en 1730."
     },
     {
       "sosa": 641,
@@ -2325,7 +2329,7 @@
       "nom": "Hervo",
       "preuve": "recoupe",
       "bref": "Mère probable de Louis",
-      "description": "De Guéhenno. Elle épouse Louis Dano le 20 février 1708. Leur fils Louis naît le 6 mars 1714. La marraine, Renée Hervo, porte son nom.",
+      "description": "De Guéhenno. Elle épouse Louis Dano le 20 février 1708. Trois enfants sont baptisés : Marie en 1708, Julienne en 1711 et Louis en 1714. Elle meurt au bourg le 8 février 1730. Son mari et son fils Louis sont à l'enterrement.",
       "sources": [
         {
           "nom": "Mariage de Louis Dano et Julienne Hervo, Guéhenno, 20 février 1708",
@@ -2334,9 +2338,24 @@
         {
           "nom": "Baptême de Louis Dano, Guéhenno, 6 mars 1714",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/201"
+        },
+        {
+          "nom": "Baptême de Marie Dano, Guéhenno, 19 novembre 1708",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/151"
+        },
+        {
+          "nom": "Baptême de Julienne Dano, Guéhenno, 18 juin 1711",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/177"
+        },
+        {
+          "nom": "Décès de Julienne Hervo, Guéhenno, 8 février 1730",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/363"
         }
       ],
-      "note": "Le mariage de 1735 ne nomme pas les parents de Louis Dano. Ce couple est retenu parce qu'il a un fils Louis à Guéhenno en 1714."
+      "naissance": "vers 1685",
+      "deces": "8 février 1730",
+      "lieu_deces": "Guéhenno",
+      "note": "L'acte de décès lui donne quarante-cinq ans. Deux Julienne Hervo sont baptisées à Guéhenno en 1681, et aucun acte lu ne dit si elle est l'une des deux. Le mariage de 1735 ne nomme pas les parents de Louis Dano. Ce couple est retenu parce qu'il a un fils Louis, baptisé à Guéhenno en 1714. Un fils Louis est vivant en 1730."
     },
     {
       "sosa": 1024,
@@ -2646,12 +2665,12 @@
     {
       "sosa": 320,
       "titre": "Prouver les parents de Louis Dano",
-      "texte": "Son mariage de 1735 ne les nomme pas. Il faut vérifier qu'il n'y a pas d'autre Louis Dano baptisé à Guéhenno entre 1705 et 1715."
+      "texte": "Son mariage de 1735 ne les nomme pas. Un Louis Dano est baptisé en 1714, et un fils Louis est à l'enterrement de Julienne Hervo en 1730. Il faut vérifier qu'il n'y a pas d'autre Louis Dano baptisé à Guéhenno entre 1705 et 1715."
     },
     {
       "sosa": 641,
-      "titre": "Le baptême de Julienne Hervo",
-      "texte": "Un arbre publié sur Geneanet le place à Guéhenno le 6 février 1681 et remonte encore deux générations. Rien de tout ça n'est encore lu dans les registres."
+      "titre": "Les parents de Julienne Hervo : trois familles possibles",
+      "texte": "Deux Julienne Hervo sont baptisées à Guéhenno en 1681. La première, le 6 février, est la fille de François Hervo et d'une femme Golvet. La deuxième, le 31 juillet, est la fille de Pierre Hervo et de Perrine Le Merle. Un arbre publié sur Geneanet choisit la première sans parler de la deuxième. Une troisième famille est possible : Louis Hervo et Marie Bily ont un fils Julien en 1684, et un Julien Hervo est le parrain d'une fille de Julienne en 1711. L'acte de mariage de 1708 ne nomme pas les parents."
     },
     {
       "sosa": 36,
@@ -2754,12 +2773,36 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad908475fde044550/daogrp/0/46"
     },
     {
+      "date": "6 février 1681",
+      "titre": "Baptême de Julienne Hervo, fille de François",
+      "commune": "Guéhenno",
+      "dit": "En bas de la page de gauche. Fille de François Hervo et d'une femme Golvet : le curé a laissé un blanc à la place de son prénom. C'est la première des deux Julienne Hervo de 1681.",
+      "fichier": "actes/1681-bapteme-julienne-hervo-golvet-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta4e124e76a32b1a81/daogrp/0/10"
+    },
+    {
+      "date": "31 juillet 1681",
+      "titre": "Baptême de Julienne Hervo, fille de Pierre",
+      "commune": "Guéhenno",
+      "dit": "Page de droite, deuxième acte. Fille de Pierre Hervo et de Perrine Le Merle. C'est la deuxième Julienne Hervo baptisée à Guéhenno la même année.",
+      "fichier": "actes/1681-bapteme-julienne-hervo-le-merle-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta4e124e76a32b1a81/daogrp/0/14"
+    },
+    {
       "date": "1er mars 1683",
       "titre": "Mariage de Julien Le Cadre et Jeanne Le Roch",
       "commune": "Saint-Jean-Brévelay",
       "dit": "Registre de la paroisse, page de droite. Cinq couples se marient à la même cérémonie. Julien, environ dix-huit ans, est assisté de Jean Le Cadre, son père.",
       "fichier": "actes/1683-mariage-julien-le-cadre-jeanne-le-roch-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad908475fde044550/daogrp/0/580"
+    },
+    {
+      "date": "6 août 1684",
+      "titre": "Baptême de Julien Hervo",
+      "commune": "Guéhenno",
+      "dit": "Dernier acte de la page. Fils de Louis Hervo et de Marie Bily, né la veille. C'est peut-être lui le parrain de Julienne Dano en 1711.",
+      "fichier": "actes/1684-bapteme-julien-hervo-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta4e124e76a32b1a81/daogrp/0/38"
     },
     {
       "date": "8 septembre 1696",
@@ -2826,6 +2869,22 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/142"
     },
     {
+      "date": "19 novembre 1708",
+      "titre": "Baptême de Marie Dano",
+      "commune": "Guéhenno",
+      "dit": "Fille de Louis Dano et de Julienne Hervo, neuf mois après leur mariage. La marraine s'appelle Marie Hervo.",
+      "fichier": "actes/1708-bapteme-marie-dano-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/151"
+    },
+    {
+      "date": "18 juin 1711",
+      "titre": "Baptême de Julienne Dano",
+      "commune": "Guéhenno",
+      "dit": "Fille de Louis Dano et de Julienne Hervo, « de ce bourg ». Le parrain est Julien Hervo, valet.",
+      "fichier": "actes/1711-bapteme-julienne-dano-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/177"
+    },
+    {
       "date": "6 mars 1714",
       "titre": "Baptême de Louis Dano",
       "commune": "Guéhenno",
@@ -2840,6 +2899,14 @@
       "dit": "Registre de la paroisse, page de droite. Dix couples se marient à la même cérémonie. François Jahier, frère de la mariée, est témoin.",
       "fichier": "actes/1720-mariage-pierre-le-cadre-guillemette-jahier-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta61cf5b9e49401957/daogrp/0/20"
+    },
+    {
+      "date": "8 février 1730",
+      "titre": "Décès de Julienne Hervo",
+      "commune": "Guéhenno",
+      "dit": "Elle meurt au bourg. Le curé lui donne quarante-cinq ans. Elle est enterrée le lendemain devant Louis Dano, son mari, et Louis Dano, son fils.",
+      "fichier": "actes/1730-deces-julienne-hervo-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/363"
     },
     {
       "date": "1732",
