@@ -4248,6 +4248,11 @@
       "sosa": 10,
       "titre": "La fiche de prisonnier d'Alexis Dano, à la Croix-Rouge",
       "texte": "La Croix-Rouge a mis en ligne les fiches des prisonniers de 1914-1918. Celle d'Alexis, interné à Erfurt, n'y est pas trouvée. Dans la liste, on passe des « Damy » aux « Dao » : il n'y a de section ni pour Dano ni pour Daniel. La section « Deno » renvoie seulement à « Desnos »."
+    },
+    {
+      "sosa": 2584,
+      "titre": "L'année de la charge de fabrique de Vincent Eveno",
+      "texte": "La page porte « mille six cent soixante et huict », ce qui ferait 1668, alors que l'acte est classé en 1678. Il faut relire la ligne entière et le haut de la page sur le site du Morbihan."
     }
   ],
   "parcours": [],
@@ -6469,6 +6474,12 @@
           "titre": "L'âge de Julienne Hervo à sa mort, en 1730, ne colle avec aucun des deux baptêmes de 1681",
           "texte": "Le curé de Guéhenno lui donne quarante-cinq ans. Elle serait donc née vers 1685. Les deux Julienne Hervo baptisées à Guéhenno en 1681 auraient eu quarante-neuf ans. Son mari Louis Dano et son fils Louis sont à l'enterrement.",
           "lien": "actes/1730-deces-julienne-hervo-guehenno.jpg"
+        },
+        {
+          "sosa": 10339,
+          "titre": "Trois Dubot du village des Touches sont enterrés dans l'église de Guégon, sur quatre-vingts ans",
+          "texte": "Jeanne Salouart est mise en terre dans l'église même, en décembre 1605, entre l'autel de sainte Marguerite et celui de sainte Anne. Son mari Guillaume Dubot l'y rejoint en janvier 1618. Leur fille Marie est enterrée dans le chœur en 1679. Au village, les autres vont au cimetière.",
+          "lien": "actes/1605-inhumation-jeanne-salouart-guegon.jpg"
         }
       ]
     },
@@ -6711,6 +6722,12 @@
           "titre": "Deux mois après le baptême de Jacquette Le Brazidec, le recteur de Bignan meurt d'un coup",
           "texte": "Jacquette est baptisée à Bignan le 7 février 1705. Le 5 avril, le recteur de la paroisse, Guy de Quélen, est enterré dans l'église même, « décédé subitement ». L'inventaire des archives du Morbihan recopie la ligne du registre.",
           "lien": "actes/1705-inventaire-recteur-bignan.jpg"
+        },
+        {
+          "sosa": 2584,
+          "titre": "Un laboureur des Touches prend en charge l'argent de l'église de Guégon",
+          "texte": "Le registre note, entre deux baptêmes, que Vincent Eveno du village des Touches entre en charge de la fabrique de Guégon, le vingt-neuvième jour de mai. La fabrique tient les comptes de la paroisse, les cierges, les réparations, les rentes. Le curé l'inscrit comme un acte, à sa date.",
+          "lien": "actes/1678-vincent-eveno-fabrique-guegon.jpg"
         }
       ]
     },
