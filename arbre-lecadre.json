@@ -3658,7 +3658,8 @@
       "naissance": "24 juin 1621",
       "lieu_naissance": "Le Roc-Saint-André",
       "deces": "18 février 1693",
-      "lieu_deces": "Le Roc-Saint-André"
+      "lieu_deces": "Le Roc-Saint-André",
+      "note": "Sa naissance vient du baptême du 24 juin 1621 au Roc-Saint-André. Le mariage de 1650 ne nomme pas ses parents ; c'est l'âge d'environ soixante-douze ans donné par son acte de décès de 1693 qui fait le rapprochement avec ce baptême. Le nom du père dans l'acte de 1621 se lit « Ogé » sans certitude."
     },
     {
       "sosa": 2577,
@@ -4420,9 +4421,9 @@
     },
     {
       "date": "24 juin 1621",
-      "titre": "Baptême du 24 juin 1621",
+      "titre": "Baptême de Jean Oger",
       "commune": "Le Roc-Saint-André",
-      "dit": "Registre du Roc-Saint-André, page de gauche. L'enfant est celui de Pierre Chamaillart. Le nom du curé, écrit avant « Curato », a été lu « Oger » sans certitude. Aucun enfant Oger n'est baptisé sur cette page.",
+      "dit": "L'acte est en latin, en bas de la page de gauche. « Joannes », fils légitime de « Joannis Ogé » et d'« Yvona Vailland ».",
       "fichier": "actes/1621-bapteme-jean-oger-le-roc-saint-andre.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/50"
     },
@@ -8292,23 +8293,23 @@
         },
         {
           "sosa": 2576,
-          "titre": "Au Roc-Saint-André, en 1621, le seul Oger lisible est le curé",
-          "texte": "L'acte du 24 juin 1621 est en latin. Il baptise un enfant de Pierre Chamaillart, pas un Oger. Le nom Oger n'y apparaît que derrière « Dno Andreæ », le curé qui assiste au baptême, et ce mot est pâle. Aucun baptême d'un enfant Oger n'a été trouvé sur cette page.",
+          "titre": "Le plus ancien baptême Oger est écrit en latin, et le prénom y devient « Joannes »",
+          "texte": "L'acte du 24 juin 1621, au Roc-Saint-André, est rédigé en latin comme les autres de cette page : « fuit baptisatus… Joannes, filius Joannis Oger et Yvonae Vailland ». Trente ans plus tard, le même registre passe au français et la famille s'écrit Oger ou Ogé.",
           "cle": "le-plus-ancien-bapteme-oger-est-ecrit-en-latin-et-le-prenom-y-devient",
           "image": "actes/1621-bapteme-jean-oger-le-roc-saint-andre.jpg",
-          "legende": "Le baptême du 24 juin 1621, Le Roc-Saint-André",
+          "legende": "Baptême de Jean Oger, 24 juin 1621, Le Roc-Saint-André",
           "sources": [
             {
-              "document": "Baptême du 24 juin 1621, registre du Roc-Saint-André",
+              "document": "Baptême de Jean Oger",
               "date": "1621-06-24",
               "commune": "Le Roc-Saint-André",
               "archives": "Archives du Morbihan, vue 50",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/50",
-              "passage": "Die vigesima quarta mensis … anno D(omi)ni mill(esi)mo sexcentesimo vigesimo primo fuit baptizat(us) per m(agistru)m Armagilum Baron … D(omi)no Andreæ Oger(?) Curato … filius legitimus et na(turalis) Petri Chamaillart"
+              "passage": "Die vigesima quarta mensis Junij 1621 fuit baptizat(us) … m(agistro) D(omino) Armagilo Baron p(res)b(yte)ro vicario, D(omino) Andrea … Curato, Joannes filius legitimus ac na(turalis) Joannis Ogé(?) Et Yvona(?) Vaillant(?)"
             }
           ],
-          "confiance": 10,
-          "pourquoi": "La page a été relue en gros plan. L'enfant baptisé le 24 juin 1621 est l'enfant de Petri Chamaillart ; le mot qui avait été lu « Ogerio » est le nom du curé, écrit juste avant « Curato », et il reste incertain. Le fait d'un plus ancien baptême Oger n'est donc appuyé par rien."
+          "confiance": 55,
+          "pourquoi": "La date, le prénom Joannes et les mots « filius legitimus ac naturalis » se lisent sans peine sur l'image. Le nom du père est pâle et se lit « Ogé » sans certitude ; celui de la mère se lit « Vaillant » avec la même réserve. Que cet enfant soit le Jean Oger mort au Roc-Saint-André en 1693 à environ soixante-douze ans est un rapprochement par le nom, l'âge et la paroisse, pas un acte lu."
         },
         {
           "sosa": 288,
@@ -9253,7 +9254,7 @@
               "commune": "Saint-Jean-Brévelay",
               "archives": "Archives du Morbihan, vue 20",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/20",
-              "passage": "un enfant du sexe féminin né hier au soir vers minuit au même lieu, de lui déclarant et de Françoise Jéhanno agée de trente sept ans son épouse … le prénom de Marie"
+              "passage": "un enfant du sexe féminin né hier au soir vers minuit au même lieu, de lui déclarant et de Françoise Jéhanno agée de trente six ans son épouse … le prénom de Marie"
             }
           ],
           "confiance": 92,
