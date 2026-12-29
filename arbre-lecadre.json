@@ -489,7 +489,7 @@
       "lieu_deces": "Kervau Terre-Neuve, Saint-Jean-Brévelay",
       "preuve": "acte",
       "bref": "Mort quatorze ans avant le mariage de son fils",
-      "note": "L'acte de décès de 1879 lui donne quarante-six ans. Son acte de naissance montre qu'il en a quarante-trois.",
+      "note": "L'acte de décès de 1879 lui donne quarante-cinq(?) ans, le chiffre étant réécrit par-dessus un autre. Son acte de naissance montre qu'il en a quarante-trois.",
       "sources": [
         {
           "nom": "Acte de mariage Le Cadre – Perrin, Saint-Malo-des-Trois-Fontaines, 11 janvier 1893",
@@ -3067,7 +3067,7 @@
       "lieu_naissance": "Quily",
       "deces": "23 octobre 1742",
       "lieu_deces": "Le Roc-Saint-André",
-      "note": "Le mariage de Julien en 1744 ne nomme pas ses parents. Il le dit de la paroisse de Sérent, dont dépendait Le Roc-Saint-André. Julien meurt à soixante-deux ans le 1er mars 1779, l'âge exact de l'enfant baptisé en février 1717. Son acte de décès porte un mot rayé à la place du jour : « vingt troisième » est écrit au-dessus."
+      "note": "Le mariage de Julien en 1744 ne nomme pas ses parents. Il le dit de la paroisse de Sérent, dont dépendait Le Roc-Saint-André. Julien meurt à soixante-deux ans le 1er mars 1779, l'âge exact de l'enfant baptisé en février 1717. Son acte de décès raye le jour et écrit au-dessus un mot qui se lit « vingt troisième(?) » : c'est ce mot corrigé qui compte."
     },
     {
       "sosa": 646,
@@ -5775,7 +5775,7 @@
       "date": "7 octobre 1879",
       "titre": "Décès de Mathurin Le Cadre",
       "commune": "Saint-Jean-Brévelay",
-      "dit": "Mathurin Le Cadre, 46 ans, né à Guéhenno, époux de Marie Morvan, est fils de feu Mathurin Le Cadre et de feue Marie Caudal.",
+      "dit": "Mathurin Le Cadre, quarante-cinq(?) ans, le chiffre réécrit par-dessus un autre, né à Guéhenno, époux de Marie Morvan, est fils de feu Mathurin Le Cadre et de feue Marie Caudal.",
       "fichier": "actes/1879-deces-mathurin-le-cadre-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta198ad3f4553dc250/daogrp/0/100"
     },
@@ -9363,8 +9363,8 @@
         },
         {
           "sosa": 32,
-          "titre": "Mathurin Le Cadre rajeunit de trois ans le jour de sa mort, en 1879",
-          "texte": "L'acte de décès écrit « âgé de quarante » puis raye le mot qui suit, et la marge approuve ce mot rayé. Il est né le 12 mars 1836 : il en a quarante-trois.",
+          "titre": "Mathurin Le Cadre vieillit de deux ans le jour de sa mort, en 1879",
+          "texte": "L'acte de décès écrit « âgé de quarante » puis un mot réécrit par-dessus un autre, qui se lit cinq(?). La marge approuve cette surcharge. Il est né le 12 mars 1836 : il en a quarante-trois.",
           "cle": "mathurin-le-cadre-vieillit-de-trois-ans-le-jour-de-sa-mort-en-1879",
           "image": "actes/1879-deces-mathurin-le-cadre-saint-jean-brevelay.jpg",
           "legende": "Décès de Mathurin Le Cadre, 7 octobre 1879, Saint-Jean-Brévelay",
@@ -9375,7 +9375,7 @@
               "commune": "Saint-Jean-Brévelay",
               "archives": "Archives du Morbihan, vue 100",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta198ad3f4553dc250/daogrp/0/100",
-              "passage": "âgé de quarante [un mot rayé] ans, profession de cultivateur … décédé le sept octobre à trois heures du soir"
+              "passage": "âgé de quarante cinq(?) ans, profession de cultivateur … décédé le sept octobre à trois heures du soir"
             },
             {
               "document": "Naissance de Mathurin Le Cadre",
@@ -9385,8 +9385,8 @@
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/31"
             }
           ],
-          "confiance": 90,
-          "pourquoi": "Le chiffre des unités est barré sur l'image, et la marge de l'acte note un mot rayé nul approuvé ; l'âge qui reste est quarante."
+          "confiance": 85,
+          "pourquoi": "Le chiffre des unités est écrit en gras par-dessus un premier mot ; la marge de l'acte approuve une surcharge, donc c'est ce mot-là qui compte. La lecture « cinq » tient à la boucle du q."
         },
         {
           "sosa": 128,
