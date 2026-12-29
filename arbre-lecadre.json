@@ -4779,6 +4779,14 @@
       "lien": "https://archive.org/details/inventairesommai04morb"
     },
     {
+      "date": "30 décembre 1705",
+      "titre": "Le clocher de Guégon tombe dans la nuit",
+      "commune": "Guégon",
+      "dit": "Page 133 de l'inventaire des archives du Morbihan, qui résume le registre de Guégon de 1680 à 1711. On y lit la chute du clocher, la foudre de 1677 et de 1682, l'ordre de brûler les chenilles de 1680, la comète de la fin de 1680 et le transport des ossements de 1701.",
+      "fichier": "actes/1705-clocher-de-guegon-inventaire.jpg",
+      "lien": "https://archive.org/details/inventairesommai04morb"
+    },
+    {
       "date": "5 août 1706",
       "titre": "Baptême de Renée Jéhanno",
       "commune": "Bignan",
@@ -6854,6 +6862,24 @@
           "titre": "Des gens de Guéhenno devaient traverser Cruguel pour aller à leur propre église",
           "texte": "Le château des Timbrieux et quatre ou cinq villages autour, aujourd'hui dans la commune de Cruguel, dépendaient de la paroisse de Guéhenno. Leurs habitants passaient par le bourg de Cruguel pour se rendre à la messe. C'est l'une des raisons pour lesquelles un acte de la famille peut se trouver dans la paroisse d'à côté.",
           "lien": "actes/1800-villages-guehenno-cruguel.jpg"
+        },
+        {
+          "sosa": 1292,
+          "titre": "Le clocher de Guégon, deux cents pieds et trois siècles, tombe une nuit de décembre",
+          "texte": "Le recteur Bourée écrit que le 30 décembre 1705, sur le minuit, un vent impétueux a jeté bas le clocher de la paroisse, « estimé un des plus hauts du diocèse », haut d'environ deux cents pieds et construit dès l'an 1400. Guillaume Eveno, Julien Farault et Julien Charlot vivaient alors au village ou au bourg.",
+          "lien": "actes/1705-clocher-de-guegon-inventaire.jpg"
+        },
+        {
+          "sosa": 2590,
+          "titre": "Un coup de tonnerre tue un père et son fils, et le registre dit dans quelle tombe",
+          "texte": "Le 20 mai 1682, Noël Danet, du village de la Ville-Ruault, est tué par la foudre ; son fils Mathurin l'est du même coup. Le père est enterré dans une des secondes tombes devant Saint-Pierre, le fils dans une des troisièmes. C'est la même façon de compter les tombes que dans l'enterrement de Louis Farault en 1707.",
+          "lien": "actes/1705-clocher-de-guegon-inventaire.jpg"
+        },
+        {
+          "sosa": 2584,
+          "titre": "L'année des chenilles et de la comète, à Guégon",
+          "texte": "Au mois de mars 1680, le Parlement ordonne de brûler ou d'enterrer les chenilles qui couvrent les arbres en très grande quantité. À la fin de la même année, le curé Vincent Guillaume note de sa main qu'« il parut une comète prodigieuse vers soleil couchant ». Julien Farault se marie dans cette paroisse en février 1680.",
+          "lien": "actes/1705-clocher-de-guegon-inventaire.jpg"
         }
       ]
     },
