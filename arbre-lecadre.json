@@ -1008,8 +1008,12 @@
       "nom": "Perrin",
       "preuve": "acte",
       "bref": "Maçon à Querbra, remarié en 1805",
-      "description": "Né à Querbra, à Taupont, le 19 septembre 1776. Il est maçon et veuf de Marie Jeanne Thomas quand il épouse Jeanne Lépinay, le 25 février 1805. Ses parents sont déjà morts. Il est noté laboureur à la naissance de son fils Jean François, en janvier 1806. Il signe les deux actes. Il est déjà mort en août 1875.",
+      "description": "Né à Querbra, à Taupont, le 19 septembre 1776, et baptisé le même jour. Il est maçon et veuf de Marie Jeanne Thomas quand il épouse Jeanne Lépinay, le 25 février 1805. Ses parents sont déjà morts. Il est noté laboureur à la naissance de son fils Jean François, en janvier 1806. Il signe les deux actes. Il est déjà mort en août 1875.",
       "sources": [
+        {
+          "nom": "Baptême de Pierre Perrin, Taupont, 19 septembre 1776",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488903e3b0c/daogrp/0/250"
+        },
         {
           "nom": "Mariage de Pierre Perrin et Jeanne Lépinay, Taupont, 25 février 1805",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890abad1e/daogrp/0/14"
@@ -1038,8 +1042,12 @@
       "nom": "Lépinay",
       "preuve": "acte",
       "bref": "Née au Bois-Hervé",
-      "description": "Née au Bois-Hervé, à Mohon, le 6 novembre 1774. Elle vit à Querbra, à Taupont, quand elle épouse Pierre Perrin, à trente ans. Ses parents sont déjà morts. Elle a Jean François en janvier 1806. Elle est déjà morte en août 1875.",
+      "description": "Née au Bois-Hervé, à Mohon, le 6 novembre 1774, et baptisée le lendemain. Elle vit à Querbra, à Taupont, quand elle épouse Pierre Perrin, à trente ans. Ses parents sont déjà morts. Elle a Jean François en janvier 1806. Elle est déjà morte en août 1875.",
       "sources": [
+        {
+          "nom": "Baptême de Jeanne Lépinay, Mohon, 7 novembre 1774",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c155962/daogrp/0/396"
+        },
         {
           "nom": "Mariage de Pierre Perrin et Jeanne Lépinay, Taupont, 25 février 1805",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890abad1e/daogrp/0/14"
@@ -1057,7 +1065,7 @@
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890f0f10f/daogrp/0/18"
         }
       ],
-      "note": "Son nom est écrit Lépinay à son mariage et au décès de son fils, et Lépinet à la naissance de celui-ci.",
+      "note": "Son nom est écrit Lépinay à son baptême, à son mariage et au décès de son fils, et Lépinet à la naissance de celui-ci.",
       "naissance": "6 novembre 1774",
       "lieu_naissance": "Bois-Hervé, Mohon"
     },
@@ -1723,6 +1731,10 @@
       "description": "Père de Pierre Perrin, né à Querbra, à Taupont, en 1776. Il est mort avant février 1805.",
       "sources": [
         {
+          "nom": "Baptême de Pierre Perrin, Taupont, 19 septembre 1776",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488903e3b0c/daogrp/0/250"
+        },
+        {
           "nom": "Mariage de Pierre Perrin et Jeanne Lépinay, Taupont, 25 février 1805",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890abad1e/daogrp/0/14"
         }
@@ -1736,6 +1748,10 @@
       "bref": "Mère de Pierre, le maçon",
       "description": "Mère de Pierre Perrin, né à Querbra, à Taupont, en 1776. Elle est morte avant février 1805.",
       "sources": [
+        {
+          "nom": "Baptême de Pierre Perrin, Taupont, 19 septembre 1776",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488903e3b0c/daogrp/0/250"
+        },
         {
           "nom": "Mariage de Pierre Perrin et Jeanne Lépinay, Taupont, 25 février 1805",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890abad1e/daogrp/0/14"
@@ -1751,6 +1767,10 @@
       "description": "Père de Jeanne Lépinay, née au Bois-Hervé, à Mohon, en 1774, et de Joseph, né vers 1782. Il est mort avant février 1805.",
       "sources": [
         {
+          "nom": "Baptême de Jeanne Lépinay, Mohon, 7 novembre 1774",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c155962/daogrp/0/396"
+        },
+        {
           "nom": "Mariage de Pierre Perrin et Jeanne Lépinay, Taupont, 25 février 1805",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890abad1e/daogrp/0/14"
         }
@@ -1764,6 +1784,10 @@
       "bref": "Mère de Jeanne, du Bois-Hervé",
       "description": "Mère de Jeanne Lépinay, née au Bois-Hervé, à Mohon, en 1774. Elle est morte avant février 1805.",
       "sources": [
+        {
+          "nom": "Baptême de Jeanne Lépinay, Mohon, 7 novembre 1774",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c155962/daogrp/0/396"
+        },
         {
           "nom": "Mariage de Pierre Perrin et Jeanne Lépinay, Taupont, 25 février 1805",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890abad1e/daogrp/0/14"
@@ -5128,12 +5152,28 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/157"
     },
     {
+      "date": "7 novembre 1774",
+      "titre": "Baptême de Jeanne Lépinay",
+      "commune": "Mohon",
+      "dit": "Jeanne est la fille légitime de Jean Lépinay et de Mathurine Boullé. Elle est née au Bois-Hervé la veille, le 6 novembre. Son parrain, René Allain, signe. Sa marraine, Jeanne Gicquel, déclare ne pas savoir signer.",
+      "fichier": "actes/1774-bapteme-jeanne-lepinay-mohon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c155962/daogrp/0/396"
+    },
+    {
       "date": "1er août 1775",
       "titre": "Enterrement de Mathurin Gicquel",
       "commune": "Mohon",
       "dit": "Veuf de Jeanne Picard, mort au Bois-Hervé à soixante-huit ans. L'acte tient en trois lignes.",
       "fichier": "actes/1775-deces-mathurin-gicquel-mohon.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c155962/daogrp/0/417"
+    },
+    {
+      "date": "19 septembre 1776",
+      "titre": "Baptême de Pierre Perrin",
+      "commune": "Taupont",
+      "dit": "Pierre est le fils légitime de Vincent Perrin et de Perrine Hamonet. Il est né à Querbra et il est baptisé le même jour. Son parrain s'appelle Pierre Hamonet. Ni le parrain ni la marraine ne savent signer.",
+      "fichier": "actes/1776-bapteme-pierre-perrin-taupont.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488903e3b0c/daogrp/0/250"
     },
     {
       "date": "2 juillet 1777",
@@ -6052,7 +6092,7 @@
         {
           "sosa": 4,
           "titre": "Émile Le Cadre et sa femme Yvonne Dano sont nés tous les deux un 6",
-          "texte": "Émile et Yvonne sont nés tous les deux un 6 : lui le 6 mai 1933, elle le 6 décembre 1935."
+          "texte": "Émile et Yvonne sont nés tous les deux un 6 : lui le 6 mai 1933, elle le 6 décembre 1935. Ces dates viennent du fichier des décès de l'INSEE."
         },
         {
           "sosa": 19,
@@ -6137,6 +6177,18 @@
           "titre": "Jeanne Lépinay naît au Bois-Hervé en 1774, son fils y meurt en 1875",
           "texte": "Jeanne quitte le Bois-Hervé pour Taupont, où elle se marie en 1805. Son fils Jean François Perrin naît à Taupont et meurt au Bois-Hervé en 1875. Émile Le Cadre, l'arrière-petit-fils de Jeanne, y naît en 1907.",
           "lien": "actes/1805-mariage-pierre-perrin-jeanne-lepinay-taupont.jpg"
+        },
+        {
+          "sosa": 68,
+          "titre": "Pierre Perrin reçoit en 1776 le prénom de son parrain, Pierre Hamonet",
+          "texte": "Son parrain porte le même nom de famille que sa mère, Perrine Hamonet. L'acte ne dit pas s'ils sont parents.",
+          "lien": "actes/1776-bapteme-pierre-perrin-taupont.jpg"
+        },
+        {
+          "sosa": 69,
+          "titre": "À son mariage, en 1805, la date de naissance de Jeanne Lépinay est juste au jour près",
+          "texte": "L'acte de mariage la dit née le 6 novembre 1774. Le registre de baptême de Mohon donne la même date, trente ans plus tôt.",
+          "lien": "actes/1774-bapteme-jeanne-lepinay-mohon.jpg"
         }
       ]
     },
