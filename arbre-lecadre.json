@@ -4420,9 +4420,9 @@
     },
     {
       "date": "24 juin 1621",
-      "titre": "Baptême de Jean Oger",
+      "titre": "Baptême du 24 juin 1621",
       "commune": "Le Roc-Saint-André",
-      "dit": "L'acte est en latin, en bas de la page de gauche. « Joannes », fils légitime de « Joannis Ogé » et d'« Yvona Vailland ».",
+      "dit": "Registre du Roc-Saint-André, page de gauche. L'enfant est celui de Pierre Chamaillart. Le nom du curé, écrit avant « Curato », a été lu « Oger » sans certitude. Aucun enfant Oger n'est baptisé sur cette page.",
       "fichier": "actes/1621-bapteme-jean-oger-le-roc-saint-andre.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/50"
     },
@@ -5734,9 +5734,9 @@
       "date": "1870",
       "titre": "Taupont, écrit Tauppont en 1399",
       "commune": "Taupont",
-      "dit": "Page 261 du même dictionnaire : « Taupont, canton de Ploërmel. Tauppont, 1399 ; Taulpont, 1426. Paroisse du doyenné de Lanouée ; prieuré du vocable de Saint-Nicolas, alias Saint-Golven, membre de l'abbaye de Saint-Gildas-de-Rhuys. »",
+      "dit": "Page 265 du même dictionnaire : « TAUPONT, cᵒⁿ de Ploërmel. — Tauppont, 1399 (fabr. de Taupont). — Taulpont, 1476 (ibid.). Par. du doy. de Lanouée ; prieuré du vocable de Saint-Nicolas (aliàs Saint-Golven), membre de l'abb. de Saint-Gildas-de-Rhuis. »",
       "fichier": "actes/1870-taupont-dictionnaire.jpg",
-      "lien": "https://archive.org/details/dictionnairetopo00roseuoft"
+      "lien": "https://archive.org/details/dictionnairetopo00roseuoft/page/265/mode/1up"
     },
     {
       "date": "18 septembre 1871",
@@ -6173,7 +6173,7 @@
             }
           ],
           "confiance": 50,
-          "pourquoi": "Seule la table du registre est lue, l'acte lui-même n'est pas en ligne."
+          "pourquoi": "La table des mariages de Saint-Jean-Brévelay porte « Morvan Mathurin et Jossic Michelle », année 1732. Le registre de la paroisse pour 1732 a été parcouru : les mariages de l'année y sont groupés en janvier et février, vues 197 à 199, et aucun n'est celui de Mathurin Morvan et Michelle Jossic. L'acte reste donc introuvable, et l'âge vient seulement de l'acte de sépulture de 1760."
         },
         {
           "sosa": 536,
@@ -8292,23 +8292,23 @@
         },
         {
           "sosa": 2576,
-          "titre": "Le plus ancien baptême Oger est écrit en latin, et le prénom y devient « Joannes »",
-          "texte": "L'acte du 24 juin 1621, au Roc-Saint-André, est rédigé en latin comme les autres de cette page : « fuit baptisatus… Joannes, filius Joannis Oger et Yvonae Vailland ». Trente ans plus tard, le même registre passe au français et la famille s'écrit Oger ou Ogé.",
+          "titre": "Au Roc-Saint-André, en 1621, le seul Oger lisible est le curé",
+          "texte": "L'acte du 24 juin 1621 est en latin. Il baptise un enfant de Pierre Chamaillart, pas un Oger. Le nom Oger n'y apparaît que derrière « Dno Andreæ », le curé qui assiste au baptême, et ce mot est pâle. Aucun baptême d'un enfant Oger n'a été trouvé sur cette page.",
           "cle": "le-plus-ancien-bapteme-oger-est-ecrit-en-latin-et-le-prenom-y-devient",
           "image": "actes/1621-bapteme-jean-oger-le-roc-saint-andre.jpg",
-          "legende": "Baptême de Jean Oger, 24 juin 1621, Le Roc-Saint-André",
+          "legende": "Le baptême du 24 juin 1621, Le Roc-Saint-André",
           "sources": [
             {
-              "document": "Baptême de Jean Oger",
+              "document": "Baptême du 24 juin 1621, registre du Roc-Saint-André",
               "date": "1621-06-24",
               "commune": "Le Roc-Saint-André",
               "archives": "Archives du Morbihan, vue 50",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/50",
-              "passage": "Junij(?) 1621 fuit baptizat(us)(?) … Ogerio(?) Joannes filius(?)"
+              "passage": "Die vigesima quarta mensis … anno D(omi)ni mill(esi)mo sexcentesimo vigesimo primo fuit baptizat(us) per m(agistru)m Armagilum Baron … D(omi)no Andreæ Oger(?) Curato … filius legitimus et na(turalis) Petri Chamaillart"
             }
           ],
-          "confiance": 40,
-          "pourquoi": "L'acte est en latin et les mots « Ogerio » et « Joannes » s'y lisent, mais le reste de la ligne est trop pâle pour être recopié ; le lien avec la famille repose sur le nom seul."
+          "confiance": 10,
+          "pourquoi": "La page a été relue en gros plan. L'enfant baptisé le 24 juin 1621 est l'enfant de Petri Chamaillart ; le mot qui avait été lu « Ogerio » est le nom du curé, écrit juste avant « Curato », et il reste incertain. Le fait d'un plus ancien baptême Oger n'est donc appuyé par rien."
         },
         {
           "sosa": 288,
@@ -8333,7 +8333,7 @@
         {
           "sosa": 146,
           "titre": "Taupont s'écrivait Tauppont en 1399",
-          "texte": "Le dictionnaire des lieux donne les deux plus vieilles formes du nom, Tauppont en 1399 et Taulpont en 1426. La paroisse dépendait du doyenné de Lanouée, et son prieuré Saint-Nicolas, appelé aussi Saint-Golven, appartenait à l'abbaye de Saint-Gildas-de-Rhuys. C'est la paroisse des Perrin, au village de Querbra.",
+          "texte": "Le dictionnaire des lieux donne les deux plus vieilles formes du nom, Tauppont en 1399 et Taulpont en 1476. La paroisse dépendait du doyenné de Lanouée, et son prieuré Saint-Nicolas, appelé aussi Saint-Golven, appartenait à l'abbaye de Saint-Gildas-de-Rhuys. C'est la paroisse des Perrin, au village de Querbra.",
           "cle": "taupont-s-ecrivait-tauppont-en-1399",
           "image": "actes/1870-taupont-dictionnaire.jpg",
           "legende": "Taupont, écrit Tauppont en 1399, 1870, Taupont",
@@ -8342,12 +8342,13 @@
               "document": "Taupont, écrit Tauppont en 1399",
               "date": "1870",
               "commune": "Taupont",
-              "archives": "Internet Archive",
-              "lien": "https://archive.org/details/dictionnairetopo00roseuoft"
+              "archives": "Internet Archive, page 265",
+              "lien": "https://archive.org/details/dictionnairetopo00roseuoft/page/265/mode/1up",
+              "passage": "TAUPONT, cᵒⁿ de Ploërmel. — Tauppont, 1399 (fabr. de Taupont). — Taulpont, 1476 (ibid.). Par. du doy. de Lanouée ; prieuré du vocable de Saint-Nicolas (aliàs Saint-Golven), membre de l'abb. de Saint-Gildas-de-Rhuis."
             }
           ],
-          "confiance": 15,
-          "pourquoi": "L'image gardée dans le dépôt est la page 261 du dictionnaire, qui s'arrête aux noms en Stang : l'entrée Taupont n'y est pas, donc la graphie de 1399 n'est appuyée par rien de lu."
+          "confiance": 95,
+          "pourquoi": "L'entrée Taupont est lue page 265 du dictionnaire, dont l'image est maintenant dans le dépôt : les deux graphies et leurs dates y sont imprimées. La seconde date est 1476, pas 1426 comme écrit avant."
         },
         {
           "sosa": 645,
