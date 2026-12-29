@@ -4355,6 +4355,14 @@
       "lien": "https://archive.org/details/inventairesommai04morb"
     },
     {
+      "date": "1531",
+      "titre": "La grande disette de 1531, écrite en tête du registre de Bignan",
+      "commune": "Bignan",
+      "dit": "Page 286 de l'inventaire des archives du Morbihan, qui résume le plus ancien registre de Bignan, 1531-1599, relié en plaques de bois. La note de 1531 est en latin ; la page porte aussi le grand pardon de 1533 et les baptêmes de la peste de 1548.",
+      "fichier": "actes/1531-disette-bignan.jpg",
+      "lien": "https://archive.org/details/inventairesommai04morb"
+    },
+    {
       "date": "septembre 1548",
       "titre": "La peste à Saint-Jean-Brévelay, les baptêmes à Bignan",
       "commune": "Saint-Jean-Brévelay",
@@ -6922,6 +6930,12 @@
           "titre": "Une contagion vide Mohon pendant huit mois, et le bourg a deux cimetières",
           "texte": "De juin 1638 à février 1639, l'inventaire compte une vingtaine de morts à Mohon, enterrés « dans les cimetières de Haut et de Bas ». C'est le village d'où viennent les Lépinay un siècle et demi plus tard ; le lien avec la famille est la paroisse, pas un acte.",
           "lien": "actes/1638-contagion-mohon.jpg"
+        },
+        {
+          "sosa": 1024,
+          "titre": "La première page écrite à Bignan parle de la faim, pas d'un baptême",
+          "texte": "Le registre de Bignan s'ouvre en 1531 par une note en latin : cette année-là, de mai à septembre, il y eut une grande disette, et la pétrée de seigle valait cinquante sous, celle de froment rouge soixante et plus. C'est le plus vieux registre de la paroisse, relié en plaques de bois, et le même livre portera les Le Cadre un siècle plus tard.",
+          "lien": "actes/1531-disette-bignan.jpg"
         }
       ]
     },
