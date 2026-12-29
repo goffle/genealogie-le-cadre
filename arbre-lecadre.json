@@ -5390,7 +5390,7 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a24f7569de/daogrp/0/330"
     },
     {
-      "date": "30 janvier 1805",
+      "date": "26 janvier 1805",
       "titre": "Naissance de Françoise Jéhanno",
       "commune": "Bignan",
       "dit": "Acte n°61, daté du 6 pluviôse an XIII. Fille de Mathurin Jéhanno, laboureur à Bignan, et de Marie-Jeanne Le Suel, née le jour même à huit heures du matin. Le père signe, les deux témoins ne savent pas.",
@@ -7251,23 +7251,23 @@
         },
         {
           "sosa": 67,
-          "titre": "Françoise Jéhanno est née sous Napoléon, « le dix pluviôse an treize »",
-          "texte": "Françoise Jéhanno est née le 10 pluviôse an XIII, soit le 30 janvier 1805, à huit heures du matin. L'acte emploie le calendrier de la Révolution. C'est aussi le cas pour Mathurin Le Cadre, né le 20 floréal an IX, soit le 10 mai 1801.",
+          "titre": "Françoise Jéhanno est née sous Napoléon, « le six pluviôse an treize »",
+          "texte": "Françoise Jéhanno est née le 6 pluviôse an XIII, soit le 26 janvier 1805, à huit heures du matin. L'acte emploie le calendrier de la Révolution. C'est aussi le cas pour Mathurin Le Cadre, né le 20 floréal an IX, soit le 10 mai 1801.",
           "cle": "francoise-jehanno-est-nee-sous-napoleon-en-pluviose-an-xiii",
           "image": "actes/1805-naissance-francoise-jehanno-bignan.jpg",
-          "legende": "Naissance de Françoise Jéhanno, 30 janvier 1805, Bignan",
+          "legende": "Naissance de Françoise Jéhanno, 26 janvier 1805, Bignan",
           "sources": [
             {
               "document": "Naissance de Françoise Jéhanno",
-              "date": "1805-01-30",
+              "date": "1805-01-26",
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 364",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a24f7569de/daogrp/0/364",
-              "passage": "Du dix pluviôse an treize"
+              "passage": "Du six pluviôse an treize"
             }
           ],
-          "confiance": 95,
-          "pourquoi": "L'acte porte sa propre date, « Du dix pluviôse an treize », lue sur l'image. La conversion au calendrier d'aujourd'hui, le 30 janvier 1805, est un calcul."
+          "confiance": 92,
+          "pourquoi": "Le mot du jour est « six » : sur la même page, l'acte n°60 écrit « dix » avec une boucle haute que celui-ci n'a pas. Le 6 pluviôse an XIII est le 26 janvier 1805."
         },
         {
           "sosa": 4,
