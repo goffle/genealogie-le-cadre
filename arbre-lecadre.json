@@ -6412,6 +6412,12 @@
           "titre": "Andrée Charlo naît au village de Lilleron, d'un père cultivateur et d'une mère ménagère",
           "texte": "Elle naît le 30 novembre 1859 à onze heures du soir, et son père la présente au maire de Guéhenno le lendemain à midi. L'acte dit Mathurin Charlo cultivateur, trente-quatre ans, et Jeanne Marie Martin ménagère, trente ans. Le père et les deux témoins, tous deux laboureurs, déclarent ne savoir signer.",
           "lien": "actes/1859-naissance-andree-charlo-guehenno.jpg"
+        },
+        {
+          "sosa": 64,
+          "titre": "Mathurin Le Cadre naît « le vingt floréal an neuf », et la date ordinaire a été ajoutée après coup",
+          "texte": "Toute la page du registre de Guéhenno est datée en mois républicains, germinal, floréal, prairial, messidor. Une main plus tardive a écrit entre parenthèses, à côté de chaque acte, la date du calendrier ordinaire : pour celui-ci, le 10 mai 1801. Simon Le Cadre déclare son fils le jour même de la naissance ; lui et les deux témoins ne savent pas signer, et seul le maire Fleury signe, comme pour tous les actes de la page.",
+          "lien": "actes/1801-naissance-mathurin-le-cadre-guehenno.jpg"
         }
       ]
     },
@@ -6734,6 +6740,18 @@
           "titre": "Le métier de maçon passe du père au fils, au Bois-Hervé",
           "texte": "Jean François Perrin meurt au Bois-Hervé le 20 août 1875 à quatre heures du matin, à soixante-neuf ans ; l'acte le dit maçon. C'est son fils Pierre Marie Perrin, vingt-six ans, maçon lui aussi, qui déclare le décès, avec un voisin cultivateur. Les deux savent signer et signent.",
           "lien": "actes/1875-deces-jean-francois-perrin-saint-malo.jpg"
+        },
+        {
+          "sosa": 144,
+          "titre": "C'est son acte de décès qui raccroche les Gicquel à la génération d'avant",
+          "texte": "Guillaume Gicquel meurt au village du Bois-Hervé, en Mohon, le 27 février 1816 à six heures du soir, à soixante-huit ans. L'acte le dit « fils de défunts Mathurin et Jeanne Picard », les deux mariés à Mohon en 1739, et époux d'Anne Guilloux. Son fils Julien, trente-deux ans, et son gendre Joseph Guilloux, vingt-sept ans, déclarent le décès ; ni l'un ni l'autre ne sait signer.",
+          "lien": "actes/1816-deces-guillaume-gicquel-mohon.jpg"
+        },
+        {
+          "sosa": 288,
+          "titre": "Le père et le fils meurent au même âge, dans le même village",
+          "texte": "Mathurin Gicquel, veuf de Jeanne Picard, est enterré au cimetière de Mohon le 1er août 1775 : l'acte tient en trois lignes et écrit son âge en chiffres, « 68 ans ». Son fils Guillaume meurt au même village du Bois-Hervé le 27 février 1816, lui aussi à soixante-huit ans. Dans les deux actes, les parents présents déclarent ne savoir signer.",
+          "lien": "actes/1775-deces-mathurin-gicquel-mohon.jpg"
         }
       ]
     },
@@ -6877,6 +6895,12 @@
           "titre": "Le curé de Guéhenno oublie le nom de la mère au milieu de sa phrase",
           "texte": "Le 6 février 1681, il écrit que l'enfant est née du mariage de François Hervo « et de », puis passe au parrain. La mère n'est jamais nommée. C'est l'un des deux baptêmes qui pourraient être celui de la Julienne Hervo de notre arbre.",
           "lien": "actes/1681-bapteme-julienne-hervo-golvet-guehenno.jpg"
+        },
+        {
+          "sosa": 160,
+          "titre": "Son acte de décès le vieillit de quatre ans, et écrit le nom de sa mère autrement",
+          "texte": "Mathurin Dano meurt à la Villéon, en Guéhenno, le 1er mars 1825. L'acte lui donne soixante-dix-sept ans, alors que son baptême du 10 décembre 1751 en fait soixante-treize. Il le dit aussi fils de feus Louis Dano et d'« Yvonne Dabinet », quand les actes de la paroisse écrivent Dinahet.",
+          "lien": "actes/1825-deces-mathurin-dano-guehenno.jpg"
         }
       ]
     },
