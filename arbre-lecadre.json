@@ -4342,6 +4342,14 @@
       "lien": "https://archive.org/details/lanoblessebreto00laiggoog"
     },
     {
+      "date": "1519",
+      "titre": "Taupont tient ses baptêmes vingt ans avant que le roi l'ordonne",
+      "commune": "Taupont",
+      "dit": "Page XI de l'inventaire des archives du Morbihan. Sur environ 360 paroisses et trêves du département, une centaine ont des registres commençant au XVIe siècle, et une vingtaine dans sa première moitié. Trois paroisses de l'arbre y sont : Taupont en 1519, Bignan en 1531, Pleugriffet en 1537. L'ordonnance de Villers-Cotterêts, qui impose le registre des baptêmes, date de 1539.",
+      "fichier": "actes/1519-registres-anciens-taupont-bignan.jpg",
+      "lien": "https://archive.org/details/inventairesommai04morb"
+    },
+    {
       "date": "juillet 1588",
       "titre": "Mariage de Guillaume Dubot et Jeanne Salouart",
       "commune": "Guégon",
@@ -4364,6 +4372,14 @@
       "dit": "Page de gauche. Femme de Guillaume Dubot. Elle est enterrée dans l'église, entre l'autel de sainte Marguerite et celui de sainte Anne.",
       "fichier": "actes/1605-inhumation-jeanne-salouart-guegon.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaff4951e91bddb840/daogrp/0/84"
+    },
+    {
+      "date": "1609",
+      "titre": "Le seigneur du Pontlo donne au Roc-Saint-André ses fonts et son registre",
+      "commune": "Le Roc-Saint-André",
+      "dit": "Page XIII de l'inventaire. Guillaume Poullain, écuyer, seigneur du Pontlo, dote l'église de la trêve du Roc-Saint-André de fonts baptismaux, puis lui fournit un registre de baptêmes en 1609 ; le premier acte qui y est écrit est celui d'un de ses propres enfants. La même page dit que le papier baptismal de Saint-Allouestre, en 1653, est payé par René Perier, sieur de Kerleau.",
+      "fichier": "actes/1609-registre-roc-saint-andre.jpg",
+      "lien": "https://archive.org/details/inventairesommai04morb"
     },
     {
       "date": "17 janvier 1618",
@@ -6117,6 +6133,12 @@
           "titre": "Marier un garçon de Saint-Jean-Brévelay et une fille de Bignan demande le certificat de deux justices",
           "texte": "En janvier 1704, le curé publie les bans trois dimanches de suite, puis note que le mariage a été autorisé par les juridictions des deux châtellenies dont dépendent les mariés, sur certificat de chacune. À la fin de l'acte, quatre parents sont là : deux oncles Jeffredo, l'oncle Thomas Cadoret et le frère Mathurin Moréac. Aucun ne sait signer.",
           "lien": "actes/1704-mariage-jacques-jeffredo-barbe-moreac-saint-jean-brevelay.jpg"
+        },
+        {
+          "sosa": 1288,
+          "titre": "Au Roc-Saint-André il n'y a pas de curé : c'est le recteur de Quily qui marie",
+          "texte": "Le 23 février 1675, l'acte dit que Laurent Oger est « de la trêve du Roc Saint-André » et Perrine Guého « de la paroisse de Guillac », et que la bénédiction est donnée par missire Alain Guillonet, recteur de Quily. Le mariage de ses parents, en 1650, appelle déjà le Roc une trêve. Laurent a dix-sept ans.",
+          "lien": "actes/1675-mariage-oger-gueho-guillac.jpg"
         }
       ]
     },
@@ -6745,6 +6767,18 @@
           "titre": "Un laboureur des Touches prend en charge l'argent de l'église de Guégon",
           "texte": "Le registre note, entre deux baptêmes, que Vincent Eveno du village des Touches entre en charge de la fabrique de Guégon, le vingt-neuvième jour de mai. La fabrique tient les comptes de la paroisse, les cierges, les réparations, les rentes. Le curé l'inscrit comme un acte, à sa date.",
           "lien": "actes/1678-vincent-eveno-fabrique-guegon.jpg"
+        },
+        {
+          "sosa": 136,
+          "titre": "Le registre de Taupont commence en 1519, vingt ans avant que le roi l'exige",
+          "texte": "L'inventaire des archives du Morbihan compte une vingtaine de paroisses du département dont les registres remontent à la première moitié du XVIe siècle. Taupont est la troisième plus ancienne, en 1519. Bignan suit en 1531, Pleugriffet en 1537. L'ordonnance de Villers-Cotterêts, qui impose le registre des baptêmes, est de 1539.",
+          "lien": "actes/1519-registres-anciens-taupont-bignan.jpg"
+        },
+        {
+          "sosa": 5152,
+          "titre": "Le registre où Jean Oger est baptisé a été offert par un seigneur, qui l'a étrenné avec son propre enfant",
+          "texte": "Au Roc-Saint-André, Guillaume Poullain, seigneur du Pontlo, donne d'abord des fonts baptismaux à l'église de la trêve, puis un registre de baptêmes en 1609. Le premier acte écrit dedans est celui d'un de ses enfants. C'est ce registre qui, douze ans plus tard, reçoit le baptême de Jean Oger.",
+          "lien": "actes/1609-registre-roc-saint-andre.jpg"
         }
       ]
     },
