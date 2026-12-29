@@ -171,6 +171,10 @@
         {
           "nom": "Fiche militaire d’Alexis Dano, Vannes, classe 1912",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtadde10213512fb914/daogrp/0/1"
+        },
+        {
+          "nom": "Journal du 64e régiment d'infanterie, 8 septembre 1914 (Mémoire des hommes, 26 N 657/1)",
+          "url": "https://www.memoiredeshommes.defense.gouv.fr/ark:40699/e0063dc68b14d61e/6504f59c81cdf.fiche=arko_fiche_669e8240c09f4.moteur=arko_default_66b0ee3a6d947"
         }
       ],
       "preuve": "acte",
@@ -5792,6 +5796,14 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtadde10213512fb914/daogrp/0/1"
     },
     {
+      "date": "8 septembre 1914",
+      "titre": "Le journal du 64e régiment, le jour où Alexis Dano est pris",
+      "commune": "La Fère-Champenoise",
+      "dit": "Deux pages du journal tenu par le régiment d'Alexis. La première raconte la journée. La seconde donne les pertes et compte 1 067 présents le soir. Alexis n'y est pas nommé. Site Mémoire des hommes, cote 26 N 657/1, images 17 et 18.",
+      "fichier": "actes/1914-journal-64e-regiment-fere-champenoise.jpg",
+      "lien": "https://www.memoiredeshommes.defense.gouv.fr/ark:40699/e0063dc68b14d61e/6504f59c81cdf.fiche=arko_fiche_669e8240c09f4.moteur=arko_default_66b0ee3a6d947"
+    },
+    {
       "date": "3 mai 1921",
       "titre": "Mariage d'Alexis Dano et d'Adrienne Le Glévic",
       "commune": "Helléan",
@@ -6572,6 +6584,12 @@
           "titre": "Alexis Dano passe quatre ans prisonnier en Allemagne, de 1914 à 1918",
           "texte": "Il part aux armées en août 1914. Il est pris le 8 septembre à La Fère-Champenoise, pendant la bataille de la Marne. Il est interné à Erfurt. Il ne rentre que le 28 décembre 1918, par Dunkerque.",
           "lien": "actes/1912-fiche-militaire-alexis-dano.jpg"
+        },
+        {
+          "sosa": 10,
+          "titre": "Le jour où Alexis Dano est fait prisonnier, son régiment recule après deux heures de combat",
+          "texte": "Sa fiche le dit soldat au 64e régiment d'infanterie, parti en août 1914. Le journal du régiment raconte ce 8 septembre. Les Allemands attaquent à quatre heures du matin, dans les bois d'Écury. Le régiment tient jusqu'à six heures, puis recule vers La Fère-Champenoise. Le journal compte 21 hommes de troupe tués, 236 blessés et 993 disparus pour la retraite et ces combats. Il ne nomme pas Alexis.",
+          "lien": "actes/1914-journal-64e-regiment-fere-champenoise.jpg"
         },
         {
           "sosa": 16,
