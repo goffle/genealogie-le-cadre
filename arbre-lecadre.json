@@ -430,12 +430,16 @@
       "note": "Cinquante-trois ans à la naissance d’Adrienne, en 1898 ; c’est lui qui déclare la naissance.",
       "sources": [
         {
+          "nom": "Naissance de Pierre Le Glévic, Saint-Allouestre, 6 janvier 1845",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/157"
+        },
+        {
           "nom": "Acte de naissance d’Adrienne Le Glévic, Saint-Allouestre, 18 juin 1898",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448875696bac/daogrp/0/51"
         }
       ],
-      "lieu_naissance": "Saint-Allouestre",
-      "description": "Laboureur au village de Kator. Veuf de Louise Marie Rio, morte le 30 octobre 1886, il se remarie huit mois plus tard, le 26 juin 1887, à quarante-deux ans. Sa mère est présente et consentante. Il meurt à Saint-Allouestre le 4 juillet 1904.",
+      "lieu_naissance": "Guéllard, Saint-Allouestre",
+      "description": "Né à Guéllard, à Saint-Allouestre, le 6 janvier 1845, à midi. Il est laboureur au village de Kator. Veuf de Louise Marie Rio, morte le 30 octobre 1886, il se remarie huit mois plus tard, le 26 juin 1887, à quarante-deux ans. Sa mère est présente et consentante. Il meurt à Saint-Allouestre le 4 juillet 1904.",
       "deces": "4 juillet 1904",
       "lieu_deces": "Saint-Allouestre"
     },
@@ -769,16 +773,34 @@
       "nom": "Le Glévic",
       "deces": "2 février 1871",
       "lieu_deces": "Saint-Allouestre",
-      "description": "Mort à Saint-Allouestre le 2 février 1871, seize ans avant le second mariage de son fils Pierre.",
+      "description": "Charpentier au village de Guéllard, à Saint-Allouestre. Il a trente ans à la naissance de son fils Pierre, en janvier 1845. Il ne sait pas signer. Il meurt à Saint-Allouestre le 2 février 1871, seize ans avant le second mariage de Pierre.",
       "preuve": "acte",
-      "prenoms": "François"
+      "prenoms": "François",
+      "sources": [
+        {
+          "nom": "Naissance de Pierre Le Glévic, Saint-Allouestre, 6 janvier 1845",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/157"
+        }
+      ],
+      "naissance": "vers 1815",
+      "metier": "Charpentier",
+      "bref": "Charpentier à Guéllard"
     },
     {
       "sosa": 45,
-      "nom": "Le Brazil",
-      "description": "Ménagère au village de Coffornot, à Saint-Allouestre. Présente et consentante au mariage de son fils le 26 juin 1887. Le nom est difficile à lire sur l'acte.",
+      "nom": "Le Hazif",
+      "description": "Elle a trente ans à la naissance de son fils Pierre, à Guéllard, en janvier 1845. Veuve, elle est ménagère au village de Coffornot, à Saint-Allouestre. Elle est présente et consentante au second mariage de Pierre, le 26 juin 1887.",
       "preuve": "acte",
-      "prenoms": "Jeanne Marie"
+      "prenoms": "Jeanne Marie",
+      "sources": [
+        {
+          "nom": "Naissance de Pierre Le Glévic, Saint-Allouestre, 6 janvier 1845",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/157"
+        }
+      ],
+      "naissance": "vers 1815",
+      "bref": "Présente au mariage de son fils en 1887",
+      "note": "Son nom est écrit Le Hasif sur les actes de 1845 et de 1887."
     },
     {
       "sosa": 46,
@@ -3777,7 +3799,7 @@
     },
     {
       "sosa": 44,
-      "titre": "Le mariage de François Le Glévic et de Jeanne Marie Le Brazil",
+      "titre": "Le mariage de François Le Glévic et de Jeanne Marie Le Hazif",
       "texte": "À Saint-Allouestre, avant 1845. Les tables de 1833 à 1842 restent à lire."
     },
     {
@@ -3792,8 +3814,8 @@
     },
     {
       "sosa": 22,
-      "titre": "La naissance et le décès de Pierre Le Glévic",
-      "texte": "Né le 6 janvier 1845 et mort le 4 juillet 1904 à Saint-Allouestre. Les deux actes restent à lire."
+      "titre": "Le décès de Pierre Le Glévic",
+      "texte": "Il meurt le 4 juillet 1904 à Saint-Allouestre. L'acte reste à lire."
     },
     {
       "sosa": 6,
@@ -5036,6 +5058,14 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/20"
     },
     {
+      "date": "6 janvier 1845",
+      "titre": "Naissance de Pierre Le Glévic",
+      "commune": "Saint-Allouestre",
+      "dit": "Acte 3. Né à midi à Guéllard, fils de François Le Glévic, 30 ans, charpentier, et de Jeanne Marie Le Hazif, 30 ans. Le père ne sait pas signer.",
+      "fichier": "actes/1845-naissance-pierre-le-glevic-saint-allouestre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/157"
+    },
+    {
       "date": "8 juillet 1845",
       "titre": "Décès de Marie Caudal",
       "commune": "Guéhenno",
@@ -5223,7 +5253,7 @@
       "date": "26 juin 1887",
       "titre": "Mariage de Pierre Le Glévic et de Marie Julienne Guillo",
       "commune": "Saint-Allouestre",
-      "dit": "Pierre Le Glévic, né le 6 janvier 1845, est fils de feu François Le Glévic et de Jeanne Marie Le Brazil. Marie Julienne Guillo, née à Pleugriffet le 9 février 1858, est fille de feu Yves Guillo et de Brigitte Maugan.",
+      "dit": "Pierre Le Glévic, né le 6 janvier 1845, est fils de feu François Le Glévic et de Jeanne Marie Le Hazif. Marie Julienne Guillo, née à Pleugriffet le 9 février 1858, est fille de feu Yves Guillo et de Brigitte Maugan.",
       "fichier": "actes/1887-mariage-le-glevic-guillo-saint-allouestre.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755f242b/daogrp/0/77"
     },
