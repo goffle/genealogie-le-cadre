@@ -454,12 +454,16 @@
       "note": "Quarante ans à la naissance d’Adrienne, en 1898.",
       "sources": [
         {
+          "nom": "Naissance de Marie Julienne Guillo, Pleugriffet, 10 février 1858",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488428bce0d/daogrp/0/9"
+        },
+        {
           "nom": "Acte de naissance d’Adrienne Le Glévic, Saint-Allouestre, 18 juin 1898",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448875696bac/daogrp/0/51"
         }
       ],
-      "lieu_naissance": "Pleugriffet",
-      "description": "Cultivatrice à Kerbernard, à Saint-Allouestre. Née à Pleugriffet le 9 février 1858, elle a vingt-neuf ans quand elle épouse un veuf de quarante-deux ans ; son père était mort douze ans plus tôt."
+      "lieu_naissance": "Réguémiant, Pleugriffet",
+      "description": "Née à Réguémiant, à Pleugriffet, le 9 février 1858, à onze heures et demie du soir. Cultivatrice à Kerbernard, à Saint-Allouestre, elle a vingt-neuf ans quand elle épouse un veuf de quarante-deux ans. Son père est mort douze ans plus tôt."
     },
     {
       "sosa": 32,
@@ -817,16 +821,35 @@
       "nom": "Guillo",
       "deces": "23 novembre 1875",
       "lieu_deces": "Saint-Allouestre",
-      "description": "Mort à Saint-Allouestre le 23 novembre 1875, douze ans avant le mariage de sa fille Marie Julienne.",
+      "description": "Laboureur à Réguémiant, à Pleugriffet. Il a quarante et un ans à la naissance de sa fille Marie Julienne, en février 1858. Il ne sait pas signer. Il meurt à Saint-Allouestre le 23 novembre 1875, douze ans avant le mariage de Marie Julienne.",
       "preuve": "acte",
-      "prenoms": "Yves"
+      "prenoms": "Yves",
+      "sources": [
+        {
+          "nom": "Naissance de Marie Julienne Guillo, Pleugriffet, 10 février 1858",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488428bce0d/daogrp/0/9"
+        }
+      ],
+      "naissance": "vers 1817",
+      "metier": "Laboureur",
+      "bref": "Laboureur à Réguémiant",
+      "note": "Son nom est écrit Guillot en 1858 et Guillo en 1887."
     },
     {
       "sosa": 47,
       "nom": "Maugan",
-      "description": "Ménagère à Kerbernard, à Saint-Allouestre. Présente et consentante au mariage de sa fille le 26 juin 1887. Le nom est difficile à lire sur l'acte.",
+      "description": "Cultivatrice à Réguémiant, à Pleugriffet. Elle a trente-deux ans à la naissance de sa fille Marie Julienne, en février 1858. Veuve, elle est ménagère à Kerbernard, à Saint-Allouestre. Elle est présente et consentante au mariage de Marie Julienne, le 26 juin 1887.",
       "preuve": "acte",
-      "prenoms": "Brigitte"
+      "prenoms": "Brigitte",
+      "sources": [
+        {
+          "nom": "Naissance de Marie Julienne Guillo, Pleugriffet, 10 février 1858",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488428bce0d/daogrp/0/9"
+        }
+      ],
+      "naissance": "vers 1826",
+      "metier": "Cultivatrice",
+      "bref": "Cultivatrice à Réguémiant"
     },
     {
       "sosa": 64,
@@ -5205,6 +5228,14 @@
       "dit": "Registre de Guéhenno, acte 46, page de gauche. Morte à quatre heures et demie du matin au village de Lilérent, à soixante-trois ans. Son fils Mathurin Charlo déclare le décès.",
       "fichier": "actes/1857-deces-anne-cadoret-guehenno.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/316"
+    },
+    {
+      "date": "10 février 1858",
+      "titre": "Naissance de Marie Julienne Guillo",
+      "commune": "Pleugriffet",
+      "dit": "Acte 5. Née la veille à onze heures et demie du soir à Réguémiant, fille d'Yves Guillot, 41 ans, laboureur, et de Brigitte Maugan, 32 ans, cultivatrice. Personne ne sait signer, sauf le maire.",
+      "fichier": "actes/1858-naissance-marie-julienne-guillo-pleugriffet.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488428bce0d/daogrp/0/9"
     },
     {
       "date": "1er décembre 1859",
