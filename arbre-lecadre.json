@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "2026-12-29",
+  "mis_a_jour": "2026-12-30",
   "personnes": [
     {
       "sosa": 1,
@@ -175,6 +175,10 @@
         {
           "nom": "Journal du 64e régiment d'infanterie, 8 septembre 1914 (Mémoire des hommes, 26 N 657/1)",
           "url": "https://www.memoiredeshommes.defense.gouv.fr/ark:40699/e0063dc68b14d61e/6504f59c81cdf.fiche=arko_fiche_669e8240c09f4.moteur=arko_default_66b0ee3a6d947"
+        },
+        {
+          "nom": "Fiche de prisonnier d'Alexis Dano, Croix-Rouge, Genève",
+          "url": "https://grandeguerre.icrc.org/en/File/Search/#/6/2/246/0/French%20or%20Belgian/Military/Dauo"
         }
       ],
       "preuve": "acte",
@@ -4248,11 +4252,6 @@
       "texte": "Des arbres publiés sur Geneanet disent qu'il est le fils d'Étienne Farault et de Jeanne Bourlot, né en 1605 ou en 1619. Rien ne le prouve : son enterrement de 1707 ne donne pas son âge."
     },
     {
-      "sosa": 10,
-      "titre": "La fiche de prisonnier d'Alexis Dano, à la Croix-Rouge",
-      "texte": "La Croix-Rouge a mis en ligne les fiches des prisonniers de 1914-1918. Celle d'Alexis, interné à Erfurt, n'y est pas trouvée. Dans la liste, on passe des « Damy » aux « Dao » : il n'y a de section ni pour Dano ni pour Daniel. La section « Deno » renvoie seulement à « Desnos »."
-    },
-    {
       "sosa": 2584,
       "titre": "L'année de la charge de fabrique de Vincent Eveno",
       "texte": "La page porte « mille six cent soixante et huict », ce qui ferait 1668, alors que l'acte est classé en 1678. Il faut relire la ligne entière et le haut de la page sur le site du Morbihan."
@@ -5969,6 +5968,22 @@
       "dit": "Fils de Jan Le Tolguenner et d'Ysabeau Le Gouariz, né la veille. Jean Le Cadre est parrain, Guillemette Gillet marraine. Le prêtre écrit « fille légitime » pour un garçon.",
       "fichier": "actes/1665-bapteme-joseph-le-tolguenner-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad6ebbe67eec7d063/daogrp/0/367"
+    },
+    {
+      "date": "après le 10 novembre 1915",
+      "titre": "Fiche de la Croix-Rouge d'Alexis Dano, prisonnier à Erfurt",
+      "commune": "Genève",
+      "dit": "Questionnaire rempli par sa famille : Dano Alexis, soldat au 64e de ligne, 12e compagnie, matricule 4361, prisonnier au camp d'Erfurt, 15e section, 6e compagnie. Elle demande des nouvelles de sa santé, sans en avoir eu depuis le 10 novembre 1915. L'adresse à renseigner est à L'Aigle, dans l'Orne.",
+      "fichier": "actes/1915-fiche-croix-rouge-alexis-dano.jpg",
+      "lien": "https://grandeguerre.icrc.org/en/File/Search/#/6/2/246/0/French%20or%20Belgian/Military/Dauo"
+    },
+    {
+      "date": "1914-1918",
+      "titre": "Alexis Dano sur une liste allemande de prisonniers",
+      "commune": "Genève",
+      "dit": "Fiche de la Croix-Rouge : Dano Alexis, Gemeiner (simple soldat), 64e régiment d'infanterie, listes P. 11937 et P. 40270.",
+      "fichier": "actes/1915-liste-allemande-alexis-dano.jpg",
+      "lien": "https://grandeguerre.icrc.org/en/File/Search/#/6/2/246/0/French%20or%20Belgian/Military/Dauo"
     }
   ],
   "faits": [
@@ -9989,6 +10004,34 @@
           ],
           "confiance": 80,
           "pourquoi": "Les deux documents se contredisent ; que la fiche vise un autre Vincent Dano est une déduction."
+        },
+        {
+          "sosa": 10,
+          "titre": "La famille d'Alexis Dano écrit à la Croix-Rouge : sans nouvelles de lui depuis un an",
+          "texte": "Un questionnaire de la Croix-Rouge porte son nom, son régiment et son camp : Dano Alexis, soldat au 64e de ligne, 12e compagnie, matricule 4361, prisonnier au camp d'Erfurt, 15e section, 6e compagnie. Celui qui le remplit demande des nouvelles de sa santé, car il n'en a pas eu depuis le 10 novembre 1915. L'adresse à renseigner est à L'Aigle, dans l'Orne. Une seconde fiche le reprend d'une liste allemande, sous le numéro P. 11937. Le numéro suivant, P. 11938, est celui d'un Eugène Dano, du même 64e régiment.",
+          "cle": "la-famille-d-alexis-dano-ecrit-a-la-croix-rouge-sans-nouvelles-de-lui-depuis-un-an",
+          "image": "actes/1915-fiche-croix-rouge-alexis-dano.jpg",
+          "legende": "Questionnaire de la Croix-Rouge rempli pour Alexis Dano, prisonnier à Erfurt",
+          "sources": [
+            {
+              "document": "Fiche de prisonnier d'Alexis Dano",
+              "date_dite": "après le 10 novembre 1915",
+              "commune": "Genève",
+              "archives": "Croix-Rouge, fichier de l'armée française, section DAU-DAN",
+              "lien": "https://grandeguerre.icrc.org/en/File/Search/#/6/2/246/0/French%20or%20Belgian/Military/Dauo",
+              "passage": "Dano Alexis, soldat, 64e de ligne, 12e compagnie, matricule 4361, prisonnier au camp d'Erfurt 15e section 6e compagnie"
+            },
+            {
+              "document": "Fiche militaire d'Alexis Dano",
+              "date_dite": "classe 1912",
+              "commune": "Vannes",
+              "archives": "Archives du Morbihan, vue 1",
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtadde10213512fb914/daogrp/0/1",
+              "passage": "fait prisonnier le 8 septembre 1914 à la Fère-Champenoise, interné à Erfurt"
+            }
+          ],
+          "confiance": 90,
+          "pourquoi": "Sa fiche militaire dit les mêmes trois choses : le 64e régiment d'infanterie, la capture en septembre 1914, le camp d'Erfurt. Elle le dit aussi domicilié à Val-David, dans l'Eure, et l'adresse de la fiche de la Croix-Rouge est dans le département voisin. Le fichier range les Dano sous DAU, parce que la Croix-Rouge y lit le n comme un u : c'est pourquoi la fiche n'était pas trouvée à Dano. Rien ne dit qu'Eugène Dano soit de sa famille."
         }
       ]
     },
