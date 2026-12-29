@@ -6988,7 +6988,7 @@
               "commune": "Guégon",
               "archives": "Archives du Morbihan, vue 239",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/239",
-              "passage": "Julien Farault et Mathurine Le Douarin tous les deux de cette paroisse ; Pierre Le Floc et Jeanne Lebreton tous les deux de cette paroisse"
+              "passage": "Julien Farault et Mathurine Le Douarin tous les deux de cette paroisse ; Pierre Le Floc et Yvonne Bresonnec(?) tous les deux de cette paroisse"
             }
           ],
           "confiance": 75,
@@ -7253,7 +7253,7 @@
           "texte": "Françoise Jéhanno est née le 10 pluviôse an XIII, soit le 30 janvier 1805, à huit heures du matin. L'acte emploie le calendrier de la Révolution. C'est aussi le cas pour Mathurin Le Cadre, né le 20 floréal an IX, soit le 10 mai 1801.",
           "cle": "francoise-jehanno-est-nee-sous-napoleon-en-pluviose-an-xiii",
           "image": "actes/1805-naissance-francoise-jehanno-bignan.jpg",
-          "legende": "Naissance de Françoise Jéhanno, 26 janvier 1805, Bignan",
+          "legende": "Naissance de Françoise Jéhanno, 30 janvier 1805, Bignan",
           "sources": [
             {
               "document": "Naissance de Françoise Jéhanno",
@@ -7261,11 +7261,11 @@
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 364",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a24f7569de/daogrp/0/364",
-              "passage": "dudit pluviôse an treize"
+              "passage": "Du dix pluviôse an treize"
             }
           ],
-          "confiance": 90,
-          "pourquoi": "L'acte renvoie au jour de l'acte précédent plutôt que de redonner la date, et la conversion au calendrier d'aujourd'hui est un calcul."
+          "confiance": 95,
+          "pourquoi": "L'acte porte sa propre date, « Du dix pluviôse an treize », lue sur l'image. La conversion au calendrier d'aujourd'hui, le 30 janvier 1805, est un calcul."
         },
         {
           "sosa": 4,
@@ -7422,7 +7422,7 @@
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 396",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/396",
-              "passage": "Vincent Dano âgé de trente ans, cultivateur domicilié au village de Châteauneuf en cette commune … un enfant du sexe masculin né au dit village de Châteauneuf hier soir à cinq heures, de lui déclarant et de Marie Perrine Rathiel son épouse"
+              "passage": "Vincent Dano âgé de trente ans, cultivateur domicilié au village de Châteauneuf en cette commune … un enfant du sexe masculin né au dit village de Châteauneuf hier soir à cinq heures, de lui déclarant et de Marie Perrine Rothiel son épouse"
             }
           ],
           "confiance": 92,
@@ -7645,7 +7645,7 @@
         {
           "sosa": 10,
           "titre": "La marge de son acte de naissance raconte toute sa vie",
-          "texte": "Alexis Dano naît à la Ville-Sotte le 12 août 1892 à cinq heures du soir. Deux mentions ont été ajoutées plus tard dans la marge : son mariage à la mairie d'Helléan avec Adrienne Le Glévic, daté du 3 mai 1931 dans la marge alors que l'acte de mariage est du 3 mai 1921, et son décès à Helléan le 8 janvier 1966. C'est de là que viennent ces deux dates.",
+          "texte": "Alexis Dano naît à la Ville-Sotte le 12 août 1892 à cinq heures du soir. Deux mentions ont été ajoutées plus tard dans la marge : son mariage à la mairie d'Helléan avec Adrienne Le Glévic, daté du 3 mai 1931 dans la marge alors que l'acte de mariage et la marge de l'acte de naissance d'Adrienne donnent tous deux le 3 mai 1921, et son décès à Helléan le 8 janvier 1966. C'est de là que viennent ces deux dates.",
           "cle": "la-marge-de-son-acte-de-naissance-raconte-toute-sa-vie",
           "image": "actes/1892-naissance-alexis-dano-guehenno.jpg",
           "legende": "Naissance d'Alexis Vincent Marie Dano, 13 août 1892, Guéhenno",
@@ -7659,8 +7659,8 @@
               "passage": "contracté mariage à la mairie de Helléan le 3 mai 1931(?) avec Le Glévic Adrienne Marie Joseph … décédé le 8 janvier 1966 à Helléan"
             }
           ],
-          "confiance": 85,
-          "pourquoi": "Les deux mentions marginales sont lues sur l'acte lui-même. L'année du mariage y est écrite 1931, alors que le registre d'Helléan donne le 3 mai 1921 : l'une des deux est une erreur de plume, et rien ne dit laquelle."
+          "confiance": 92,
+          "pourquoi": "Les deux mentions marginales sont lues sur l'acte lui-même. L'année du mariage y est écrite 1931, mais l'acte d'Helléan et la marge de l'acte de naissance d'Adrienne Le Glévic, à Saint-Allouestre en 1898, donnent l'un et l'autre le 3 mai 1921 : la marge d'Alexis est une erreur de plume."
         },
         {
           "sosa": 21,
@@ -9724,7 +9724,7 @@
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 370",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/370",
-              "passage": "fils de feus Louis et d'Yvonne Dabinet, veuf d'Yvonne Oger"
+              "passage": "fils des feus Louis et d'Yvonne Dabinet, veuf d'Yvonne Oger"
             },
             {
               "document": "Baptême de Mathurin Dano",
@@ -9854,7 +9854,7 @@
               "date": "1914-09-08",
               "commune": "La Fère-Champenoise",
               "lien": "https://www.memoiredeshommes.defense.gouv.fr/ark:40699/e0063dc68b14d61e/6504f59c81cdf.fiche=arko_fiche_669e8240c09f4.moteur=arko_default_66b0ee3a6d947",
-              "passage": "21 tués, 236 blessés, 993 disparus"
+              "passage": "21 hommes de troupe tués, 236 blessés, 993 disparus"
             }
           ],
           "confiance": 85,
@@ -9946,7 +9946,7 @@
               "commune": "Saint-Malo-des-Trois-Fontaines",
               "archives": "Internet Archive",
               "lien": "https://archive.org/details/mmoiresvolume04fragoog",
-              "passage": "Où regarder : Rapport général sur les épidémies de 1885, pages 31 et 32, l'école libre des filles de Saint-Malo-des-Trois-Fontaines."
+              "passage": "La maladie s'est déclarée à l'école libre des filles de Saint-Malo-des-Trois-Fontaines, pour la première fois, au mois de mars 1882 … Le nombre de ces enfants atteints en même temps s'est élevé jusqu'à 20 … L'âge de ces enfants varie entre 9 et 13 ans"
             },
             {
               "document": "Décès de Marie Anne Prêteseille",
@@ -9956,7 +9956,7 @@
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/88"
             }
           ],
-          "confiance": 90,
+          "confiance": 95,
           "pourquoi": "Le rapport à l'Académie de médecine est lu aux pages 31 et 32 ; rien n'y relie la famille à l'école."
         },
         {
@@ -10044,7 +10044,7 @@
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882bfd4b1f/daogrp/0/149"
             }
           ],
-          "confiance": 88,
+          "confiance": 95,
           "pourquoi": "La note du registre est recopiée dans l'inventaire, lu page 324."
         },
         {
@@ -10071,7 +10071,7 @@
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488903e3b0c/daogrp/0/250"
             }
           ],
-          "confiance": 88,
+          "confiance": 95,
           "pourquoi": "La note du curé est recopiée dans l'inventaire, lu page 264."
         },
         {
@@ -10098,7 +10098,7 @@
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2ff71e7c8/daogrp/0/4"
             }
           ],
-          "confiance": 88,
+          "confiance": 92,
           "pourquoi": "La ligne est lue dans l'inventaire des archives, pas dans le registre lui-même."
         },
         {
@@ -10115,7 +10115,7 @@
               "commune": "Guégon",
               "archives": "Archives du Morbihan, vue 203",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/203",
-              "passage": "entra en charge de la fabrique de Guegon le vingt et neuviesme jour de may de l'an mille six cent soixante et huict"
+              "passage": "entra en charge de la fabrique de Guegon le vingt et neusieme jour de may de l'an mille six cent soixante et huict"
             }
           ],
           "confiance": 92,
@@ -10135,10 +10135,10 @@
               "commune": "Taupont",
               "archives": "Internet Archive",
               "lien": "https://archive.org/details/inventairesommai04morb",
-              "passage": "Où regarder : l'introduction de l'inventaire des archives du Morbihan, page XI, « Création des registres paroissiaux », la liste des paroisses et leur première année."
+              "passage": "C'est en 1539 que François I, par son ordonnance de Villers-Cotterets, voulut que, dans chaque église, il fût tenu un registre exact des baptêmes … Taupont, même dioc. (1519) … Bignan, même dioc. (1531)"
             }
           ],
-          "confiance": 88,
+          "confiance": 95,
           "pourquoi": "La liste des paroisses et l'ordonnance sont lues page XI de l'inventaire."
         },
         {
@@ -10155,10 +10155,10 @@
               "commune": "Le Roc-Saint-André",
               "archives": "Internet Archive",
               "lien": "https://archive.org/details/inventairesommai04morb",
-              "passage": "Où regarder : l'introduction de l'inventaire des archives du Morbihan, page XIII, « Propriété des registres », le passage sur le Roc-Saint-André et Guillaume Poullain."
+              "passage": "au Roc-Saint-André, Guillaume Poullain, écuyer, seigneur du Pontlo, après avoir doté l'église de cette trève de fonts baptismaux, lui fournit également un registre de baptêmes (1609), et le premier acte qu'on y trouve consigné est précisément celui d'un de ses enfants"
             }
           ],
-          "confiance": 70,
+          "confiance": 85,
           "pourquoi": "Le don de 1609 est lu page XIII ; que le baptême de 1621 soit dans ce registre est une déduction."
         },
         {
@@ -10198,7 +10198,7 @@
               "passage": "quatre ou cinq villages circonvoisins, situés aujourd'hui dans la commune de Cruguel"
             }
           ],
-          "confiance": 88,
+          "confiance": 95,
           "pourquoi": "Le rattachement des villages est lu page XXXIX de l'inventaire."
         },
         {
@@ -10292,7 +10292,7 @@
               "passage": "la mission qu'ils sont obligés de faire de six ans en six ans"
             }
           ],
-          "confiance": 88,
+          "confiance": 95,
           "pourquoi": "La note de 1715 est lue page 134 et le transport des ossements page 133."
         },
         {
@@ -10329,10 +10329,10 @@
               "commune": "Bignan",
               "archives": "Internet Archive",
               "lien": "https://archive.org/details/inventairesommai04morb",
-              "passage": "Où regarder : inventaire des archives du Morbihan, page 286, commune de Bignan, registre 1531-1599, la première entrée de 1531 en latin sur la cherté du seigle et du froment."
+              "passage": "1531. « Hoc anno, in mensibus maii, junii, jullii et augusti et septembris fuit caristia magna, adeò quòd petrata siliginis valebat quinquaginta solidorum et petrata frumenti rubei sexaginta solidorum et ultrà. »"
             }
           ],
-          "confiance": 88,
+          "confiance": 95,
           "pourquoi": "La note latine de 1531 et la reliure sont lues page 286 de l'inventaire."
         },
         {
@@ -10455,7 +10455,7 @@
               "commune": "Guéhenno",
               "archives": "Internet Archive",
               "lien": "https://archive.org/details/bulletinpoly190002sociuoft",
-              "passage": "Où regarder : le livre sur la chouannerie dans le Morbihan, page 344, le combat du Mont et l'arrivée du général Schildt aux environs de Guéhenno."
+              "passage": "le jour même, le général Schildt avec une partie de ses forces arrivait aux environs de Guéhenno et de Locmaria en Plumelec, tout près du théâtre du combat ; il dut donc fort bien entendre le bruit de la mousqueterie"
             }
           ],
           "confiance": 70,
