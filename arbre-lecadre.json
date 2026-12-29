@@ -1731,9 +1731,13 @@
       "prenoms": "Vincent",
       "nom": "Perrin",
       "preuve": "acte",
-      "bref": "Père de Pierre, le maçon",
-      "description": "Père de Pierre Perrin, né à Querbra, à Taupont, en 1776. Il est mort avant février 1805.",
+      "bref": "De Taupont, annoncé marié en 1775",
+      "description": "Il est de la paroisse de Taupont quand son mariage avec Perrine Hamonet y est annoncé, en février 1775. Leur fils Pierre naît à Querbra, à Taupont, en 1776. Il est mort avant février 1805.",
       "sources": [
+        {
+          "nom": "Annonces du mariage de Vincent Perrin et de Perrine Hamonet, Taupont, février 1775",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488903e3b0c/daogrp/0/219"
+        },
         {
           "nom": "Baptême de Pierre Perrin, Taupont, 19 septembre 1776",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488903e3b0c/daogrp/0/250"
@@ -1749,9 +1753,13 @@
       "prenoms": "Perrine",
       "nom": "Hamonet",
       "preuve": "acte",
-      "bref": "Mère de Pierre, le maçon",
-      "description": "Mère de Pierre Perrin, né à Querbra, à Taupont, en 1776. Elle est morte avant février 1805.",
+      "bref": "De La Grée-Saint-Laurent",
+      "description": "Elle est de La Grée-Saint-Laurent quand son mariage avec Vincent Perrin est annoncé à Taupont, en février 1775. Leur fils Pierre naît à Querbra, à Taupont, en 1776. Elle est morte avant février 1805.",
       "sources": [
+        {
+          "nom": "Annonces du mariage de Vincent Perrin et de Perrine Hamonet, Taupont, février 1775",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488903e3b0c/daogrp/0/219"
+        },
         {
           "nom": "Baptême de Pierre Perrin, Taupont, 19 septembre 1776",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488903e3b0c/daogrp/0/250"
@@ -4119,12 +4127,12 @@
     {
       "sosa": 136,
       "titre": "Le mariage de Vincent Perrin et de Perrine Hamonet",
-      "texte": "Avant septembre 1776, sans doute à Taupont. Il donnera peut-être leurs parents."
+      "texte": "Il est annoncé à Taupont en février 1775, mais on ne le trouve pas à Taupont dans les semaines qui suivent. Il est sans doute à La Grée-Saint-Laurent, la paroisse de Perrine. Il donnera peut-être leurs parents."
     },
     {
       "sosa": 138,
       "titre": "Le mariage de Jean Lépinay et de Mathurine Boullé",
-      "texte": "Avant novembre 1774, peut-être à Mohon, où leur fille Jeanne est née."
+      "texte": "Avant novembre 1774. Il n'apparaît pas dans les pages de Mohon lues de septembre 1772 à février 1773, puis de novembre 1773 à février 1774. Il est peut-être plus ancien, ou dans une autre paroisse."
     },
     {
       "sosa": 6,
@@ -5180,6 +5188,14 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c155962/daogrp/0/396"
     },
     {
+      "date": "12 et 19 février 1775",
+      "titre": "Annonces du mariage de Vincent Perrin et de Perrine Hamonet",
+      "commune": "Taupont",
+      "dit": "Le curé annonce le mariage à la grand-messe, trois dimanches de suite. L'image montre la deuxième et la troisième annonce. Vincent est « de cette paroisse », Perrine est de La Grée-Saint-Laurent. Leurs parents ne sont pas nommés.",
+      "fichier": "actes/1775-annonces-mariage-perrin-hamonet-taupont.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488903e3b0c/daogrp/0/219"
+    },
+    {
       "date": "1er août 1775",
       "titre": "Enterrement de Mathurin Gicquel",
       "commune": "Mohon",
@@ -6063,6 +6079,12 @@
           "titre": "Jean François Perrin naît onze mois après le mariage de ses parents, en 1806",
           "texte": "Pierre Perrin et Jeanne Lépinay se marient à Taupont le 6 ventôse an 13 du calendrier de la République, soit le 25 février 1805. Leur fils Jean François naît le 30 janvier 1806.",
           "lien": "actes/1805-mariage-pierre-perrin-jeanne-lepinay-taupont.jpg"
+        },
+        {
+          "sosa": 136,
+          "titre": "Le mariage de Vincent Perrin et de Perrine Hamonet est annoncé trois dimanches de suite, en 1775",
+          "texte": "Le curé de Taupont lit les annonces à la grand-messe, les 5, 12 et 19 février. Vincent est de Taupont et Perrine est de La Grée-Saint-Laurent. Le 19 février, il annonce aussi quatorze autres mariages.",
+          "lien": "actes/1775-annonces-mariage-perrin-hamonet-taupont.jpg"
         }
       ]
     },
