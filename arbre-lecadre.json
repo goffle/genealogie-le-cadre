@@ -430,18 +430,26 @@
       "note": "Cinquante-trois ans à la naissance d’Adrienne, en 1898 ; c’est lui qui déclare la naissance.",
       "sources": [
         {
+          "nom": "Décès de Pierre Le Glévic, Saint-Allouestre, 5 juillet 1904",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755b9cb2/daogrp/0/66"
+        },
+        {
           "nom": "Naissance de Pierre Le Glévic, Saint-Allouestre, 6 janvier 1845",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/157"
         },
         {
           "nom": "Acte de naissance d’Adrienne Le Glévic, Saint-Allouestre, 18 juin 1898",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448875696bac/daogrp/0/51"
+        },
+        {
+          "nom": "Enfant sans vie de Pierre Le Glévic et Marie Julienne Guillo, Saint-Allouestre, 22 mai 1894",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755b9cb2/daogrp/0/6"
         }
       ],
       "lieu_naissance": "Guéllard, Saint-Allouestre",
-      "description": "Né à Guéllard, à Saint-Allouestre, le 6 janvier 1845, à midi. Il est laboureur au village de Kator. Veuf de Louise Marie Rio, morte le 30 octobre 1886, il se remarie huit mois plus tard, le 26 juin 1887, à quarante-deux ans. Sa mère est présente et consentante. Il meurt à Saint-Allouestre le 4 juillet 1904.",
+      "description": "Né à Guéllard, à Saint-Allouestre, le 6 janvier 1845, à midi. Il est laboureur au village de Kator. Veuf de Louise Marie Rio, morte le 30 octobre 1886, il se remarie huit mois plus tard, le 26 juin 1887, à quarante-deux ans. Sa mère est présente et consentante. Il meurt à Kator le 4 juillet 1904, à quatre heures du soir, à cinquante-neuf ans.",
       "deces": "4 juillet 1904",
-      "lieu_deces": "Saint-Allouestre"
+      "lieu_deces": "Kator, Saint-Allouestre"
     },
     {
       "sosa": 23,
@@ -460,10 +468,14 @@
         {
           "nom": "Acte de naissance d’Adrienne Le Glévic, Saint-Allouestre, 18 juin 1898",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448875696bac/daogrp/0/51"
+        },
+        {
+          "nom": "Enfant sans vie de Pierre Le Glévic et Marie Julienne Guillo, Saint-Allouestre, 22 mai 1894",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755b9cb2/daogrp/0/6"
         }
       ],
       "lieu_naissance": "Réguémiant, Pleugriffet",
-      "description": "Née à Réguémiant, à Pleugriffet, le 9 février 1858, à onze heures et demie du soir. Cultivatrice à Kerbernard, à Saint-Allouestre, elle a vingt-neuf ans quand elle épouse un veuf de quarante-deux ans. Son père est mort douze ans plus tôt."
+      "description": "Née à Réguémiant, à Pleugriffet, le 9 février 1858, à onze heures et demie du soir. Cultivatrice à Kerbernard, à Saint-Allouestre, elle a vingt-neuf ans quand elle épouse un veuf de quarante-deux ans. Son père est mort douze ans plus tôt. En mai 1894, elle a une fille née sans vie. Adrienne naît quatre ans plus tard."
     },
     {
       "sosa": 32,
@@ -843,10 +855,14 @@
     {
       "sosa": 47,
       "nom": "Maugan",
-      "description": "Cultivatrice à Réguémiant, à Pleugriffet. Elle a trente-deux ans à la naissance de sa fille Marie Julienne, en février 1858. Veuve, elle est ménagère à Kerbernard, à Saint-Allouestre. Elle est présente et consentante au mariage de Marie Julienne, le 26 juin 1887.",
+      "description": "Née à Saint-Allouestre. Cultivatrice à Réguémiant, à Pleugriffet. Elle a trente-deux ans à la naissance de sa fille Marie Julienne, en février 1858. Veuve, elle est ménagère à Kerbernard, à Saint-Allouestre. Elle est présente et consentante au mariage de Marie Julienne, le 26 juin 1887. Elle y meurt le 17 février 1906, à huit heures du soir, à quatre-vingts ans.",
       "preuve": "acte",
       "prenoms": "Brigitte",
       "sources": [
+        {
+          "nom": "Décès de Brigitte Maugan, Saint-Allouestre, 18 février 1906",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755b9cb2/daogrp/0/80"
+        },
         {
           "nom": "Naissance de Marie Julienne Guillo, Pleugriffet, 10 février 1858",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488428bce0d/daogrp/0/9"
@@ -854,7 +870,10 @@
       ],
       "naissance": "vers 1826",
       "metier": "Cultivatrice",
-      "bref": "Cultivatrice à Réguémiant"
+      "bref": "Cultivatrice à Réguémiant",
+      "lieu_naissance": "Saint-Allouestre",
+      "deces": "17 février 1906",
+      "lieu_deces": "Kerbernard, Saint-Allouestre"
     },
     {
       "sosa": 64,
@@ -1426,6 +1445,34 @@
         {
           "nom": "Décès d'Yves Guillo, Saint-Allouestre, 23 novembre 1875",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544887558aa0c/daogrp/0/21"
+        }
+      ]
+    },
+    {
+      "sosa": 94,
+      "prenoms": "Guillaume",
+      "nom": "Maugan",
+      "preuve": "acte",
+      "bref": "Sa fille est née à Saint-Allouestre",
+      "description": "Père de Brigitte Maugan, née à Saint-Allouestre vers 1826. Il est mort avant février 1906.",
+      "sources": [
+        {
+          "nom": "Décès de Brigitte Maugan, Saint-Allouestre, 18 février 1906",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755b9cb2/daogrp/0/80"
+        }
+      ]
+    },
+    {
+      "sosa": 95,
+      "prenoms": "Barbe",
+      "nom": "Samson",
+      "preuve": "acte",
+      "bref": "Sa fille est née à Saint-Allouestre",
+      "description": "Mère de Brigitte Maugan, née à Saint-Allouestre vers 1826. Elle est morte avant février 1906.",
+      "sources": [
+        {
+          "nom": "Décès de Brigitte Maugan, Saint-Allouestre, 18 février 1906",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755b9cb2/daogrp/0/80"
         }
       ]
     },
@@ -2599,7 +2646,7 @@
       "nom": "Morice",
       "preuve": "acte",
       "bref": "Marié trois fois",
-      "description": "Du village de Kercado, à Bignan. Veuf, il épouse Perrine Guillo, veuve elle aussi, le 23 février 1748. Il a Jacquette en 1752 et Marguerite en 1754. Perrine meurt en 1760. Le 14 février 1763, il épouse Françoise Pédrono, qui est mineure. Il signe « g morice » dans tous ces actes. Il est deux fois dans l'arbre, par ses deux filles.",
+      "description": "Du village de Kercado, à Bignan. Veuf, il épouse Perrine Guillo, veuve elle aussi, le 23 février 1748. Il a Jacquette en 1752 et Marguerite en 1754. Perrine meurt en 1760, et sa mère trois semaines plus tard. Le 14 février 1763, il épouse Françoise Pédrono, qui est mineure. Il signe « g morice » dans tous ces actes. Il est deux fois dans l'arbre, par ses deux filles.",
       "sources": [
         {
           "nom": "Mariage de Mathurin Morvan et Jacquette Morice, Bignan, 27 novembre 1772",
@@ -2624,6 +2671,10 @@
         {
           "nom": "Mariage de Guillaume Morice et Françoise Pédrono, Bignan, 14 février 1763",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/129"
+        },
+        {
+          "nom": "Sépulture d'Yvonne Thébaut, Bignan, 23 octobre 1760",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/88"
         }
       ]
     },
@@ -3068,6 +3119,23 @@
       ],
       "naissance": "vers 1682",
       "note": "C'est le seul mariage d'un Jacques Jeffredo dans la paroisse entre 1700 et 1719. Le baptême de Marie, qui le prouverait, n'est pas trouvé."
+    },
+    {
+      "sosa": 1061,
+      "prenoms": "Yvonne",
+      "nom": "Thébaut",
+      "preuve": "acte",
+      "bref": "Morte à quatre-vingts ans à Kercado",
+      "naissance": "vers 1680",
+      "deces": "22 octobre 1760",
+      "lieu_deces": "Kercado, Bignan",
+      "description": "Mère de Guillaume Morice. Elle meurt au village de Kercado, à Bignan, le 22 octobre 1760, à quatre-vingts ans. Son fils est à l'enterrement et signe.",
+      "sources": [
+        {
+          "nom": "Sépulture d'Yvonne Thébaut, Bignan, 23 octobre 1760",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/88"
+        }
+      ]
     },
     {
       "sosa": 1072,
@@ -3938,17 +4006,12 @@
     {
       "sosa": 46,
       "titre": "Le mariage d'Yves Guillo et de Brigitte Maugan",
-      "texte": "Avant 1852, car leur fils Julien a vingt-trois ans en novembre 1875. Il n'est ni dans les tables de Pleugriffet, de 1843 à 1862, ni dans celle de Radenac, de 1843 à 1852. Yves est né à Bignan : la table des mariages de Bignan de 1843 à 1852 est la prochaine à lire. À lire quand le site des archives du Morbihan sera de nouveau accessible."
+      "texte": "Avant 1852, car leur fils Julien a vingt-trois ans en novembre 1875. Il n'est ni dans les tables de Pleugriffet, de 1843 à 1862, ni dans celles de Bignan et de Radenac, de 1843 à 1852. Brigitte est née à Saint-Allouestre : les mariages de Saint-Allouestre sont les prochains à lire."
     },
     {
       "sosa": 68,
       "titre": "Le mariage de Pierre Perrin et de Jeanne Lépinay",
-      "texte": "Avant 1806, sans doute à Taupont. Il donnera leurs parents. Les tables de Taupont sont à lire de 1792 à 1812. À lire quand le site des archives du Morbihan sera de nouveau accessible."
-    },
-    {
-      "sosa": 22,
-      "titre": "Le décès de Pierre Le Glévic",
-      "texte": "Il meurt le 4 juillet 1904 à Saint-Allouestre. L'acte reste à lire. À lire quand le site des archives du Morbihan sera de nouveau accessible."
+      "texte": "Avant 1806, sans doute à Taupont. Il donnera leurs parents. Les tables de Taupont sont à lire de 1792 à 1812."
     },
     {
       "sosa": 6,
@@ -4028,7 +4091,7 @@
     {
       "sosa": 36,
       "titre": "La naissance de Guillaume Marie Gicquel",
-      "texte": "Vers septembre 1831, à Mohon. Les arbres publiés disent 1821 ou 1832. Les tables décennales de Mohon trancheraient. À lire quand le site des archives du Morbihan sera de nouveau accessible."
+      "texte": "Vers septembre 1831, à Mohon. Les arbres publiés disent 1821 ou 1832. Les tables décennales de Mohon trancheraient."
     },
     {
       "sosa": 288,
@@ -4151,7 +4214,7 @@
       "date": "15 août 1602",
       "titre": "Baptême de Marie Dubot",
       "commune": "Guégon",
-      "dit": "En haut de la page de droite. Fille de Guillaume Dubot et de Jeanne Salouart. Le parrain est Jacques Eveno.",
+      "dit": "En haut de la page de droite. Fille de Guillaume Dubot et de Jeanne Salouart. Le parrain est Jacques Eveno. La marraine est Françoise Farault.",
       "fichier": "actes/1602-bapteme-marie-dubot-guegon.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/90"
     },
@@ -4183,7 +4246,7 @@
       "date": "26 février 1629",
       "titre": "Baptême de Vincent Eveno",
       "commune": "Guégon",
-      "dit": "Page de gauche, deuxième acte. Fils d'Yves Eveno et de Marie Dubot. La marraine est Vincente Salouart.",
+      "dit": "Page de gauche, deuxième acte. Fils d'Yves Eveno et de Marie Dubot. La marraine est Vincente Salouart. Le parrain est Olivier Nizan.",
       "fichier": "actes/1629-bapteme-vincent-eveno-guegon.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/275"
     },
@@ -4367,7 +4430,7 @@
       "date": "1er mars 1683",
       "titre": "Mariage de Julien Le Cadre et Jeanne Le Roch",
       "commune": "Saint-Jean-Brévelay",
-      "dit": "Registre de la paroisse, page de droite. Cinq couples se marient à la même cérémonie. Julien, environ dix-huit ans, est assisté de Jean Le Cadre, son père.",
+      "dit": "Registre de la paroisse, page de droite. Cinq couples se marient à la même cérémonie. Julien, environ dix-huit ans, est assisté de Jean Le Cadre, son père. Jeanne a dix-sept ans.",
       "fichier": "actes/1683-mariage-julien-le-cadre-jeanne-le-roch-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad908475fde044550/daogrp/0/580"
     },
@@ -4375,7 +4438,7 @@
       "date": "25 septembre 1683",
       "titre": "Baptême de Pierre Oger",
       "commune": "Le Roc-Saint-André",
-      "dit": "Page de droite. Fils de Laurent Oger et de Perrine Guého, du village de Bolain. Né le jour même.",
+      "dit": "Page de droite. Fils de Laurent Oger et de Perrine Guého, du village de Bolain. Né le jour même. Parrain Pierre Alain, marraine Étiennette Monnerais.",
       "fichier": "actes/1683-bapteme-pierre-oger-le-roc-saint-andre.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtadefb985717a1ab45/daogrp/0/38"
     },
@@ -4567,7 +4630,7 @@
       "date": "20 février 1708",
       "titre": "Mariage de Louis Dano et de Julienne Hervo",
       "commune": "Guéhenno",
-      "dit": "Registre de la paroisse, page de droite, en haut. Les deux époux sont de Guéhenno. L'acte ne nomme pas leurs parents. Un témoin s'appelle Charles Hervo.",
+      "dit": "Registre de la paroisse, page de droite, en haut. Les deux époux sont de Guéhenno. L'acte ne nomme pas leurs parents. Un témoin s'appelle Charles Hervo. Quatre couples se marient ce jour-là.",
       "fichier": "actes/1708-mariage-dano-hervo-guehenno.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/142"
     },
@@ -4615,7 +4678,7 @@
       "date": "6 mars 1714",
       "titre": "Baptême de Louis Dano",
       "commune": "Guéhenno",
-      "dit": "Il naît et il est baptisé le même jour. Fils de Louis Dano et de Julienne Hervo. La marraine, Renée Hervo, porte le nom de sa mère.",
+      "dit": "Il naît et il est baptisé le même jour. Fils de Louis Dano et de Julienne Hervo. La marraine, Renée Hervo, porte le nom de sa mère. Le parrain, Louis Le Boulvais, est journalier au bourg. Sous l'acte, le recteur note qu'il l'a écrit en retard.",
       "fichier": "actes/1714-bapteme-louis-dano-guehenno.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/201"
     },
@@ -4855,7 +4918,7 @@
       "date": "19 janvier 1752",
       "titre": "Baptême de Jacquette Morice",
       "commune": "Bignan",
-      "dit": "Registre de la paroisse, sur la page de gauche. Née le jour même de Guillaume Morice et de Perrine Guillo, du village de Kercado. Parrain Yves Dannet, marraine Jacquette Moysan, de Kerleau. Seul le père signe : « g morice ».",
+      "dit": "Registre de la paroisse, sur la page de gauche. Née le jour même de Guillaume Morice et de Perrine Guillo, du village de Kercado. Parrain Yves Dannet, marraine Jacquette Moysan, de Kerleau. Seul le père signe : « g morice ». Juste en dessous, le baptême de la fille du sénéchal.",
       "fichier": "actes/1752-bapteme-jacquette-morice-bignan.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/663"
     },
@@ -4879,8 +4942,16 @@
       "date": "1er octobre 1760",
       "titre": "Sépulture de Perrine Guillo",
       "commune": "Bignan",
-      "dit": "Registre de la paroisse, en bas de la page de gauche. Morte la veille au village de Kercado, âgée de quarante-cinq à quarante-neuf ans : le chiffre se lit mal. Son mari, Guillaume Morice, est là et signe.",
+      "dit": "Registre de la paroisse, en bas de la page de gauche. Morte la veille au village de Kercado, âgée de quarante-cinq à quarante-neuf ans : le chiffre se lit mal. Son mari, Guillaume Morice, est là et signe. La mère de Guillaume est enterrée trois semaines plus tard, sur la page de droite.",
       "fichier": "actes/1760-sepulture-perrine-guillo-bignan.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/88"
+    },
+    {
+      "date": "23 octobre 1760",
+      "titre": "Sépulture d'Yvonne Thébaut",
+      "commune": "Bignan",
+      "dit": "Registre de la paroisse, page de droite, avant-dernier acte. Morte la veille à Kercado, âgée de 80 ans. Son fils, Guillaume Morice, est là et signe « g morice ».",
+      "fichier": "actes/1760-sepulture-yvonne-thebaut-bignan.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/88"
     },
     {
@@ -4927,7 +4998,7 @@
       "date": "27 janvier 1769",
       "titre": "Mariage de Joseph Jéhanno et Marguerite Morice",
       "commune": "Bignan",
-      "dit": "Registre de la paroisse, en bas de la page de gauche. Joseph Jéhanno se marie sur décret de justice de la juridiction de la Haye Kerdaniel, avec son curateur Jean Le Corff. Marguerite Morice, fille de Guillaume. Présents : Guillaume Morice et François Le Brazidec. Personne ne sait signer.",
+      "dit": "Registre de la paroisse, en bas de la page de gauche. Joseph Jéhanno se marie sur décret de justice de la juridiction de la Haye Kerdaniel, avec son curateur Jean Le Corff. Marguerite Morice, fille de Guillaume. Présents : Guillaume Morice et François Le Brazidec. Personne ne sait signer. Six couples se marient ce jour-là.",
       "fichier": "actes/1769-mariage-joseph-jehanno-marguerite-morice-bignan.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/82"
     },
@@ -4999,7 +5070,7 @@
       "date": "27 janvier 1792",
       "titre": "Fiançailles de Simon Le Cadre et Jeanne Merlet",
       "commune": "Guéhenno",
-      "dit": "Registre de la paroisse, page de gauche. L'acte nomme les quatre parents. Les deux mères sont déjà mortes.",
+      "dit": "Registre de la paroisse, page de gauche. L'acte nomme les quatre parents. Les deux mères sont déjà mortes. Simon Nouailles est témoin. La fiancée signe.",
       "fichier": "actes/1792-fiancailles-simon-le-cadre-jeanne-merlet-guehenno.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta7633f720f5b9f77f/daogrp/0/13"
     },
@@ -5007,7 +5078,7 @@
       "date": "17 février 1792",
       "titre": "Mariage de Simon Le Cadre et Jeanne Merlet",
       "commune": "Guéhenno",
-      "dit": "Registre de la paroisse, page de gauche. Les deux pères sont présents. La mariée signe « Ianne Merlet ». Le marié ne sait pas signer.",
+      "dit": "Registre de la paroisse, page de gauche. Les deux pères sont présents. La mariée signe « Ianne Merlet ». Le marié ne sait pas signer. Simon Nouailles est témoin.",
       "fichier": "actes/1792-mariage-simon-le-cadre-jeanne-merlet-guehenno.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta7633f720f5b9f77f/daogrp/0/14"
     },
@@ -5460,6 +5531,14 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83"
     },
     {
+      "date": "22 mai 1894",
+      "titre": "Enfant sans vie de Pierre Le Glévic et Marie Julienne Guillo",
+      "commune": "Saint-Allouestre",
+      "dit": "Acte 12. Une fille, née sans vie le jour même à une heure du matin à Kator. Le père et un voisin la présentent à la mairie à six heures. Le maire raye les mots imprimés de l'acte de décès et écrit « présentation d'un enfant sans vie ».",
+      "fichier": "actes/1894-enfant-sans-vie-le-glevic-saint-allouestre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755b9cb2/daogrp/0/6"
+    },
+    {
       "date": "18 juin 1898",
       "titre": "Naissance d'Adrienne Marie Josèphe Le Glévic",
       "commune": "Saint-Allouestre",
@@ -5476,12 +5555,28 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/18"
     },
     {
+      "date": "5 juillet 1904",
+      "titre": "Décès de Pierre Le Glévic",
+      "commune": "Saint-Allouestre",
+      "dit": "Acte 10. Mort la veille à quatre heures du soir à Kator, 59 ans, laboureur. Veuf de Louise Marie Rio et mari de Marie Julienne Guillo. Fils des défunts François et Jeanne Marie Le Hazif. Déclaré par son frère Joachim, 46 ans, et son beau-frère Pierre Guillo, 52 ans, tous les deux laboureurs. Ils ne savent pas signer.",
+      "fichier": "actes/1904-deces-pierre-le-glevic-saint-allouestre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755b9cb2/daogrp/0/66"
+    },
+    {
       "date": "27 décembre 1904",
       "titre": "Naissance de Berthe Gicquel",
       "commune": "Guillac",
       "dit": "Née à deux heures de l'après-midi au bourg de Guillac, fille de Jean Marie Gicquel, 45 ans, et de Françoise Marie Martin, 40 ans, cultivateurs. Le père déclare ne pas savoir signer.",
       "fichier": "actes/1904-naissance-berthe-gicquel-guillac.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e5d29b56/daogrp/0/168"
+    },
+    {
+      "date": "18 février 1906",
+      "titre": "Décès de Brigitte Maugan",
+      "commune": "Saint-Allouestre",
+      "dit": "Acte 5. Née à Saint-Allouestre, 80 ans, ménagère, veuve d'Yves Guillo. Morte la veille à huit heures du soir à Kerbernard. Fille des défunts Guillaume et Barbe Samson. Déclaré par deux voisins, Pierre Thiboult, qui signe, et Guillaume Foulchasse, qui ne sait pas.",
+      "fichier": "actes/1906-deces-brigitte-maugan-saint-allouestre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755b9cb2/daogrp/0/80"
     },
     {
       "date": "23 janvier 1907",
@@ -5702,6 +5797,26 @@
           "sosa": 323,
           "titre": "Un Olivier Farault est témoin au mariage de Jeanne Charlot en 1722, puis à celui de sa fille Vincente en 1744",
           "texte": "Le même nom est déjà celui du parrain d'Olivier Charlot, le frère de Jeanne, en 1710. Perrine Farault, leur mère, a un frère baptisé Olivier en 1690."
+        },
+        {
+          "sosa": 128,
+          "titre": "Simon Nouailles, parrain de Simon Le Cadre en 1767, est témoin de son mariage en 1792",
+          "texte": "Il lui donne son prénom au baptême, le 5 février 1767. Vingt-cinq ans plus tard, le même nom est parmi les témoins aux fiançailles, le 27 janvier, et au mariage, le 17 février."
+        },
+        {
+          "sosa": 269,
+          "titre": "Le jour du mariage de Marguerite Morice, en 1769, six couples se marient à Bignan",
+          "texte": "Le 27 janvier 1769, les six actes se suivent sur les deux pages du registre. Une autre mariée du jour s'appelle Mathurine Morice."
+        },
+        {
+          "sosa": 640,
+          "titre": "Louis Dano et Julienne Hervo se marient le même jour que trois autres couples, en 1708",
+          "texte": "Le 20 février 1708, à Guéhenno, le recteur écrit quatre actes de mariage à la suite."
+        },
+        {
+          "sosa": 1025,
+          "titre": "Jeanne Le Roch a besoin d'un juge pour se marier, en 1683",
+          "texte": "L'acte lui donne dix-sept ans et dit que son mariage est « décrété » par une juridiction. C'est la seule des cinq mariées du jour dans ce cas."
         }
       ]
     },
@@ -5802,6 +5917,21 @@
           "sosa": 640,
           "titre": "Louis Dano et Julienne Hervo ont une fille neuf mois après leur mariage, en 1708",
           "texte": "Ils se marient à Guéhenno le 20 février 1708. Marie naît le 19 novembre et elle est baptisée le jour même."
+        },
+        {
+          "sosa": 23,
+          "titre": "Marie Julienne Guillo a une fille née sans vie, en 1894",
+          "texte": "Elle naît le 22 mai à une heure du matin, à Kator. À six heures, le père et un voisin sont à la mairie. Le maire raye les mots imprimés, prévus pour un décès. Adrienne naît quatre ans plus tard."
+        },
+        {
+          "sosa": 265,
+          "titre": "Jacquette Morice est baptisée le même jour que la fille du sénéchal de Bignan, en 1752",
+          "texte": "Le 19 janvier 1752, les deux actes se suivent. Sous celui de Jacquette, un seul nom avec celui du curé : celui de son père. Sous celui de Jeanne Gabrielle Ségaud, née au manoir du Mené, les signatures remplissent le bas de la page."
+        },
+        {
+          "sosa": 536,
+          "titre": "La sœur de Jean Jéhanno a un « noble homme » pour parrain, en 1706",
+          "texte": "Renée est la fille d'un laboureur de Kerguignas. Son parrain, Guillaume Tanguy, est procureur fiscal de Bignan : il représente le seigneur au tribunal. Le parrain et le père signent tous les deux."
         }
       ]
     },
@@ -5947,6 +6077,21 @@
           "sosa": 82,
           "titre": "Vincent Ratiel perd sa mère un 26 août et son père un 24 août, à vingt ans d'écart",
           "texte": "Jeanne Le Douarain meurt le 26 août 1818 et Mathurin Ratiel le 24 août 1838. Les deux meurent à Château-Neuf. L'acte de mariage de Vincent, en 1839, donne les deux dates."
+        },
+        {
+          "sosa": 530,
+          "titre": "Guillaume Morice perd sa femme et sa mère en trois semaines, en 1760",
+          "texte": "Perrine Guillo meurt le 30 septembre, Yvonne Thébaut le 22 octobre, toutes les deux au village de Kercado. Guillaume signe « g morice » sur la page de gauche pour sa femme, et sur la page de droite pour sa mère."
+        },
+        {
+          "sosa": 47,
+          "titre": "Brigitte Maugan meurt à Kerbernard trente ans après son mari, en 1906",
+          "texte": "Yves Guillo y meurt en novembre 1875. Elle y meurt en février 1906, à quatre-vingts ans."
+        },
+        {
+          "sosa": 1024,
+          "titre": "Le parrain de Pierre Le Cadre est à l'enterrement de Julien, mort dans l'incendie, en 1701",
+          "texte": "Pierre Le Roch est le parrain de Pierre en mars 1699. Deux ans plus tard, l'acte d'enterrement de Julien l'appelle son beau-frère."
         }
       ]
     },
@@ -6057,6 +6202,11 @@
           "sosa": 160,
           "titre": "Mathurin Dano rajeunit de cinq ans le jour de son mariage, en 1784",
           "texte": "L'acte lui donne vingt-sept ans. Il est baptisé le 11 décembre 1751 : il en a trente-deux. À sa mort, en 1825, l'acte se trompe dans l'autre sens et lui ajoute quatre ans."
+        },
+        {
+          "sosa": 320,
+          "titre": "Le recteur de Guéhenno oublie d'écrire à temps le baptême de Louis Dano, en 1714",
+          "texte": "Il l'ajoute après un enterrement, avec un autre acte. En dessous, il s'explique : « Ces deux derniers enregistrements sont transposés. »"
         }
       ]
     },
