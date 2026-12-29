@@ -534,6 +534,10 @@
       "note": "Nommé dans l’acte de mariage de Marie Françoise, en 1893, qui donne la date de sa mort.",
       "sources": [
         {
+          "nom": "Naissance de Jean François Perrin, Taupont, 30 janvier 1806",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544889090cf59/daogrp/0/6"
+        },
+        {
           "nom": "Acte de mariage Le Cadre – Perrin, Saint-Malo-des-Trois-Fontaines, 11 janvier 1893",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83"
         },
@@ -546,10 +550,10 @@
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/19"
         }
       ],
-      "description": "Maçon, né à Taupont. Il a cinquante-six ans à la naissance de sa fille Marie Françoise, en 1862, et il signe l'acte lui-même. Il meurt au Bois-Hervé le 20 août 1875, à quatre heures du matin. Son fils Pierre Marie est maçon aussi.",
+      "description": "Né à Querbra, à Taupont, le 30 janvier 1806, à deux heures du matin. Il devient maçon. Il a cinquante-six ans à la naissance de sa fille Marie Françoise, en 1862, et il signe l'acte lui-même. Il meurt au Bois-Hervé le 20 août 1875, à quatre heures du matin. Son fils Pierre Marie est maçon aussi.",
       "metier": "Maçon",
-      "naissance": "vers 1806",
-      "lieu_naissance": "Taupont",
+      "naissance": "30 janvier 1806",
+      "lieu_naissance": "Querbra, Taupont",
       "lieu_deces": "Bois-Hervé, Saint-Malo-des-Trois-Fontaines"
     },
     {
@@ -924,28 +928,39 @@
       "prenoms": "Pierre",
       "nom": "Perrin",
       "preuve": "acte",
-      "bref": "Mort avant 1875",
-      "description": "Père de Jean François, le maçon du Bois-Hervé, né à Taupont vers 1806. Il est déjà mort en août 1875.",
+      "bref": "Laboureur à Querbra, il sait signer",
+      "description": "Laboureur à Querbra, à Taupont. Il a trente ans à la naissance de son fils Jean François, en janvier 1806, et il signe l'acte. Il est déjà mort en août 1875.",
       "sources": [
+        {
+          "nom": "Naissance de Jean François Perrin, Taupont, 30 janvier 1806",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544889090cf59/daogrp/0/6"
+        },
         {
           "nom": "Décès de Jean François Perrin, Saint-Malo-des-Trois-Fontaines, 20 août 1875",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/19"
         }
-      ]
+      ],
+      "naissance": "vers 1776",
+      "metier": "Laboureur"
     },
     {
       "sosa": 69,
       "prenoms": "Jeanne",
       "nom": "Lépinay",
       "preuve": "acte",
-      "bref": "Morte avant 1875",
-      "description": "Mère de Jean François Perrin, né à Taupont vers 1806. Elle est déjà morte en août 1875.",
+      "bref": "De Querbra, à Taupont",
+      "description": "Femme de Pierre Perrin, laboureur à Querbra. Elle y met au monde Jean François en janvier 1806. Elle est déjà morte en août 1875.",
       "sources": [
+        {
+          "nom": "Naissance de Jean François Perrin, Taupont, 30 janvier 1806",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544889090cf59/daogrp/0/6"
+        },
         {
           "nom": "Décès de Jean François Perrin, Saint-Malo-des-Trois-Fontaines, 20 août 1875",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/19"
         }
-      ]
+      ],
+      "note": "Son nom est écrit Lepinet à la naissance de son fils et Lépinay au décès de celui-ci."
     },
     {
       "sosa": 70,
@@ -3772,8 +3787,8 @@
     },
     {
       "sosa": 68,
-      "titre": "La naissance de Jean François Perrin et le mariage de ses parents",
-      "texte": "À Taupont, vers 1806. La table de 1802 à 1812 reste à lire. Elle dira qui sont Pierre Perrin et Jeanne Lépinay."
+      "titre": "Le mariage de Pierre Perrin et de Jeanne Lépinay",
+      "texte": "Avant 1806, sans doute à Taupont. Il donnera leurs parents."
     },
     {
       "sosa": 22,
@@ -4861,6 +4876,14 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a24f7569de/daogrp/0/364"
     },
     {
+      "date": "30 janvier 1806",
+      "titre": "Naissance de Jean François Perrin",
+      "commune": "Taupont",
+      "dit": "Né à deux heures du matin à Querbra, fils de Pierre Perrin, 30 ans, laboureur, et de Jeanne Lépinet. Le père signe, en bas à droite de l'acte.",
+      "fichier": "actes/1806-naissance-jean-francois-perrin-taupont.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544889090cf59/daogrp/0/6"
+    },
+    {
       "date": "9 octobre 1812",
       "titre": "Mariage d'Yves Even et Perrine Arhur",
       "commune": "Guéhenno",
@@ -5594,6 +5617,11 @@
           "sosa": 16,
           "titre": "Joseph Le Cadre s'appelle Joseph Morvan jusqu'à ses six ans",
           "texte": "Quand il naît, le 8 août 1866, sa mère Marie Morvan n'est pas mariée. Il porte son nom à elle. Ses parents se marient le 9 juillet 1873 et le reconnaissent dans l'acte. Sans ce mariage, la famille s'appellerait Morvan."
+        },
+        {
+          "sosa": 68,
+          "titre": "Les Perrin signent de père en fils, de 1806 à 1875",
+          "texte": "Pierre signe la naissance de son fils Jean François en 1806. Jean François signe celle de sa fille Marie Françoise en 1862. Pierre Marie, son fils, signe son acte de décès en 1875."
         }
       ]
     },
