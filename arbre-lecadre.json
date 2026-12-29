@@ -4395,6 +4395,14 @@
       "lien": "https://archive.org/details/inventairesommai04morb"
     },
     {
+      "date": "mai 1611",
+      "titre": "Un seul parrain et une seule marraine, désormais",
+      "commune": "Mohon",
+      "dit": "Page 319 de l'inventaire des archives du Morbihan. En marge d'un baptême de mai 1611, le registre de Mohon porte : « Ici commence l'ordonnance de Mgr de Saint-Malo de ne mettre qu'un parrain et une marraine. »",
+      "fichier": "actes/1611-un-seul-parrain-mohon.jpg",
+      "lien": "https://archive.org/details/inventairesommai04morb"
+    },
+    {
       "date": "17 janvier 1618",
       "titre": "Inhumation de Guillaume Dubot",
       "commune": "Guégon",
@@ -4417,6 +4425,14 @@
       "dit": "Page de gauche, deuxième acte. Fils d'Yves Eveno et de Marie Dubot. La marraine est Vincente Salouart. Le parrain est Olivier Nizan.",
       "fichier": "actes/1629-bapteme-vincent-eveno-guegon.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/275"
+    },
+    {
+      "date": "juin 1638",
+      "titre": "Une contagion à Mohon, une vingtaine de morts",
+      "commune": "Mohon",
+      "dit": "Page 320 de l'inventaire des archives du Morbihan : « Juin 1638-février 1639. Contagion dans la paroisse de Mohon ; une vingtaine de décès ; inhumations dans les cimetières de Haut et de Bas. »",
+      "fichier": "actes/1638-contagion-mohon.jpg",
+      "lien": "https://archive.org/details/inventairesommai04morb"
     },
     {
       "date": "17 octobre 1650",
@@ -4873,6 +4889,14 @@
       "dit": "Il naît et il est baptisé le même jour. Fils de Louis Dano et de Julienne Hervo. La marraine, Renée Hervo, porte le nom de sa mère. Le parrain, Louis Le Boulvais, est journalier au bourg. Sous l'acte, le recteur note qu'il l'a écrit en retard.",
       "fichier": "actes/1714-bapteme-louis-dano-guehenno.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/201"
+    },
+    {
+      "date": "16 juin 1715",
+      "titre": "La mission des jésuites à Guégon",
+      "commune": "Guégon",
+      "dit": "Page 134 de l'inventaire des archives du Morbihan, qui résume les registres de Guégon de 1712 à 1790. Le registre note que les jésuites de Vannes commencèrent leur mission le 16 juin 1715 et qu'elle dura quinze jours.",
+      "fichier": "actes/1715-mission-jesuites-guegon.jpg",
+      "lien": "https://archive.org/details/inventairesommai04morb"
     },
     {
       "date": "23 février 1717",
@@ -6477,6 +6501,12 @@
           "titre": "Le plus ancien baptême Oger est écrit en latin, et le prénom y devient « Joannes »",
           "texte": "L'acte du 24 juin 1621, au Roc-Saint-André, est rédigé en latin comme les autres de cette page : « fuit baptisatus… Joannes, filius Joannis Oger et Yvonae Vailland ». Trente ans plus tard, le même registre passe au français et la famille s'écrit Oger ou Ogé.",
           "lien": "actes/1621-bapteme-jean-oger-le-roc-saint-andre.jpg"
+        },
+        {
+          "sosa": 288,
+          "titre": "Avant 1611, un enfant pouvait avoir deux parrains ; l'évêque y met fin",
+          "texte": "Le registre de Mohon nomme souvent deux « compères » et deux « commères » autour d'un baptême. En marge d'un acte de mai 1611, le prêtre écrit : « Ici commence l'ordonnance de Mgr de Saint-Malo de ne mettre qu'un parrain et une marraine. » Après cette date, les actes n'en portent plus qu'un de chaque.",
+          "lien": "actes/1611-un-seul-parrain-mohon.jpg"
         }
       ]
     },
@@ -6880,6 +6910,18 @@
           "titre": "L'année des chenilles et de la comète, à Guégon",
           "texte": "Au mois de mars 1680, le Parlement ordonne de brûler ou d'enterrer les chenilles qui couvrent les arbres en très grande quantité. À la fin de la même année, le curé Vincent Guillaume note de sa main qu'« il parut une comète prodigieuse vers soleil couchant ». Julien Farault se marie dans cette paroisse en février 1680.",
           "lien": "actes/1705-clocher-de-guegon-inventaire.jpg"
+        },
+        {
+          "sosa": 646,
+          "titre": "Tous les six ans, les jésuites de Vannes viennent prêcher quinze jours à Guégon",
+          "texte": "Le registre de la paroisse note qu'ils ont commencé le 16 juin 1715 « la mission qu'ils sont obligés de faire de six ans en six ans », et qu'elle dura quinze jours. C'est pendant une de ces missions, en juin 1701, que les ossements de tous les morts de la paroisse ont été sortis du reliquaire et portés au cimetière, entre deux croix.",
+          "lien": "actes/1715-mission-jesuites-guegon.jpg"
+        },
+        {
+          "sosa": 288,
+          "titre": "Une contagion vide Mohon pendant huit mois, et le bourg a deux cimetières",
+          "texte": "De juin 1638 à février 1639, l'inventaire compte une vingtaine de morts à Mohon, enterrés « dans les cimetières de Haut et de Bas ». C'est le village d'où viennent les Lépinay un siècle et demi plus tard ; le lien avec la famille est la paroisse, pas un acte.",
+          "lien": "actes/1638-contagion-mohon.jpg"
         }
       ]
     },
