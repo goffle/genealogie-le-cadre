@@ -1648,7 +1648,7 @@
       "lieu_deces": "Cruguel",
       "preuve": "acte",
       "bref": "Mort chez un autre, à Cruguel",
-      "description": "Né à Bignan le 6 mars 1772. Laboureur en 1805, journalier à la fin de sa vie. Il sait signer : son nom est au bas de l'acte de naissance de sa fille Françoise. Il meurt à cinquante-sept ans, à trois heures du matin, chez un cultivateur du bourg de Cruguel, alors qu'il habite Bignan.",
+      "description": "Né à Bignan le 6 mars 1772. Il est très probablement au premier combat des chouans, en septembre 1793, à vingt et un ans. Laboureur en 1805, journalier à la fin de sa vie. Il sait signer : son nom est au bas de l'acte de naissance de sa fille Françoise. Il meurt à cinquante-sept ans, à trois heures du matin, chez un cultivateur du bourg de Cruguel, alors qu'il habite Bignan.",
       "sources": [
         {
           "nom": "Acte de mariage d'Yves Morvan et Françoise Jéhanno, Bignan, 22 novembre 1840",
@@ -1665,6 +1665,10 @@
         {
           "nom": "Décès de Mathurin Jéhanno, Cruguel, 25 août 1829",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487ceab4d54/daogrp/0/137"
+        },
+        {
+          "nom": "Julien Guillemot, Lettre à mes neveux sur la chouannerie, 1859, page 16",
+          "url": "https://archive.org/details/lettremesneveux00guilgoog"
         }
       ],
       "naissance": "6 mars 1772",
@@ -4021,7 +4025,7 @@
     {
       "sosa": 268,
       "titre": "Prouver que Joseph Jéhanno est bien celui de Kerichin",
-      "texte": "Deux Joseph Jéhanno sont baptisés à Bignan, en 1747 et en 1753. La mort de Jean Jéhanno avant décembre 1768, ou le décret de justice de la Haye Kerdaniel, trancherait."
+      "texte": "Deux Joseph Jéhanno sont baptisés à Bignan, en 1747 et en 1753. La mort de Jean Jéhanno avant décembre 1768, ou le décret de justice de la Haye Kerdaniel, trancherait. Son décès est à chercher aussi : après la paix de 1796, la famille du chef chouan Guillemot loge « chez la veuve Jéhanno, à Kerichein ». Si Joseph était déjà mort, ce serait peut-être Marguerite Morice."
     },
     {
       "sosa": 135,
@@ -4202,6 +4206,14 @@
     "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755f242b/daogrp/0/77"
   ],
   "actes": [
+    {
+      "date": "20 janvier 1513, soit 1514 aujourd'hui",
+      "titre": "La métairie noble de la Villéon",
+      "commune": "Guéhenno",
+      "dit": "Page 234 du livre du comte de Laigue sur la noblesse bretonne, imprimé en 1902. On y lit que « la métairie de la Villeon » appartient au fils de feu François Lambart et qu'elle est « franche ». Aucun ancêtre n'est nommé pour cette métairie. Livre numérisé par Google, consultable sur Internet Archive.",
+      "fichier": "actes/1514-reformation-la-villeon-guehenno.jpg",
+      "lien": "https://archive.org/details/lanoblessebreto00laiggoog"
+    },
     {
       "date": "juillet 1588",
       "titre": "Mariage de Guillaume Dubot et Jeanne Salouart",
@@ -4593,6 +4605,14 @@
       "dit": "Page de droite. Né le jour même au village de la Ville Beuve. Fils de Guillaume Eveno et de Françoise Janvier.",
       "fichier": "actes/1705-bapteme-mathurin-eveno-guegon.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/380"
+    },
+    {
+      "date": "30 décembre 1705",
+      "titre": "Le clocher de Guégon tombe dans la nuit",
+      "commune": "Guégon",
+      "dit": "Note du recteur Bourée dans le registre de la paroisse, recopiée page 133 de l'Inventaire des archives du Morbihan, imprimé en 1881. La même page recopie les notes de 1680 sur les chenilles et la comète. Livre consultable sur Internet Archive.",
+      "fichier": "actes/1705-clocher-guegon.jpg",
+      "lien": "https://archive.org/details/inventairesommai04morb"
     },
     {
       "date": "5 août 1706",
@@ -5081,6 +5101,14 @@
       "dit": "Registre de la paroisse, page de gauche. Les deux pères sont présents. La mariée signe « Ianne Merlet ». Le marié ne sait pas signer. Simon Nouailles est témoin.",
       "fichier": "actes/1792-mariage-simon-le-cadre-jeanne-merlet-guehenno.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta7633f720f5b9f77f/daogrp/0/14"
+    },
+    {
+      "date": "8 septembre 1793",
+      "titre": "Mathurin « Jeanno », de Kerichin, au premier combat des chouans",
+      "commune": "Saint-Jean-Brévelay",
+      "dit": "Page 16 de la « Lettre à mes neveux sur la chouannerie » de Julien Guillemot, imprimée en 1859. L'auteur est le fils du chef qui mène le combat. Il donne les noms de ceux qui y étaient, dont « Mathurin Jeanno, de Kerichein ». Livre numérisé par Google, consultable sur Internet Archive.",
+      "fichier": "actes/1793-combat-colledo-mathurin-jehanno.jpg",
+      "lien": "https://archive.org/details/lettremesneveux00guilgoog"
     },
     {
       "date": "10 mai 1801",
@@ -6390,6 +6418,29 @@
           "titre": "À Saint-Malo-des-Trois-Fontaines, des fillettes de l'école se mettent à danser sans pouvoir s'arrêter, de 1882 à 1885",
           "texte": "Chaque année vers mars, des élèves de 9 à 13 ans tremblent, puis dansent, jusqu'à vingt en même temps. L'institutrice, une religieuse, raconte qu'un vieil homme a demandé du pain à une petite fille, qu'elle a refusé, et qu'il a répondu : « Tu t'en repentiras, toi et tes compagnes ! » Elle arrête les crises en jetant un chapelet autour du cou des enfants. Le personnel de l'école est changé en août 1885 et les crises diminuent. La commune compte alors 763 habitants. Marie Anne Prêteseille est morte au Bois-Hervé, dans cette commune, en 1890. Le rapport ne dit pas si une enfant de la famille était à l'école.",
           "lien": "actes/1885-ecole-saint-malo-trois-fontaines.jpg"
+        },
+        {
+          "sosa": 1294,
+          "titre": "Le clocher de l'église de Guégon s'effondre une nuit de tempête, le 30 décembre 1705",
+          "texte": "Le recteur écrit qu'il était « un des plus hauts du diocèse », environ deux cents pieds, soit une soixantaine de mètres. Il tombe vers minuit, par un vent impétueux. Julien Charlot et Perrine Farault se sont mariés dans cette paroisse en 1700. Ils vivent au bourg à la naissance de leur fille Jeanne, treize mois après la chute.",
+          "lien": "actes/1705-clocher-guegon.jpg"
+        },
+        {
+          "sosa": 320,
+          "titre": "La ferme des Dano, la Villéon, appartenait déjà à des nobles en 1427",
+          "texte": "Une liste de 1427 la donne à Jehan Légal. En 1514, elle est au fils de François Lambart, et elle est « franche » : elle ne paie pas l'impôt des paysans. Louis Dano y est laboureur au dix-huitième siècle. Son fils Mathurin y naît en 1751, à la « métairie noble de la Villéon ».",
+          "lien": "actes/1514-reformation-la-villeon-guehenno.jpg"
+        }
+      ]
+    },
+    {
+      "section": "Pendant la Révolution",
+      "faits": [
+        {
+          "sosa": 134,
+          "titre": "Un Mathurin Jéhanno de Kerichin est au premier combat des chouans du Morbihan, en 1793",
+          "texte": "Des soldats de la République emmènent l'abbé Le Clerc, curé de Saint-Jean-Brévelay. Des hommes de Bignan les attaquent sur la route de Josselin et le délivrent, mais il meurt de sa blessure trois semaines après. Le livre cite « Mathurin Jeanno, de Kerichein ». C'est très probablement notre Mathurin : même nom, même village, et il a vingt et un ans. Mais un autre Mathurin Jéhanno, son parrain, vivait à la même époque. Le livre date le combat du 8 septembre 1793.",
+          "lien": "actes/1793-combat-colledo-mathurin-jehanno.jpg"
         }
       ]
     }
