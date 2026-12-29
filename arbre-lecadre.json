@@ -6418,6 +6418,12 @@
           "titre": "Mathurin Le Cadre naît « le vingt floréal an neuf », et la date ordinaire a été ajoutée après coup",
           "texte": "Toute la page du registre de Guéhenno est datée en mois républicains, germinal, floréal, prairial, messidor. Une main plus tardive a écrit entre parenthèses, à côté de chaque acte, la date du calendrier ordinaire : pour celui-ci, le 10 mai 1801. Simon Le Cadre déclare son fils le jour même de la naissance ; lui et les deux témoins ne savent pas signer, et seul le maire Fleury signe, comme pour tous les actes de la page.",
           "lien": "actes/1801-naissance-mathurin-le-cadre-guehenno.jpg"
+        },
+        {
+          "sosa": 133,
+          "titre": "À Bignan, en 1768, chaque enfant est baptisé le jour même de sa naissance",
+          "texte": "La double page du registre couvre juillet à octobre 1768 et porte une trentaine de baptêmes. Le curé Kauffray écrit à chaque fois « né ce jour du légitime mariage de », sans une seule exception. Perrine Le Cloirec, baptisée le 14 juillet, est née le matin même.",
+          "lien": "actes/1768-bapteme-perrine-le-clere-bignan.jpg"
         }
       ]
     },
@@ -6597,6 +6603,18 @@
           "titre": "Le frère et le beau-frère déclarent sa mort, et ni l'un ni l'autre ne sait signer",
           "texte": "Joachim Le Glévic, laboureur de quarante-six ans, se dit frère du défunt. Pierre Guillo, laboureur de cinquante-deux ans, se dit beau-frère. L'acte finit par « les comparants ont déclaré ne savoir signer » et seul le maire signe.",
           "lien": "actes/1904-deces-pierre-le-glevic-saint-allouestre.jpg"
+        },
+        {
+          "sosa": 530,
+          "titre": "Guillaume Morice signe l'enterrement de sa femme en grosses capitales, seul de tout le convoi",
+          "texte": "Perrine Guillo meurt au village de Kercado, en Bignan, le 30 septembre 1760, à environ quarante-six ans, et elle est enterrée au cimetière le lendemain. L'acte nomme son mari et deux voisins, et finit par « qui ont déclaré ne savoir signer à l'exception du mari ». Sa signature, G. MORICE, est écrite en capitales deux fois plus hautes que l'écriture du recteur.",
+          "lien": "actes/1760-sepulture-perrine-guillo-bignan.jpg"
+        },
+        {
+          "sosa": 266,
+          "titre": "Julien Le Cloirec signe le baptême de sa fille, et il est le seul",
+          "texte": "L'acte du 14 juillet 1768 nomme le parrain Charles Le Gal et la marraine Perrine Picaud, puis finit par « qui ont déclaré ne savoir signer à la réserve du père ». Sa signature, « Jullien leclerc », tient sur toute la largeur de la ligne. C'est aussi là qu'on voit que la famille écrivait son nom Leclerc.",
+          "lien": "actes/1768-bapteme-perrine-le-clere-bignan.jpg"
         }
       ]
     },
@@ -7072,6 +7090,12 @@
           "titre": "Château-Neuf, où vit Vincent Ratiel, est un château déjà disparu",
           "texte": "Le dictionnaire des lieux du Morbihan, en 1870, décrit Châteauneuf de Guéhenno comme un village, un étang et un moulin sur la Ville-Sotte, et ajoute que le château est aujourd'hui détruit. La Ville-Sotte est le ruisseau, et c'est aussi le nom du village où naît Alexis Dano en 1892.",
           "lien": "actes/1870-chateauneuf-guehenno-dictionnaire.jpg"
+        },
+        {
+          "sosa": 531,
+          "titre": "À l'automne 1760, les enterrements de Bignan remplissent la page, et beaucoup sont des enfants",
+          "texte": "Sur la même double page que celui de Perrine Guillo, le recteur écrit une quinzaine d'enterrements entre le 5 septembre et le 28 octobre 1760. Les âges donnés vont de trois mois à soixante-douze ans, et au moins six sont des enfants de moins de sept ans. Presque tous les convois se terminent par la même phrase : personne ne sait signer.",
+          "lien": "actes/1760-sepulture-perrine-guillo-bignan.jpg"
         }
       ]
     },
