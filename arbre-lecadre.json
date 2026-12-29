@@ -8492,6 +8492,26 @@
           ],
           "confiance": 96,
           "pourquoi": "Les parents défunts, la mention et la seule signature sont sur l'acte."
+        },
+        {
+          "sosa": 2048,
+          "titre": "En 1666, le parrain de Guillaume Le Cadre signe l'acte, alors que le père ne sait pas écrire",
+          "texte": "Le 7 février 1666, à Saint-Jean-Brévelay, le prêtre Louis Loric baptise Guillaume Le Cadre, né la veille, de Jean Le Cadre et de Perrine Conan. Le parrain, Guillaume Conan, écrit son nom sous l'acte. Jean Le Cadre ne signe aucun des actes de ses enfants. Le prêtre, lui, écrit « fille légitime » pour un garçon.",
+          "cle": "en-1666-le-parrain-de-guillaume-le-cadre-signe-lacte-alors-que-le-pere",
+          "image": "actes/1666-bapteme-guillaume-le-cadre-saint-jean-brevelay.jpg",
+          "legende": "Baptême de Guillaume Le Cadre, 7 février 1666, Saint-Jean-Brévelay",
+          "sources": [
+            {
+              "document": "Baptême de Guillaume Le Cadre",
+              "date": "1666-02-07",
+              "commune": "Saint-Jean-Brévelay",
+              "archives": "Archives du Morbihan, vue 375",
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad6ebbe67eec7d063/daogrp/0/375",
+              "passage": "le cadre né le sixiesme jour du mesme mois et an, fille legitime de Jan et de Perrine Conan ses père et mère, ont esté parain et maraine Guillaume Conan, Isabelle Le Gouarin"
+            }
+          ],
+          "confiance": 92,
+          "pourquoi": "La signature « Guillaume Conan » est écrite sous l'acte, à côté de celle du prêtre. Le mot « fille » est bien celui du registre, relu à fort grossissement."
         }
       ]
     },
