@@ -10501,6 +10501,26 @@
           ],
           "confiance": 85,
           "pourquoi": "Les deux actes se lisent sans peine. « Ysabeau Le Gouariz » et « Isabelle Le Gouarin » sont deux façons d'écrire le même nom dans la même paroisse à cinq mois d'écart, mais rien dans les actes ne dit que c'est la même femme."
+        },
+        {
+          "sosa": 1024,
+          "titre": "En octobre 1696, le mois qui suit le baptême du fils de Julien Le Cadre, le curé enterre six enfants en dix jours",
+          "texte": "Guillaume, fils de Julien Le Cadre et de Jeanne Le Roch, est baptisé le 8 septembre 1696 à Saint-Jean-Brévelay. Sur la page suivante, du 5 au 14 octobre, le curé écrit sept enterrements : Pierre Jehanno trente ans, Guillaume Even quatorze ans, Michelle Jossic dix-neuf mois, Jan Audo six ans, Françoise Even huit ans, Olive Pirault deux ans, Jeanne Le Roch sept ans. Les deux Even sont du même père. Le 13 octobre le curé baptise Olive Audo, née la veille ; en marge, il note qu'elle est enterrée le 21.",
+          "cle": "en-octobre-1696-le-cure-enterre-six-enfants-en-dix-jours",
+          "image": "actes/1696-bapteme-guillaume-le-cadre-saint-jean-brevelay.jpg",
+          "legende": "Baptêmes et enterrements de septembre et octobre 1696, Saint-Jean-Brévelay",
+          "sources": [
+            {
+              "document": "Baptême de Guillaume Le Cadre et actes suivants",
+              "date": "1696-09-08",
+              "commune": "Saint-Jean-Brévelay",
+              "archives": "Archives du Morbihan, vue 289",
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta589ad4bf9f8f0397/daogrp/0/289",
+              "passage": "Le huitieme octobre 1696 a esté inhumée Michelle Jossic agée de dixneuf mois ; Le huitieme octobre 1696 a esté inhumé Jan Audo aagé de six ans ; L'onzieme octobre 1696 a esté inhumée Françoise Even agée de huit ans"
+            }
+          ],
+          "confiance": 90,
+          "pourquoi": "Les sept enterrements et les trois baptêmes sont lus sur les deux pages de la même ouverture. Le registre ne dit pas de quoi ces enfants sont morts."
         }
       ]
     },
