@@ -212,7 +212,7 @@
       "prenoms": "Joseph Marie",
       "nom": "Le Cadre",
       "naissance": "8 août 1866",
-      "lieu_naissance": "Saint-Jean-Brévelay, Morbihan",
+      "lieu_naissance": "Kervau Terre-Neuve, Saint-Jean-Brévelay",
       "metier": "Cultivateur",
       "bref": "Clairon, puis cultivateur au Bois-Hervé",
       "note": "Vingt-six ans à son mariage, en 1893 ; son père est alors mort depuis quatorze ans. Il déclare lui-même la naissance d’Émile en 1907.",
@@ -244,10 +244,18 @@
         {
           "nom": "Recensement de la famille Le Cadre au Bois-Hervé, Saint-Malo-des-Trois-Fontaines, 1911",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550463/daogrp/0/7"
+        },
+        {
+          "nom": "Naissance de Joseph Marie Le Cadre, déclaré sous le nom de Morvan, Saint-Jean-Brévelay, 8 août 1866",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtac7a0dd59d938bb1f/daogrp/0/148"
+        },
+        {
+          "nom": "Mariage de Mathurin Le Cadre et Marie Morvan, Saint-Jean-Brévelay, 9 juillet 1873",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab1a398a83ab8fb68/daogrp/0/7"
         }
       ],
       "preuve": "acte",
-      "description": "Cultivateur au Bois-Hervé. Son père est mort quatorze ans avant son mariage ; c'est sa mère, veuve, qui est présente et consentante à l'acte. Il fait son service au 62e régiment d'infanterie, où il devient clairon en 1889."
+      "description": "Cultivateur au Bois-Hervé. Son père est mort quatorze ans avant son mariage ; c'est sa mère, veuve, qui est présente et consentante à l'acte. Il fait son service au 62e régiment d'infanterie, où il devient clairon en 1889. Il naît à Kervau Terre-Neuve sans père déclaré, sous le nom de Joseph Marie Morvan. Ses parents se marient le 9 juillet 1873 et le reconnaissent ce jour-là. Il a six ans et devient Joseph Le Cadre."
     },
     {
       "sosa": 17,
@@ -374,11 +382,15 @@
         {
           "nom": "Fiche militaire de Vincent Dano, Vannes, classe 1882",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/2760364/daogrp/0/1"
+        },
+        {
+          "nom": "Naissance de Vincent Marie Dano, Guéhenno, 16 mai 1862",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/396"
         }
       ],
       "naissance": "15 mai 1862",
       "metier": "Cultivateur",
-      "lieu_naissance": "Guéhenno",
+      "lieu_naissance": "Château-Neuf, Guéhenno",
       "description": "Cultivateur à la Ville-Éon, puis à la Ville-Sotte, à Guéhenno. Ses deux parents sont présents à son mariage, le 2 novembre 1890. Ce jour-là, il reconnaît avec Andrée leur fille Marie, née en 1883. L'armée l'a réformé pour une bronchite chronique."
     },
     {
@@ -396,12 +408,16 @@
         {
           "nom": "Acte de mariage Dano – Le Glévic, Helléan, 3 mai 1921",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta63ad8ced1df0ae06/daogrp/0/9"
+        },
+        {
+          "nom": "Naissance d'Andrée Marie Julienne Charlo, Guéhenno, 1er décembre 1859",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/360"
         }
       ],
       "naissance": "30 novembre 1859",
       "metier": "Cultivatrice",
-      "lieu_naissance": "Guéhenno",
-      "description": "Cultivatrice à Château-Neuf, à Guéhenno. Elle a trente ans à son mariage, deux de plus que son mari."
+      "lieu_naissance": "Lilérent, Guéhenno",
+      "description": "Elle naît à Lilérent, à Guéhenno. À deux ans, elle habite Château-Neuf, le village de son futur mari. Elle a trente ans à son mariage, deux de plus que lui."
     },
     {
       "sosa": 22,
@@ -458,11 +474,19 @@
         {
           "nom": "Naissance de Mathurin Le Cadre, Guéhenno, 12 mars 1836",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/31"
+        },
+        {
+          "nom": "Naissance de Joseph Marie Le Cadre, déclaré sous le nom de Morvan, Saint-Jean-Brévelay, 8 août 1866",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtac7a0dd59d938bb1f/daogrp/0/148"
+        },
+        {
+          "nom": "Mariage de Mathurin Le Cadre et Marie Morvan, Saint-Jean-Brévelay, 9 juillet 1873",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab1a398a83ab8fb68/daogrp/0/7"
         }
       ],
       "naissance": "12 mars 1836",
       "lieu_naissance": "Kervaux, Guéhenno",
-      "description": "Né au village de Kervaux, à Guéhenno, le 12 mars 1836. Il perd sa mère à neuf ans. Cultivateur à Kervau Terre-Neuve, à Saint-Jean-Brévelay, il meurt à quarante-trois ans le 7 octobre 1879. Son décès est déclaré par Jean Marie Le Blanc, voisin et beau-frère."
+      "description": "Né au village de Kervaux, à Guéhenno, le 12 mars 1836. Il perd sa mère à neuf ans. Il épouse Marie Morvan le 9 juillet 1873 et reconnaît leur fils Joseph, qui a six ans. Cultivateur à Kervau Terre-Neuve, à Saint-Jean-Brévelay, il meurt à quarante-trois ans le 7 octobre 1879. Son décès est déclaré par Jean Marie Le Blanc, voisin et beau-frère."
     },
     {
       "sosa": 33,
@@ -485,12 +509,20 @@
         {
           "nom": "Acte de naissance de Marie Morvan, Saint-Jean-Brévelay, 17 décembre 1843",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/20"
+        },
+        {
+          "nom": "Naissance de Joseph Marie Le Cadre, déclaré sous le nom de Morvan, Saint-Jean-Brévelay, 8 août 1866",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtac7a0dd59d938bb1f/daogrp/0/148"
+        },
+        {
+          "nom": "Mariage de Mathurin Le Cadre et Marie Morvan, Saint-Jean-Brévelay, 9 juillet 1873",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab1a398a83ab8fb68/daogrp/0/7"
         }
       ],
       "lieu_naissance": "Kervau, Saint-Jean-Brévelay",
       "deces": "29 juillet 1901",
       "lieu_deces": "le Bois-Hervé, Saint-Malo-des-Trois-Fontaines",
-      "description": "Cultivatrice. Née au village de Kervau le 16 décembre 1843, vers minuit. Veuve à trente-cinq ans, elle se remarie avec Joseph Choupin, cultivateur au Bois-Hervé, de vingt-quatre ans son cadet. Elle meurt au Bois-Hervé le 29 juillet 1901, le village de son fils Joseph."
+      "description": "Cultivatrice. Née au village de Kervau le 16 décembre 1843, vers minuit. Domestique, elle a son fils Joseph à vingt-deux ans, en 1866. Elle épouse le père, Mathurin Le Cadre, le 9 juillet 1873. Veuve à trente-cinq ans, elle se remarie avec Joseph Choupin, cultivateur au Bois-Hervé, de vingt-quatre ans son cadet. Elle meurt au Bois-Hervé le 29 juillet 1901, le village de son fils Joseph."
     },
     {
       "sosa": 34,
@@ -616,7 +648,13 @@
       "naissance": "12 avril 1832",
       "lieu_naissance": "Guéhenno",
       "prenoms": "Vincent",
-      "bref": "Cultivateur à Kerloi"
+      "bref": "Cultivateur à Kerloi",
+      "sources": [
+        {
+          "nom": "Naissance de Vincent Marie Dano, Guéhenno, 16 mai 1862",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/396"
+        }
+      ]
     },
     {
       "sosa": 41,
@@ -624,8 +662,18 @@
       "description": "Cultivatrice au village de Kerloi, à Guéhenno. Mineure à son mariage, à vingt ans, elle épouse un homme de trente ans du même village.",
       "preuve": "acte",
       "naissance": "8 juin 1841",
-      "lieu_naissance": "Guéhenno",
-      "prenoms": "Perrine Marie"
+      "lieu_naissance": "Château-Neuf, Guéhenno",
+      "prenoms": "Perrine Marie",
+      "sources": [
+        {
+          "nom": "Naissance de Perrine Marie Ratiel, Guéhenno, 9 juin 1841",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/100"
+        },
+        {
+          "nom": "Naissance de Vincent Marie Dano, Guéhenno, 16 mai 1862",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/396"
+        }
+      ]
     },
     {
       "sosa": 42,
@@ -645,6 +693,14 @@
         {
           "nom": "Décès d'Anne Cadoret, Guéhenno, 22 août 1857",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/316"
+        },
+        {
+          "nom": "Naissance d'Andrée Marie Julienne Charlo, Guéhenno, 1er décembre 1859",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/360"
+        },
+        {
+          "nom": "Naissance d'Onésime Marie Mathurine Charlo, sœur d'Andrée, Guéhenno, 7 mai 1862",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/396"
         }
       ]
     },
@@ -662,6 +718,14 @@
         {
           "nom": "Mariage de Mathurin Charlo et Jeanne Marie Martin, Guéhenno, 5 juillet 1857",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/314"
+        },
+        {
+          "nom": "Naissance d'Andrée Marie Julienne Charlo, Guéhenno, 1er décembre 1859",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/360"
+        },
+        {
+          "nom": "Naissance d'Onésime Marie Mathurine Charlo, sœur d'Andrée, Guéhenno, 7 mai 1862",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/396"
         }
       ]
     },
@@ -768,6 +832,10 @@
         {
           "nom": "Acte de mariage d'Yves Morvan et Françoise Jéhanno, Bignan, 22 novembre 1840",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/525"
+        },
+        {
+          "nom": "Naissance de Joseph Marie Le Cadre, déclaré sous le nom de Morvan, Saint-Jean-Brévelay, 8 août 1866",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtac7a0dd59d938bb1f/daogrp/0/148"
         }
       ],
       "naissance": "26 mai 1812",
@@ -803,6 +871,10 @@
         {
           "nom": "Naissance de Françoise Jéhanno, Bignan, 26 janvier 1805",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a24f7569de/daogrp/0/364"
+        },
+        {
+          "nom": "Mariage de Mathurin Le Cadre et Marie Morvan, Saint-Jean-Brévelay, 9 juillet 1873",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab1a398a83ab8fb68/daogrp/0/7"
         }
       ],
       "naissance": "26 janvier 1805",
@@ -949,6 +1021,14 @@
         {
           "nom": "Mariage de Vincent Ratiel et Marie Françoise Even, Guéhenno, 7 janvier 1839",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/65"
+        },
+        {
+          "nom": "Naissance de Perrine Marie Ratiel, Guéhenno, 9 juin 1841",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/100"
+        },
+        {
+          "nom": "Naissance de Vincent Marie Dano, Guéhenno, 16 mai 1862",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/396"
         }
       ]
     },
@@ -967,6 +1047,10 @@
         {
           "nom": "Mariage de Vincent Ratiel et Marie Françoise Even, Guéhenno, 7 janvier 1839",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/65"
+        },
+        {
+          "nom": "Naissance de Perrine Marie Ratiel, Guéhenno, 9 juin 1841",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/100"
         }
       ]
     },
@@ -4735,6 +4819,14 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a2552d4883/daogrp/0/525"
     },
     {
+      "date": "9 juin 1841",
+      "titre": "Naissance de Perrine Marie Ratiel",
+      "commune": "Guéhenno",
+      "dit": "Née la veille à Château-Neuf, à quatre heures du soir. Fille de Vincent Ratiel, écrit « Rothiel », et de Marie Françoise Even. Un Vincent Charlo est témoin.",
+      "fichier": "actes/1841-naissance-perrine-marie-ratiel-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/100"
+    },
+    {
       "date": "17 décembre 1843",
       "titre": "Naissance de Marie Morvan",
       "commune": "Saint-Jean-Brévelay",
@@ -4791,6 +4883,14 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/316"
     },
     {
+      "date": "1er décembre 1859",
+      "titre": "Naissance d'Andrée Marie Julienne Charlo",
+      "commune": "Guéhenno",
+      "dit": "Née la veille à Lilérent, à onze heures du soir. Fille de Mathurin Charlo, cultivateur, et de Jeanne Marie Martin.",
+      "fichier": "actes/1859-naissance-andree-charlo-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/360"
+    },
+    {
       "date": "14 juillet 1860",
       "titre": "Naissance de Jean Marie Gicquel",
       "commune": "Saint-Malo-des-Trois-Fontaines",
@@ -4805,6 +4905,22 @@
       "dit": "Vincent Dano, 30 ans, est fils d'Aubin Dano et de Marie Nouvel. Perrine Marie Ratiel, 20 ans, est fille de Vincent Ratiel et de Marie Evry.",
       "fichier": "actes/1862-mariage-dano-ratiel-guehenno.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/406"
+    },
+    {
+      "date": "7 mai 1862",
+      "titre": "Naissance d'Onésime Marie Mathurine Charlo, sœur d'Andrée",
+      "commune": "Guéhenno",
+      "dit": "Fille de Mathurin Charlo et de Jeanne Marie Martin. La famille habite maintenant Château-Neuf, le village des Dano.",
+      "fichier": "actes/1862-naissance-onesime-charlo-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/396"
+    },
+    {
+      "date": "16 mai 1862",
+      "titre": "Naissance de Vincent Marie Dano",
+      "commune": "Guéhenno",
+      "dit": "Né la veille à Château-Neuf, à cinq heures du soir. Fils de Vincent Dano et de Perrine Marie Ratiel. Son grand-père Vincent Ratiel est témoin.",
+      "fichier": "actes/1862-naissance-vincent-marie-dano-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/396"
     },
     {
       "date": "11 novembre 1862",
@@ -4823,12 +4939,28 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1fe7eaf06535efab/daogrp/0/317"
     },
     {
+      "date": "8 août 1866",
+      "titre": "Naissance de Joseph Marie Le Cadre, déclaré sous le nom de Morvan",
+      "commune": "Saint-Jean-Brévelay",
+      "dit": "Fils « naturel » de Marie Morvan, vingt-deux ans, domestique. C'est le grand-père, Yves Morvan, maçon, qui le déclare. Dans la marge : « Reconnu par Mathurin Le Cadre et Marie Morvan, ses père et mère, suivant acte de mariage dressé le 9 juillet 1873. »",
+      "fichier": "actes/1866-naissance-joseph-le-cadre-saint-jean-brevelay.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtac7a0dd59d938bb1f/daogrp/0/148"
+    },
+    {
       "date": "9 août 1869",
       "titre": "Décès d'Yves Morvan",
       "commune": "Saint-Jean-Brévelay",
       "dit": "Acte n°34. Yves Morvan, né à Saint-Jean-Brévelay, cinquante-huit ans, maçon, mort la veille à cinq heures du matin à Kervau Terre-Neuve, époux de Françoise Jéhanno, fils de feu Joseph Morvan et de Perrine Le Cloërec.",
       "fichier": "actes/1869-deces-yves-morvan-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/82"
+    },
+    {
+      "date": "9 juillet 1873",
+      "titre": "Mariage de Mathurin Le Cadre et Marie Morvan",
+      "commune": "Saint-Jean-Brévelay",
+      "dit": "Acte 8, page de droite. Il a trente-sept ans, elle vingt-neuf. En petit, au milieu : ils reconnaissent Joseph Marie Morvan « pour leur fils ». La mère de Marie est présente. Les mariés ne savent pas signer.",
+      "fichier": "actes/1873-mariage-mathurin-le-cadre-marie-morvan-saint-jean-brevelay.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab1a398a83ab8fb68/daogrp/0/7"
     },
     {
       "date": "7 octobre 1879",
@@ -5100,6 +5232,11 @@
           "sosa": 1295,
           "titre": "Un prêtre Farault est aux fiançailles de Perrine, puis marie sa fille, en 1700 et en 1722",
           "texte": "Pierre Farault signe aux fiançailles de Perrine Farault, le 4 février 1700. Vingt-deux ans plus tard, il célèbre le mariage de sa fille Jeanne Charlot."
+        },
+        {
+          "sosa": 20,
+          "titre": "Vincent Dano et la sœur de sa future femme sont sur la même page du registre, en 1862",
+          "texte": "Onésime Charlo est déclarée le 7 mai 1862, Vincent Dano le 16 mai. Les deux familles habitent Château-Neuf, à Guéhenno. En 1890, Vincent épouse Andrée Charlo, la grande sœur d'Onésime."
         }
       ]
     },
@@ -5165,6 +5302,11 @@
           "sosa": 8,
           "titre": "Émile Le Cadre est le plus jeune des sept enfants à la maison, en 1911",
           "texte": "Le recensement compte dix personnes dans la maison : les parents, sept enfants et un neveu de huit ans, Robert, né à Paris. Émile a quatre ans. Son frère aîné, Joseph Marie, est déjà maçon, comme leur grand-père Perrin."
+        },
+        {
+          "sosa": 20,
+          "titre": "Vincent Dano naît trois mois après le mariage de ses parents, en 1862",
+          "texte": "Vincent Dano père et Perrine Marie Ratiel se marient le 16 février 1862. Leur fils Vincent naît le 15 mai."
         }
       ]
     },
@@ -5235,6 +5377,11 @@
           "sosa": 34,
           "titre": "Jean François Perrin, maçon, signe la naissance de sa fille en grosses capitales, en 1862",
           "texte": "Il a cinquante-six ans. Il est le seul de son groupe à savoir signer : les deux témoins ne signent pas."
+        },
+        {
+          "sosa": 16,
+          "titre": "Joseph Le Cadre s'appelle Joseph Morvan jusqu'à ses six ans",
+          "texte": "Quand il naît, le 8 août 1866, sa mère Marie Morvan n'est pas mariée. Il porte son nom à elle. Ses parents se marient le 9 juillet 1873 et le reconnaissent dans l'acte. Sans ce mariage, la famille s'appellerait Morvan."
         }
       ]
     },
@@ -5265,6 +5412,11 @@
           "sosa": 2590,
           "titre": "Julien Farault meurt six mois après son père, en 1707",
           "texte": "Louis Farault est enterré en janvier, dans la première tombe devant saint Pierre. Son fils Julien est enterré fin juin, dans la première tombe du chœur, devant saint Pierre aussi."
+        },
+        {
+          "sosa": 66,
+          "titre": "Yves Morvan meurt le jour des trois ans de son petit-fils Joseph, en 1869",
+          "texte": "Le 8 août 1866, c'est lui qui va déclarer la naissance de Joseph à la mairie, parce que le père n'est pas nommé. Il meurt le 8 août 1869."
         }
       ]
     },
@@ -5335,6 +5487,11 @@
           "sosa": 5181,
           "titre": "Le curé se trompe de mois en écrivant la mort de Guillemette Le Breton, en 1688",
           "texte": "Il écrit janvier, le raye et met février au-dessus. Il fait la même correction sur d'autres actes de la page."
+        },
+        {
+          "sosa": 16,
+          "titre": "La naissance de Joseph Le Cadre porte une note écrite en retard",
+          "texte": "Ses parents l'ont reconnu en 1873. On a oublié de le noter dans la marge de son acte de naissance. La note, ajoutée plus tard, le dit : « Pour mention oubliée à sa date. »"
         }
       ]
     },
