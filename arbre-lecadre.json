@@ -4182,7 +4182,7 @@
     {
       "sosa": 513,
       "titre": "Les parents de Guillemette Jahier",
-      "texte": "Une Guillemette Jahier est baptisée à Saint-Jean-Brévelay le 29 mai 1700, fille de Jérôme Jahier et d'Anne Estoré. Rien ne prouve que c'est elle : la paroisse compte beaucoup de Jahier."
+      "texte": "Une Guillemette Jahier est baptisée à Saint-Jean-Brévelay le 29 mai 1700, fille de Jérôme Jahier et d'Anne Estoré. Rien ne prouve que c'est elle : la paroisse compte beaucoup de Jahier. La marraine de Pierre Le Cadre, en 1699, s'appelle Jacquette Estoré. Anne Estoré est la mère de la Guillemette Jahier baptisée en 1700."
     },
     {
       "sosa": 1031,
@@ -4207,7 +4207,7 @@
     {
       "sosa": 641,
       "titre": "Les parents de Julienne Hervo : trois familles possibles",
-      "texte": "Deux Julienne Hervo sont baptisées à Guéhenno en 1681. La première, le 6 février, est la fille de François Hervo et d'une femme Golvet. La deuxième, le 31 juillet, est la fille de Pierre Hervo et de Perrine Le Merle. Un arbre publié sur Geneanet choisit la première sans parler de la deuxième. Une troisième famille est possible : Louis Hervo et Marie Bily ont un fils Julien en 1684, et un Julien Hervo est le parrain d'une fille de Julienne en 1711. L'acte de mariage de 1708 ne nomme pas les parents."
+      "texte": "Deux Julienne Hervo sont baptisées à Guéhenno en 1681. La première, le 6 février, est la fille de François Hervo et d'une femme Golvet. La deuxième, le 31 juillet, est la fille de Pierre Hervo et de Perrine Le Merle. Un arbre publié sur Geneanet choisit la première sans parler de la deuxième. Une troisième famille est possible : Louis Hervo et Marie Bily ont un fils Julien en 1684, et un Julien Hervo est le parrain d'une fille de Julienne en 1711. L'acte de mariage de 1708 ne nomme pas les parents. Son acte de décès, en 1730, lui donne quarante-cinq ans : elle serait née vers 1685, et non en 1681. Il faut donc lire les baptêmes de Guéhenno de 1683 à 1688."
     },
     {
       "sosa": 36,
@@ -6364,6 +6364,12 @@
           "titre": "À son mariage, en 1805, Pierre Perrin est le seul de la noce à signer",
           "texte": "Les quatre témoins déclarent ne pas savoir signer. Pierre, le maçon, signe sous le texte, à côté de l'adjoint du maire. Le nom de la mariée n'y est pas. Son fils Jean François sera maçon lui aussi, et signera à son tour.",
           "lien": "actes/1805-mariage-pierre-perrin-jeanne-lepinay-taupont.jpg"
+        },
+        {
+          "sosa": 640,
+          "titre": "Une marraine Estoré revient dans deux familles de l'arbre, en 1699 et en 1711",
+          "texte": "En 1711, la marraine de Julienne Dano, à Guéhenno, est Julienne Estoré du bourg. En 1699, celle de Pierre Le Cadre, à Saint-Jean-Brévelay, est Jacquette Estoré. Les deux paroisses se touchent.",
+          "lien": "actes/1711-bapteme-julienne-dano-guehenno.jpg"
         }
       ]
     },
@@ -6435,6 +6441,12 @@
           "titre": "Le parrain de Pierre Le Cadre est à l'enterrement de Julien, mort dans l'incendie, en 1701",
           "texte": "Pierre Le Roch est le parrain de Pierre en mars 1699. Deux ans plus tard, l'acte d'enterrement de Julien l'appelle son beau-frère.",
           "lien": "actes/1701-sepulture-julien-le-cadre-saint-jean-brevelay.jpg"
+        },
+        {
+          "sosa": 641,
+          "titre": "L'âge de Julienne Hervo à sa mort, en 1730, ne colle avec aucun des deux baptêmes de 1681",
+          "texte": "Le curé de Guéhenno lui donne quarante-cinq ans. Elle serait donc née vers 1685. Les deux Julienne Hervo baptisées à Guéhenno en 1681 auraient eu quarante-neuf ans. Son mari Louis Dano et son fils Louis sont à l'enterrement.",
+          "lien": "actes/1730-deces-julienne-hervo-guehenno.jpg"
         }
       ]
     },
