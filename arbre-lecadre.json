@@ -9758,6 +9758,26 @@
           ],
           "confiance": 94,
           "pourquoi": "L'âge et la graphie sont lus dans le décès ; le baptême donne le vrai âge."
+        },
+        {
+          "sosa": 645,
+          "titre": "En 1742, le curé du Roc-Saint-André rature le jour de la mort de Marie Lefeuvre et lui donne « environ cinquante ans »",
+          "texte": "Marie Lefeuvre meurt au village de Bolain en octobre 1742. Le curé Bourry barre le jour qu'il avait écrit et le réécrit au-dessus de la ligne. Il lui donne environ cinquante ans ; son baptême, à Quily le 30 mars 1695, lui en donne quarante-sept. Les trois hommes présents, Pierre Mayet, Yves Guimart et Jan Esmeraud, ne savent pas signer.",
+          "cle": "en-1742-le-cure-du-roc-saint-andre-rature-le-jour-de-la-mort-de-marie-lefeuvre",
+          "image": "actes/1742-deces-marie-lefeuvre-le-roc-saint-andre.jpg",
+          "legende": "Décès de Marie Lefeuvre, octobre 1742, Le Roc-Saint-André",
+          "sources": [
+            {
+              "document": "Décès de Marie Lefeuvre",
+              "date": "1742-10-21",
+              "commune": "Le Roc-Saint-André",
+              "archives": "Archives du Morbihan, vue 194",
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtae87beafa4857db7c/daogrp/0/194",
+              "passage": "est decedé dans la communion des fidels Marie Le Feuvre du village de bolain, agée d'environ cinquante ans"
+            }
+          ],
+          "confiance": 88,
+          "pourquoi": "Le mot du jour est raturé et réécrit au-dessus de la ligne : le mot d'origine est illisible et le mot réécrit reste difficile à lire. L'âge de quarante-sept ans vient de son baptême du 30 mars 1695, déjà lu."
         }
       ]
     },
