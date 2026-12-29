@@ -646,13 +646,17 @@
       "description": "Cultivateur au village de Kerloi, à Guéhenno. Marié le 16 février 1862, à 30 ans.",
       "preuve": "acte",
       "naissance": "12 avril 1832",
-      "lieu_naissance": "Guéhenno",
+      "lieu_naissance": "La Villéon, Guéhenno",
       "prenoms": "Vincent",
       "bref": "Cultivateur à Kerloi",
       "sources": [
         {
           "nom": "Naissance de Vincent Marie Dano, Guéhenno, 16 mai 1862",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/396"
+        },
+        {
+          "nom": "Naissance de Vincent Dano, Guéhenno, 12 avril 1832",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/487"
         }
       ]
     },
@@ -701,17 +705,21 @@
         {
           "nom": "Naissance d'Onésime Marie Mathurine Charlo, sœur d'Andrée, Guéhenno, 7 mai 1862",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/396"
+        },
+        {
+          "nom": "Naissance de Mathurin Charlo, Guéhenno, 3 juin 1826",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/393"
         }
       ]
     },
     {
       "sosa": 43,
       "nom": "Martin",
-      "description": "Née à la Brousse, à Guéhenno, le 21 novembre 1829. Ses parents y tiennent la métairie. Elle épouse Mathurin Charlo le 5 juillet 1857, à vingt-sept ans.",
+      "description": "Née à Château-Neuf, à Guéhenno, le 21 novembre 1829. Son acte de mariage dit qu'elle est née à la Brousse, où ses parents tiennent la métairie en 1857. Elle épouse Mathurin Charlo le 5 juillet 1857, à vingt-sept ans.",
       "preuve": "acte",
       "prenoms": "Jeanne Marie",
       "naissance": "21 novembre 1829",
-      "lieu_naissance": "La Brousse, Guéhenno",
+      "lieu_naissance": "Château-Neuf, Guéhenno",
       "metier": "Cultivatrice",
       "bref": "Fille des fermiers de la Brousse",
       "sources": [
@@ -726,6 +734,10 @@
         {
           "nom": "Naissance d'Onésime Marie Mathurine Charlo, sœur d'Andrée, Guéhenno, 7 mai 1862",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/396"
+        },
+        {
+          "nom": "Naissance de Jeanne Marie Martin, Guéhenno, 21 novembre 1829",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/452"
         }
       ]
     },
@@ -989,6 +1001,10 @@
         {
           "nom": "Mariage d'Aubin Dano et Marie Nouvel, Guéhenno, 21 juin 1823",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/340"
+        },
+        {
+          "nom": "Naissance de Vincent Dano, Guéhenno, 12 avril 1832",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/487"
         }
       ]
     },
@@ -1004,6 +1020,10 @@
         {
           "nom": "Mariage d'Aubin Dano et Marie Nouvel, Guéhenno, 21 juin 1823",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/340"
+        },
+        {
+          "nom": "Naissance de Vincent Dano, Guéhenno, 12 avril 1832",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/487"
         }
       ]
     },
@@ -1069,6 +1089,10 @@
         {
           "nom": "Décès d'Anne Cadoret, Guéhenno, 22 août 1857",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/316"
+        },
+        {
+          "nom": "Naissance de Mathurin Charlo, Guéhenno, 3 juin 1826",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/393"
         }
       ],
       "metier": "Cultivateur"
@@ -1088,6 +1112,10 @@
         {
           "nom": "Décès d'Anne Cadoret, Guéhenno, 22 août 1857",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/316"
+        },
+        {
+          "nom": "Naissance de Mathurin Charlo, Guéhenno, 3 juin 1826",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/393"
         }
       ],
       "naissance": "vers 1794",
@@ -1107,6 +1135,10 @@
         {
           "nom": "Mariage de Mathurin Charlo et Jeanne Marie Martin, Guéhenno, 5 juillet 1857",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/314"
+        },
+        {
+          "nom": "Naissance de Jeanne Marie Martin, Guéhenno, 21 novembre 1829",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/452"
         }
       ],
       "metier": "Cultivateur"
@@ -1122,6 +1154,10 @@
         {
           "nom": "Mariage de Mathurin Charlo et Jeanne Marie Martin, Guéhenno, 5 juillet 1857",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/314"
+        },
+        {
+          "nom": "Naissance de Jeanne Marie Martin, Guéhenno, 21 novembre 1829",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/452"
         }
       ],
       "metier": "Cultivatrice"
@@ -4779,6 +4815,14 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/370"
     },
     {
+      "date": "3 juin 1826",
+      "titre": "Naissance de Mathurin Charlo",
+      "commune": "Guéhenno",
+      "dit": "Acte 51. Son père Gilles déclare le 3 juin un enfant né à Lilérent « le dix-neuf mars à onze heures du soir ». Sa mère est Anne Cadoret.",
+      "fichier": "actes/1826-naissance-mathurin-charlo-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/393"
+    },
+    {
       "date": "25 août 1829",
       "titre": "Décès de Mathurin Jéhanno",
       "commune": "Cruguel",
@@ -4787,12 +4831,28 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487ceab4d54/daogrp/0/137"
     },
     {
+      "date": "21 novembre 1829",
+      "titre": "Naissance de Jeanne Marie Martin",
+      "commune": "Guéhenno",
+      "dit": "Acte 54, à cheval sur deux pages. Née à Château-Neuf à six heures du matin, fille de Jean François Martin et de Françoise Bernard. L'acte la dit « du sexe masculin ».",
+      "fichier": "actes/1829-naissance-jeanne-marie-martin-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/452"
+    },
+    {
       "date": "30 mars 1831",
       "titre": "Décès de Simon Le Cadre",
       "commune": "Saint-Allouestre",
       "dit": "Registre de Saint-Allouestre, page de droite. Mort la veille à soixante-douze ans, chez son gendre Fulgence Le Corre. Veuf de Jeanne Merlet.",
       "fichier": "actes/1831-deces-simon-le-cadre-saint-allouestre.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757822d9/daogrp/0/134"
+    },
+    {
+      "date": "12 avril 1832",
+      "titre": "Naissance de Vincent Dano",
+      "commune": "Guéhenno",
+      "dit": "Acte 30, coupé entre le bas d'une page et le haut de l'autre. Né à la Villéon, fils d'Aubin Dano, laboureur, et de Marie Nouvel.",
+      "fichier": "actes/1832-naissance-vincent-dano-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/487"
     },
     {
       "date": "12 mars 1836",
@@ -5307,6 +5367,11 @@
           "sosa": 20,
           "titre": "Vincent Dano naît trois mois après le mariage de ses parents, en 1862",
           "texte": "Vincent Dano père et Perrine Marie Ratiel se marient le 16 février 1862. Leur fils Vincent naît le 15 mai."
+        },
+        {
+          "sosa": 42,
+          "titre": "Mathurin Charlo est déclaré onze semaines après sa naissance, en 1826",
+          "texte": "Il naît à Lilérent le 19 mars à onze heures du soir. Son père Gilles ne va à la mairie de Guéhenno que le 3 juin."
         }
       ]
     },
@@ -5492,6 +5557,11 @@
           "sosa": 16,
           "titre": "La naissance de Joseph Le Cadre porte une note écrite en retard",
           "texte": "Ses parents l'ont reconnu en 1873. On a oublié de le noter dans la marge de son acte de naissance. La note, ajoutée plus tard, le dit : « Pour mention oubliée à sa date. »"
+        },
+        {
+          "sosa": 43,
+          "titre": "Jeanne Marie Martin est déclarée garçon à sa naissance, en 1829",
+          "texte": "Son père présente « un enfant du sexe masculin ». Deux lignes plus bas, il lui donne les prénoms de Jeanne Marie. Le maire ne corrige pas."
         }
       ]
     },
