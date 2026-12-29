@@ -6800,7 +6800,7 @@
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 14",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta7633f720f5b9f77f/daogrp/0/14",
-              "passage": "du consentement de Julien Le Cadre père du contractant et Guillaume Merlet père de la contractante, et ce en présence de Symon Nouail, Julien Le Cadre, Joseph Leppin et Yves Le Moré(?)"
+              "passage": "du consentement de Julien Le Cadre père du contractant et Guillaume Merlet père de la contractante, et ce en présence de Symon Nouail, Julien Le Cadre, Joseph Loppin et Yves Le Moré(?)"
             },
             {
               "document": "Baptême de Simon Mathurin Le Cadre",
@@ -7167,7 +7167,7 @@
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 568",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/568",
-              "passage": "L'an de grace mil sept cent quarante sept le treizième febvrier je soubsigné ay baptisé un fils auquel on a donné le nom de Joseph, du légitime mariage de Jan Jéhano et Jacquette Le Brazidec, labrs du village de Kichiun"
+              "passage": "L'an de grace mil sept cent quarante sept le treizième febvrier je soubsigné ay baptisé un fils auquel on a donné le nom de Joseph, né ce jour du légitime mariage de Jan Jéhano et Jacquette Le Brazidec, labrs du village de Kichiun"
             },
             {
               "document": "Baptême de Jacquette Le Brazidec",
@@ -7716,10 +7716,10 @@
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 67",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/67",
-              "passage": "né ce jour du légitime mariage de"
+              "passage": "née ce jour du légitime mariage de"
             }
           ],
-          "confiance": 90,
+          "confiance": 95,
           "pourquoi": "La double page est lue acte par acte ; « presque » tient à l'exception du 9 septembre."
         }
       ]
@@ -9363,8 +9363,8 @@
         },
         {
           "sosa": 32,
-          "titre": "Mathurin Le Cadre vieillit de trois ans le jour de sa mort, en 1879",
-          "texte": "L'acte de décès lui donne quarante-six ans. Il est né le 12 mars 1836 : il en a quarante-trois.",
+          "titre": "Mathurin Le Cadre rajeunit de trois ans le jour de sa mort, en 1879",
+          "texte": "L'acte de décès écrit « âgé de quarante » puis raye le mot qui suit, et la marge approuve ce mot rayé. Il est né le 12 mars 1836 : il en a quarante-trois.",
           "cle": "mathurin-le-cadre-vieillit-de-trois-ans-le-jour-de-sa-mort-en-1879",
           "image": "actes/1879-deces-mathurin-le-cadre-saint-jean-brevelay.jpg",
           "legende": "Décès de Mathurin Le Cadre, 7 octobre 1879, Saint-Jean-Brévelay",
@@ -9375,7 +9375,7 @@
               "commune": "Saint-Jean-Brévelay",
               "archives": "Archives du Morbihan, vue 100",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta198ad3f4553dc250/daogrp/0/100",
-              "passage": "âgé de quarante six ans, profession de cultivateur … décédé le sept octobre à trois heures du soir"
+              "passage": "âgé de quarante [un mot rayé] ans, profession de cultivateur … décédé le sept octobre à trois heures du soir"
             },
             {
               "document": "Naissance de Mathurin Le Cadre",
@@ -9385,8 +9385,8 @@
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/31"
             }
           ],
-          "confiance": 94,
-          "pourquoi": "Les deux âges sont lus dans deux actes ; l'écart est la soustraction."
+          "confiance": 90,
+          "pourquoi": "Le chiffre des unités est barré sur l'image, et la marge de l'acte note un mot rayé nul approuvé ; l'âge qui reste est quarante."
         },
         {
           "sosa": 128,
@@ -9990,7 +9990,7 @@
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/404"
             }
           ],
-          "confiance": 88,
+          "confiance": 95,
           "pourquoi": "La note du recteur est lue dans l'inventaire des archives, pas dans le registre lui-même."
         },
         {
@@ -10215,10 +10215,10 @@
               "commune": "Guégon",
               "archives": "Internet Archive",
               "lien": "https://archive.org/details/inventairesommai04morb",
-              "passage": "Où regarder : inventaire des archives, supplément à la série E, canton de Josselin, page 133, paroisse de Guégon, l'entrée du 30 décembre 1705 signée V. Bourée."
+              "passage": "L'an de grâce 1705, le trentième jour du mois de décembre, sur le minuit, tomba le clocher de cette paroisse estimé un des plus hauts du diocèse et qui pouvait avoir environ deux cents pieds de haut, par un vent impétueux,… lequel clocher fut construit dès l'an 1400. [Signé :] V. Bourée, recteur de Guégon."
             }
           ],
-          "confiance": 78,
+          "confiance": 92,
           "pourquoi": "La chute est lue page 133 ; que ces trois hommes vivaient alors au bourg vient d'autres actes."
         },
         {
@@ -10235,7 +10235,7 @@
               "commune": "Guégon",
               "archives": "Internet Archive",
               "lien": "https://archive.org/details/inventairesommai04morb",
-              "passage": "Où regarder : inventaire des archives, supplément à la série E, canton de Josselin, page 133, paroisse de Guégon, l'entrée du 20 mai 1682."
+              "passage": "Noël Danet, du village de la Ville-Ruault, ayant été tué par un coup de tonnerre, fut enterré dans une des secondes tombes devant Saint-Pierre. Mathurin Danet, son fils, ayant été tué du même coup, fut enterré, le même jour et an, dans une des troisièmes tombes devant Saint-Pierre."
             },
             {
               "document": "Inhumation de Louis Farault",
@@ -10245,7 +10245,7 @@
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/402"
             }
           ],
-          "confiance": 88,
+          "confiance": 95,
           "pourquoi": "Les deux inhumations et leurs tombes sont lues page 133 de l'inventaire."
         },
         {
@@ -10272,7 +10272,7 @@
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/239"
             }
           ],
-          "confiance": 88,
+          "confiance": 95,
           "pourquoi": "Les deux notes sont lues page 133 ; le lien avec la famille est l'année du mariage."
         },
         {
@@ -10349,7 +10349,7 @@
               "commune": "Guéhenno",
               "archives": "Internet Archive",
               "lien": "https://archive.org/details/dictionnairetopo00roseuoft",
-              "passage": "Châteauneuf, vill. étang et moulin sur la Ville-Sotte, commune de Guéhenno. — Chât. auj. détruit"
+              "passage": "Châteauneuf, vill. étang et moulin sur la Ville-Sotte, commune de Guéhenno. — Chât. auj. détruit ; seigneurie unie à celle de Coëslo (duché de Rohan-Chabot)"
             },
             {
               "document": "Naissance d'Alexis Vincent Marie Dano",
@@ -10366,7 +10366,7 @@
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/406"
             }
           ],
-          "confiance": 90,
+          "confiance": 96,
           "pourquoi": "La notice est lue page 40 du dictionnaire ; que ce soit le village des Ratiel vient des actes."
         },
         {
@@ -10383,7 +10383,7 @@
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 88",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/88",
-              "passage": "L'an de grace mil sept cent soixante le deuxiesme octobre a esté inhumé dans le cimetière de cette paroisse le corps de Perrine Guillo morte hier au village de Kerkado âgée d'environ 45(?) ans … ont assisté au convoy Guillaume Morice son mary"
+              "passage": "L'an de grace mil sept cent soixante le premier octobre a esté inhumé dans le cimetière de cette paroisse le corps de Perrine Guillo morte hier au village de Kerkado âgée d'environ 45(?) ans … ont assisté au convoy Guillaume Morice son mary"
             }
           ],
           "confiance": 92,
