@@ -773,34 +773,44 @@
       "nom": "Le Glévic",
       "deces": "2 février 1871",
       "lieu_deces": "Saint-Allouestre",
-      "description": "Charpentier au village de Guéllard, à Saint-Allouestre. Il a trente ans à la naissance de son fils Pierre, en janvier 1845. Il ne sait pas signer. Il meurt à Saint-Allouestre le 2 février 1871, seize ans avant le second mariage de Pierre.",
+      "description": "Né à Saint-Allouestre. Il a environ deux ans à la mort de sa mère. Laboureur, il épouse Jeanne Marie Le Hazif le 5 février 1839, à vingt-quatre ans. Il est charpentier à Guéllard, comme son père, à la naissance de son fils Pierre, en 1845. Il ne sait pas signer. Il meurt à Saint-Allouestre le 2 février 1871.",
       "preuve": "acte",
       "prenoms": "François",
       "sources": [
         {
-          "nom": "Naissance de Pierre Le Glévic, Saint-Allouestre, 6 janvier 1845",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/157"
-        }
-      ],
-      "naissance": "vers 1815",
-      "metier": "Charpentier",
-      "bref": "Charpentier à Guéllard"
-    },
-    {
-      "sosa": 45,
-      "nom": "Le Hazif",
-      "description": "Elle a trente ans à la naissance de son fils Pierre, à Guéllard, en janvier 1845. Veuve, elle est ménagère au village de Coffornot, à Saint-Allouestre. Elle est présente et consentante au second mariage de Pierre, le 26 juin 1887.",
-      "preuve": "acte",
-      "prenoms": "Jeanne Marie",
-      "sources": [
+          "nom": "Mariage de François Le Glévic et de Jeanne Marie Le Hazif, Saint-Allouestre, 5 février 1839",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/79"
+        },
         {
           "nom": "Naissance de Pierre Le Glévic, Saint-Allouestre, 6 janvier 1845",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/157"
         }
       ],
-      "naissance": "vers 1815",
-      "bref": "Présente au mariage de son fils en 1887",
-      "note": "Son nom est écrit Le Hasif sur les actes de 1845 et de 1887."
+      "naissance": "vers 1814",
+      "metier": "Charpentier",
+      "bref": "Charpentier à Guéllard",
+      "lieu_naissance": "Saint-Allouestre"
+    },
+    {
+      "sosa": 45,
+      "nom": "Le Hazif",
+      "description": "Née à Saint-Allouestre. Elle perd son père en avril 1836. Elle épouse François Le Glévic le 5 février 1839, à dix-huit ans. Son fils Pierre naît à Guéllard en janvier 1845. Veuve, elle est ménagère au village de Coffornot. Elle est présente et consentante au second mariage de Pierre, le 26 juin 1887.",
+      "preuve": "acte",
+      "prenoms": "Jeanne Marie",
+      "sources": [
+        {
+          "nom": "Mariage de François Le Glévic et de Jeanne Marie Le Hazif, Saint-Allouestre, 5 février 1839",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/79"
+        },
+        {
+          "nom": "Naissance de Pierre Le Glévic, Saint-Allouestre, 6 janvier 1845",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/157"
+        }
+      ],
+      "naissance": "vers 1820",
+      "bref": "Mariée à dix-huit ans",
+      "note": "Son nom est écrit Le Hasif sur les actes de 1845 et de 1887.",
+      "lieu_naissance": "Saint-Allouestre"
     },
     {
       "sosa": 46,
@@ -1290,6 +1300,78 @@
         }
       ],
       "metier": "Cultivatrice"
+    },
+    {
+      "sosa": 88,
+      "prenoms": "François",
+      "nom": "Le Glévic",
+      "preuve": "acte",
+      "metier": "Charpentier",
+      "bref": "Charpentier, comme son fils",
+      "description": "Charpentier à Saint-Allouestre. Il perd sa femme en juillet 1816. Il est présent et consentant au mariage de son fils François, le 5 février 1839.",
+      "sources": [
+        {
+          "nom": "Mariage de François Le Glévic et de Jeanne Marie Le Hazif, Saint-Allouestre, 5 février 1839",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/79"
+        }
+      ]
+    },
+    {
+      "sosa": 89,
+      "prenoms": "Marie",
+      "nom": "Jégat",
+      "preuve": "acte",
+      "deces": "20 juillet 1816",
+      "lieu_deces": "Saint-Allouestre",
+      "bref": "Morte quand son fils avait deux ans",
+      "description": "Femme de François Le Glévic, charpentier. Elle meurt à Saint-Allouestre le 20 juillet 1816. Son fils François a environ deux ans.",
+      "sources": [
+        {
+          "nom": "Mariage de François Le Glévic et de Jeanne Marie Le Hazif, Saint-Allouestre, 5 février 1839",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/79"
+        }
+      ]
+    },
+    {
+      "sosa": 90,
+      "prenoms": "Mathurin",
+      "nom": "Le Hazif",
+      "preuve": "acte",
+      "naissance": "vers 1796",
+      "deces": "18 avril 1836",
+      "lieu_deces": "Guéllard, Saint-Allouestre",
+      "metier": "Cultivateur",
+      "bref": "Mort à quarante ans",
+      "description": "Cultivateur à Guéllard, à Saint-Allouestre. Il y meurt le 18 avril 1836 à sept heures du soir, à quarante ans, trois ans avant le mariage de sa fille Jeanne Marie.",
+      "sources": [
+        {
+          "nom": "Décès de Mathurin Le Hazif, Saint-Allouestre, 20 avril 1836",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/39"
+        },
+        {
+          "nom": "Mariage de François Le Glévic et de Jeanne Marie Le Hazif, Saint-Allouestre, 5 février 1839",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/79"
+        }
+      ]
+    },
+    {
+      "sosa": 91,
+      "prenoms": "Marie Thérèse",
+      "nom": "Le Galliard",
+      "preuve": "acte",
+      "metier": "Cultivatrice",
+      "bref": "Veuve en 1836",
+      "description": "Cultivatrice. Elle perd son mari Mathurin Le Hazif en avril 1836. Elle est présente et consentante au mariage de sa fille Jeanne Marie, le 5 février 1839.",
+      "sources": [
+        {
+          "nom": "Mariage de François Le Glévic et de Jeanne Marie Le Hazif, Saint-Allouestre, 5 février 1839",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/79"
+        },
+        {
+          "nom": "Décès de Mathurin Le Hazif, Saint-Allouestre, 20 avril 1836",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/39"
+        }
+      ]
     },
     {
       "sosa": 128,
@@ -3798,11 +3880,6 @@
       "texte": "L'acte de naissance de 1933 n'est pas en ligne. Il faut l'écrire à la mairie de Saint-Malo-des-Trois-Fontaines."
     },
     {
-      "sosa": 44,
-      "titre": "Le mariage de François Le Glévic et de Jeanne Marie Le Hazif",
-      "texte": "À Saint-Allouestre, avant 1845. Les tables de 1833 à 1842 restent à lire."
-    },
-    {
       "sosa": 46,
       "titre": "Le mariage d'Yves Guillo et de Brigitte Maugan",
       "texte": "À Pleugriffet, avant 1858. Les tables de 1843 à 1852 restent à lire."
@@ -5026,12 +5103,28 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/31"
     },
     {
+      "date": "20 avril 1836",
+      "titre": "Décès de Mathurin Le Hazif",
+      "commune": "Saint-Allouestre",
+      "dit": "Cultivateur, quarante ans, mari de Marie Le Galliard. Il est mort le 18 avril à sept heures du soir, à Guéllard. Son beau-frère Mathurin Morice et son neveu Jean déclarent sa mort.",
+      "fichier": "actes/1836-deces-mathurin-le-hazif-saint-allouestre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/39"
+    },
+    {
       "date": "7 janvier 1839",
       "titre": "Mariage de Vincent Ratiel et Marie Françoise Even",
       "commune": "Guéhenno",
       "dit": "Registre de Guéhenno, premier acte de l'année, page de droite. Le nom est écrit Rothiel. Les parents de la mariée sont présents.",
       "fichier": "actes/1839-mariage-vincent-ratiel-marie-francoise-even-guehenno.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/65"
+    },
+    {
+      "date": "5 février 1839",
+      "titre": "Mariage de François Le Glévic et de Jeanne Marie Le Hazif",
+      "commune": "Saint-Allouestre",
+      "dit": "Acte 10. François, 24 ans, laboureur, est fils de François Le Glévic, charpentier, présent, et de Marie Jégat, morte le 20 juillet 1816. Jeanne Marie, 18 ans, est fille de Mathurin Le Hazif, mort en 1836, et de Marie Thérèse Le Galliard, présente.",
+      "fichier": "actes/1839-mariage-le-glevic-le-hazif-saint-allouestre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/79"
     },
     {
       "date": "22 novembre 1840",
@@ -5772,6 +5865,11 @@
           "sosa": 43,
           "titre": "Jeanne Marie Martin est déclarée garçon à sa naissance, en 1829",
           "texte": "Son père présente « un enfant du sexe masculin ». Deux lignes plus bas, il lui donne les prénoms de Jeanne Marie. Le maire ne corrige pas."
+        },
+        {
+          "sosa": 45,
+          "titre": "Jeanne Marie Le Hazif prend douze ans en six ans, entre 1839 et 1845",
+          "texte": "Elle a dix-huit ans à son mariage, en février 1839. Elle en a trente à la naissance de son fils Pierre, en janvier 1845. Les deux actes sont de la même mairie."
         }
       ]
     },
