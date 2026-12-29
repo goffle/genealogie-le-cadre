@@ -4350,6 +4350,14 @@
       "lien": "https://archive.org/details/inventairesommai04morb"
     },
     {
+      "date": "septembre 1548",
+      "titre": "La peste à Saint-Jean-Brévelay, les baptêmes à Bignan",
+      "commune": "Saint-Jean-Brévelay",
+      "dit": "Page XL de l'inventaire des archives du Morbihan. « Aux mois de septembre 1548, novembre 1563 et janvier 1564, des enfants sont baptisés à Bignan, quoique appartenant à la paroisse de Saint-Jean-Brévelay, causâ pestis ibidem tunc multùm regnantis », c'est-à-dire à cause de la peste qui y régnait alors fortement. La citation est tirée du registre de Bignan.",
+      "fichier": "actes/1548-peste-saint-jean-brevelay-bignan.jpg",
+      "lien": "https://archive.org/details/inventairesommai04morb"
+    },
+    {
       "date": "juillet 1588",
       "titre": "Mariage de Guillaume Dubot et Jeanne Salouart",
       "commune": "Guégon",
@@ -5276,6 +5284,14 @@
       "dit": "Deux actes sur la même page. François Marie Dano épouse Mathurine Oger, puis son frère Mathurin épouse Yvonne Oger. La photo s'arrête avant la fin du deuxième acte.",
       "fichier": "actes/1784-mariage-dano-oger-guegon.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8454b0178d5a38dd/daogrp/0/592"
+    },
+    {
+      "date": "1789",
+      "titre": "Des villages de Guéhenno de l'autre côté du bourg de Cruguel",
+      "commune": "Guéhenno",
+      "dit": "Page XXXIX de l'inventaire. Le château des Timbrieux et quatre ou cinq villages voisins, aujourd'hui dans la commune de Cruguel, dépendaient autrefois de la paroisse de Guéhenno ; pour aller à leur église, leurs habitants devaient traverser le bourg de Cruguel. La même page rappelle qu'un baptême dans une autre paroisse demandait l'accord des deux recteurs et devait être inscrit dans les deux registres.",
+      "fichier": "actes/1800-villages-guehenno-cruguel.jpg",
+      "lien": "https://archive.org/details/inventairesommai04morb"
     },
     {
       "date": "27 janvier 1792",
@@ -6779,6 +6795,18 @@
           "titre": "Le registre où Jean Oger est baptisé a été offert par un seigneur, qui l'a étrenné avec son propre enfant",
           "texte": "Au Roc-Saint-André, Guillaume Poullain, seigneur du Pontlo, donne d'abord des fonts baptismaux à l'église de la trêve, puis un registre de baptêmes en 1609. Le premier acte écrit dedans est celui d'un de ses enfants. C'est ce registre qui, douze ans plus tard, reçoit le baptême de Jean Oger.",
           "lien": "actes/1609-registre-roc-saint-andre.jpg"
+        },
+        {
+          "sosa": 2048,
+          "titre": "La peste chasse les baptêmes de Saint-Jean-Brévelay vers Bignan, trois fois en seize ans",
+          "texte": "Le registre de Bignan note des enfants de Saint-Jean-Brévelay baptisés chez lui en septembre 1548, en novembre 1563 et en janvier 1564, « à cause de la peste qui régnait alors fortement » dans leur paroisse. C'est la paroisse des Le Cadre, mais un siècle avant le plus ancien acte de la famille : le lien est le lieu, pas une personne.",
+          "lien": "actes/1548-peste-saint-jean-brevelay-bignan.jpg"
+        },
+        {
+          "sosa": 160,
+          "titre": "Des gens de Guéhenno devaient traverser Cruguel pour aller à leur propre église",
+          "texte": "Le château des Timbrieux et quatre ou cinq villages autour, aujourd'hui dans la commune de Cruguel, dépendaient de la paroisse de Guéhenno. Leurs habitants passaient par le bourg de Cruguel pour se rendre à la messe. C'est l'une des raisons pour lesquelles un acte de la famille peut se trouver dans la paroisse d'à côté.",
+          "lien": "actes/1800-villages-guehenno-cruguel.jpg"
         }
       ]
     },
