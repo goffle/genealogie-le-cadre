@@ -595,7 +595,7 @@
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/88"
         }
       ],
-      "description": "Née à minuit au Bois-Hervé, déclarée le 16 septembre 1817 à Mohon. Cultivatrice, elle a quarante-quatre ans à la naissance de sa fille Marie Françoise, en 1862. Elle meurt au Bois-Hervé le 17 janvier 1890, à dix heures du soir, trois ans avant le mariage de sa fille.",
+      "description": "Née à minuit au Bois-Hervé, déclarée le 16 septembre 1817 à Mohon. Cultivatrice, elle a quarante-cinq ans à la naissance de sa fille Marie Françoise, en 1862. Elle meurt au Bois-Hervé le 17 janvier 1890, à dix heures du soir, trois ans avant le mariage de sa fille.",
       "metier": "Cultivatrice",
       "naissance": "16 septembre 1817",
       "lieu_naissance": "Bois-Hervé, Mohon"
@@ -674,7 +674,7 @@
     {
       "sosa": 40,
       "nom": "Dano",
-      "description": "Cultivateur au village de Kerloi, à Guéhenno. Marié le 16 février 1862, à 30 ans.",
+      "description": "Cultivateur au village de Kerloi, à Guéhenno. Marié le 16 février 1862, à vingt-neuf ans.",
       "preuve": "acte",
       "naissance": "12 avril 1832",
       "lieu_naissance": "La Villéon, Guéhenno",
@@ -694,7 +694,7 @@
     {
       "sosa": 41,
       "nom": "Ratiel",
-      "description": "Cultivatrice au village de Kerloi, à Guéhenno. Mineure à son mariage, à vingt ans, elle épouse un homme de trente ans du même village.",
+      "description": "Cultivatrice au village de Kerloi, à Guéhenno. Mineure à son mariage, à vingt ans, elle épouse un homme de vingt-neuf ans du même village.",
       "preuve": "acte",
       "naissance": "8 juin 1841",
       "lieu_naissance": "Château-Neuf, Guéhenno",
@@ -1229,7 +1229,6 @@
       "lieu_naissance": "Guéhenno",
       "metier": "Cultivatrice",
       "bref": "Mariée à vingt-deux ans",
-      "note": "Son nom est écrit Even en 1839 et Evry au mariage de sa fille, en 1862.",
       "sources": [
         {
           "nom": "Mariage de Vincent Ratiel et Marie Françoise Even, Guéhenno, 7 janvier 1839",
@@ -2450,7 +2449,7 @@
       "nom": "Picaud",
       "preuve": "acte",
       "bref": "Présente au mariage de sa fille",
-      "description": "Veuve de Mathurin Arhur. Elle est présente et consentante aux mariages de ses enfants Perrine et Pierre, à Guéhenno, en octobre 1812.",
+      "description": "Veuve de Mathurin Arhur. Elle est présente et consentante aux mariages de ses enfants Perrine et Pierre, à Guéhenno, en octobre 1812. Le 9 février 1814, elle est encore là pour le mariage de son fils Joseph.",
       "sources": [
         {
           "nom": "Mariage d'Yves Even et Perrine Arhur, Guéhenno, 9 octobre 1812",
@@ -3939,17 +3938,17 @@
     {
       "sosa": 46,
       "titre": "Le mariage d'Yves Guillo et de Brigitte Maugan",
-      "texte": "Avant 1852, car leur fils Julien a vingt-trois ans en novembre 1875. Il n'est ni dans les tables de Pleugriffet, de 1843 à 1862, ni dans celle de Radenac, de 1843 à 1852. Yves est né à Bignan : c'est la prochaine commune à lire."
+      "texte": "Avant 1852, car leur fils Julien a vingt-trois ans en novembre 1875. Il n'est ni dans les tables de Pleugriffet, de 1843 à 1862, ni dans celle de Radenac, de 1843 à 1852. Yves est né à Bignan : la table des mariages de Bignan de 1843 à 1852 est la prochaine à lire. À lire quand le site des archives du Morbihan sera de nouveau accessible."
     },
     {
       "sosa": 68,
       "titre": "Le mariage de Pierre Perrin et de Jeanne Lépinay",
-      "texte": "Avant 1806, sans doute à Taupont. Il donnera leurs parents."
+      "texte": "Avant 1806, sans doute à Taupont. Il donnera leurs parents. Les tables de Taupont sont à lire de 1792 à 1812. À lire quand le site des archives du Morbihan sera de nouveau accessible."
     },
     {
       "sosa": 22,
       "titre": "Le décès de Pierre Le Glévic",
-      "texte": "Il meurt le 4 juillet 1904 à Saint-Allouestre. L'acte reste à lire."
+      "texte": "Il meurt le 4 juillet 1904 à Saint-Allouestre. L'acte reste à lire. À lire quand le site des archives du Morbihan sera de nouveau accessible."
     },
     {
       "sosa": 6,
@@ -4029,7 +4028,7 @@
     {
       "sosa": 36,
       "titre": "La naissance de Guillaume Marie Gicquel",
-      "texte": "Vers septembre 1831, à Mohon. Les arbres publiés disent 1821 ou 1832. Les tables décennales de Mohon trancheraient."
+      "texte": "Vers septembre 1831, à Mohon. Les arbres publiés disent 1821 ou 1832. Les tables décennales de Mohon trancheraient. À lire quand le site des archives du Morbihan sera de nouveau accessible."
     },
     {
       "sosa": 288,
@@ -5291,7 +5290,7 @@
       "date": "16 février 1862",
       "titre": "Mariage de Vincent Dano et de Perrine Marie Ratiel",
       "commune": "Guéhenno",
-      "dit": "Vincent Dano, 30 ans, est fils d'Aubin Dano et de Marie Nouvel. Perrine Marie Ratiel, 20 ans, est fille de Vincent Ratiel et de Marie Evry.",
+      "dit": "Vincent Dano, 30 ans, est fils d'Aubin Dano et de Marie Nouvel. Perrine Marie Ratiel, 20 ans, est fille de Vincent Ratiel et de Marie Even.",
       "fichier": "actes/1862-mariage-dano-ratiel-guehenno.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/406"
     },
@@ -5658,6 +5657,46 @@
           "sosa": 20,
           "titre": "Vincent Dano et la sœur de sa future femme sont sur la même page du registre, en 1862",
           "texte": "Onésime Charlo est déclarée le 7 mai 1862, Vincent Dano le 16 mai. Les deux familles habitent Château-Neuf, à Guéhenno. En 1890, Vincent épouse Andrée Charlo, la grande sœur d'Onésime."
+        },
+        {
+          "sosa": 36,
+          "titre": "Guillaume Gicquel et Françoise Martin se marient à sept heures du soir, sans aucun parent vivant, en 1857",
+          "texte": "Le 3 février 1857, à Helléan, l'acte donne la date de mort des quatre parents. Le dernier décès, celui de la mère de Françoise, Marie Boulé, remonte à huit mois."
+        },
+        {
+          "sosa": 80,
+          "titre": "Au remariage d'Aubin Dano, en 1823, le frère de sa première femme est témoin",
+          "texte": "Mathurine Thomas est morte en novembre 1821. Le 21 juin 1823, Aubin épouse Marie Nouvel, et Julien Thomas, quarante-deux ans, est témoin. L'acte l'appelle son beau-frère."
+        },
+        {
+          "sosa": 42,
+          "titre": "Mathurin Charlo et Jeanne Marie Martin attendent cinq mois entre leurs deux annonces de mariage, en 1857",
+          "texte": "La première annonce est faite le 25 janvier et la deuxième le 7 juin. Ils se marient le 5 juillet, à cinq heures du soir. L'acte ne dit pas pourquoi."
+        },
+        {
+          "sosa": 21,
+          "titre": "Trois oncles sont témoins au mariage de Vincent Dano et d'Andrée Charlo, en 1890",
+          "texte": "Julien Martin est l'oncle de la mariée. Julien Dano et Mathurin Hoëllard sont ceux du marié. Les quatre parents sont présents aussi."
+        },
+        {
+          "sosa": 335,
+          "titre": "Catherine Picaud, veuve, marie trois de ses enfants en seize mois, de 1812 à 1814",
+          "texte": "Perrine se marie le 9 octobre 1812 et Pierre le 29. Joseph se marie le 9 février 1814. Catherine donne son accord aux trois mariages, à Guéhenno."
+        },
+        {
+          "sosa": 256,
+          "titre": "Julien Le Cadre et Julienne Le Bare se marient le même jour que deux autres couples, en 1764",
+          "texte": "Le 2 mars 1764, à Saint-Jean-Brévelay, trois actes de mariage se suivent sur les deux mêmes pages du registre."
+        },
+        {
+          "sosa": 257,
+          "titre": "Julienne Le Bare a besoin d'un juge pour se marier, en 1764",
+          "texte": "Son père est mort et elle est mineure. La juridiction du Collédo donne son accord le 26 janvier 1764. Elle se marie le 2 mars."
+        },
+        {
+          "sosa": 323,
+          "titre": "Un Olivier Farault est témoin au mariage de Jeanne Charlot en 1722, puis à celui de sa fille Vincente en 1744",
+          "texte": "Le même nom est déjà celui du parrain d'Olivier Charlot, le frère de Jeanne, en 1710. Perrine Farault, leur mère, a un frère baptisé Olivier en 1690."
         }
       ]
     },
@@ -5702,7 +5741,7 @@
         {
           "sosa": 67,
           "titre": "Françoise Jéhanno est née sous Napoléon, en « pluviôse an XIII »",
-          "texte": "Françoise Jéhanno est née le 6 pluviôse an XIII, soit le 26 janvier 1805. C'est la seule de l'arbre dont la naissance est datée dans le calendrier de la Révolution."
+          "texte": "Françoise Jéhanno est née le 6 pluviôse an XIII, soit le 26 janvier 1805. L'acte emploie le calendrier de la Révolution. C'est aussi le cas pour Mathurin Le Cadre, né le 20 floréal an IX, soit le 10 mai 1801."
         },
         {
           "sosa": 4,
@@ -5738,6 +5777,26 @@
           "sosa": 35,
           "titre": "Marie Anne Prêteseille naît et meurt au Bois-Hervé, dans deux communes différentes",
           "texte": "En 1817, sa naissance au Bois-Hervé est déclarée à Mohon. En 1890, sa mort au Bois-Hervé est déclarée à Saint-Malo-des-Trois-Fontaines."
+        },
+        {
+          "sosa": 41,
+          "titre": "Perrine Ratiel et Vincent Dano changent de village avant la naissance de leur fils, en 1862",
+          "texte": "À leur mariage, le 16 février, ils habitent Kerloi. Le 15 mai, leur fils Vincent naît à Château-Neuf, le village des parents de Perrine. C'est le père de Perrine qui est témoin."
+        },
+        {
+          "sosa": 16,
+          "titre": "Les deux sacristains du bourg sont témoins à la naissance de Joseph Le Cadre, en 1866",
+          "texte": "Le grand-père, Yves Morvan, vient déclarer l'enfant à Saint-Jean-Brévelay. Les deux témoins sont sacristains au bourg. Un seul des deux sait signer."
+        },
+        {
+          "sosa": 34,
+          "titre": "Jean François Perrin porte le même nom que son témoin de naissance, en 1806",
+          "texte": "À Taupont, le témoin s'appelle Jean François Perrin, comme le bébé. Il a vingt-huit ans, il est laboureur au même village et il signe. L'acte ne dit pas s'il est de la famille."
+        },
+        {
+          "sosa": 640,
+          "titre": "Louis Dano et Julienne Hervo ont une fille neuf mois après leur mariage, en 1708",
+          "texte": "Ils se marient à Guéhenno le 20 février 1708. Marie naît le 19 novembre et elle est baptisée le jour même."
         }
       ]
     },
@@ -5816,8 +5875,28 @@
         },
         {
           "sosa": 68,
-          "titre": "Les Perrin signent de père en fils, de 1806 à 1875",
-          "texte": "Pierre signe la naissance de son fils Jean François en 1806. Jean François signe celle de sa fille Marie Françoise en 1862. Pierre Marie, son fils, signe son acte de décès en 1875."
+          "titre": "Les Perrin savent signer sur trois générations, de 1806 à 1928",
+          "texte": "Pierre signe la naissance de son fils Jean François en 1806. Jean François signe celle de sa fille Marie Françoise en 1862. Pierre Marie, son fils, signe son acte de décès en 1875. Marie Françoise signe « Perrin » à son mariage en 1893, puis à celui de son fils Émile en 1928."
+        },
+        {
+          "sosa": 20,
+          "titre": "Vincent Dano signe à son mariage en 1890, son père et son grand-père ne savaient pas",
+          "texte": "Aubin ne sait pas signer en 1823, Vincent père non plus en 1862. Vincent fils écrit « Dano » en 1890, puis à la naissance d'Alexis en 1892. Alexis signe à son tour en 1921."
+        },
+        {
+          "sosa": 18,
+          "titre": "Au mariage de 1928, les parents du marié signent, ceux de la mariée ne savent pas",
+          "texte": "Joseph Le Cadre et Marie Françoise Perrin signent. Jean Marie Gicquel et Françoise Martin déclarent ne pas savoir le faire. Leur fille Berthe signe « Gicquel »."
+        },
+        {
+          "sosa": 22,
+          "titre": "Au mariage de Pierre Le Glévic et de Marie Julienne Guillo, en 1887, un seul invité sait signer",
+          "texte": "Les mariés, leurs deux mères et trois témoins sur quatre ne savent pas. Celui qui signe est François Marie Allanic, un cousin de vingt et un ans venu de Moréac."
+        },
+        {
+          "sosa": 1295,
+          "titre": "En 1718, la mère et la marraine du bébé Perrine Charlot portent le même nom",
+          "texte": "Perrine Charlot est baptisée à Guégon le 15 janvier 1718. Sa mère s'appelle Perrine Farault et sa marraine aussi. Le bébé reçoit ce prénom."
         }
       ]
     },
@@ -5858,6 +5937,11 @@
           "sosa": 64,
           "titre": "Mathurin Le Cadre père et fils meurent dans deux villages du même nom",
           "texte": "Le père meurt en 1871 à Kervaux Terre-Neuve, à Guéhenno. Le fils meurt en 1879 à Kervau Terre-Neuve, à Saint-Jean-Brévelay."
+        },
+        {
+          "sosa": 82,
+          "titre": "Vincent Ratiel perd sa mère un 26 août et son père un 24 août, à vingt ans d'écart",
+          "texte": "Jeanne Le Douarain meurt le 26 août 1818 et Mathurin Ratiel le 24 août 1838. Les deux meurent à Château-Neuf. L'acte de mariage de Vincent, en 1839, donne les deux dates."
         }
       ]
     },
@@ -5943,6 +6027,31 @@
           "sosa": 45,
           "titre": "Jeanne Marie Le Hazif prend douze ans en six ans, entre 1839 et 1845",
           "texte": "Elle a dix-huit ans à son mariage, en février 1839. Elle en a trente à la naissance de son fils Pierre, en janvier 1845. Les deux actes sont de la même mairie."
+        },
+        {
+          "sosa": 73,
+          "titre": "L'âge de Julienne Perrin est écrit à l'envers à son mariage, en 1815",
+          "texte": "L'acte lui donne « trente ans moins un mois vingt et un jours ». Le compte est juste : née le 25 mars 1785, elle se marie le 4 février 1815."
+        },
+        {
+          "sosa": 36,
+          "titre": "Guillaume Gicquel prend douze ans en trois ans, entre 1857 et 1860",
+          "texte": "Il a vingt-cinq ans à son mariage, en février 1857. À la naissance de son fils Jean Marie, en juillet 1860, l'acte lui en donne trente-sept."
+        },
+        {
+          "sosa": 1294,
+          "titre": "Le curé de Guégon se trompe d'année au baptême de Perrine Charlot, en janvier 1718",
+          "texte": "Il écrit « mil sept cent dix sept », raye « sept » et met « huit » au-dessus. L'année a changé depuis deux semaines."
+        },
+        {
+          "sosa": 1294,
+          "titre": "Julien Charlot rajeunit de six ans le jour de sa mort, en 1742",
+          "texte": "L'acte lui donne environ soixante ans. Il est baptisé le 26 juillet 1675 : il en a soixante-six."
+        },
+        {
+          "sosa": 160,
+          "titre": "Mathurin Dano rajeunit de cinq ans le jour de son mariage, en 1784",
+          "texte": "L'acte lui donne vingt-sept ans. Il est baptisé le 11 décembre 1751 : il en a trente-deux. À sa mort, en 1825, l'acte se trompe dans l'autre sens et lui ajoute quatre ans."
         }
       ]
     },
