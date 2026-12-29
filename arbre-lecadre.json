@@ -6381,6 +6381,15 @@
           "cle": "vingt-quatre-ans-apres-sa-naissance-son-acte-de-mariage-reecrit-et-de",
           "image": "actes/1887-mariage-gicquel-martin-hellean.jpg",
           "legende": "Mariage de Jean Marie Gicquel et de Françoise Martin, 21 juin 1887, Helléan"
+        },
+        {
+          "sosa": 323,
+          "titre": "Un Olivier Farault est témoin au mariage de la mère en 1722, puis à celui de la fille en 1744",
+          "texte": "Ollivier et Perrine Farault sont témoins quand Jeanne Charlot épouse Mathurin Eveno, le 10 février 1722. Vingt-deux ans plus tard, « Jan et Ollivier Faraud » sont témoins quand leur fille Vincente épouse Julien Oger. Aucun des témoins ne sait signer.",
+          "lien": "actes/1744-mariage-oger-eveno-guegon.jpg",
+          "cle": "un-olivier-farault-est-temoin-au-mariage-de-la-mere-en-1722-puis-a-cel",
+          "image": "actes/1744-mariage-oger-eveno-guegon.jpg",
+          "legende": "Mariage de Julien Oger et de Vincente Eveno, 10 février 1744, Guégon"
         }
       ]
     },
@@ -6937,6 +6946,24 @@
           "cle": "julien-le-cloirec-signe-le-bapteme-de-sa-fille-et-il-est-le-seul",
           "image": "actes/1768-bapteme-perrine-le-clere-bignan.jpg",
           "legende": "Baptême de Perrine Le Clère, 14 juillet 1768, Bignan"
+        },
+        {
+          "sosa": 46,
+          "titre": "C'est son fils de vingt-trois ans qui déclare la mort d'Yves Guillo, en 1875",
+          "texte": "Julien Guillo, laboureur à Kerbernard comme son père, vient déclarer le décès avec un voisin, Pierre Gillet. Ni l'un ni l'autre ne sait signer : seul le maire signe l'acte.",
+          "lien": "actes/1875-deces-yves-guillo-saint-allouestre.jpg",
+          "cle": "c-est-son-fils-de-vingt-trois-ans-qui-declare-la-mort-d-yves-guillo-en",
+          "image": "actes/1875-deces-yves-guillo-saint-allouestre.jpg",
+          "legende": "Décès d'Yves Guillo, 23 novembre 1875, Saint-Allouestre"
+        },
+        {
+          "sosa": 144,
+          "titre": "Au mariage Gicquel de 1777, à Mohon, seul le recteur signe",
+          "texte": "L'acte tient en huit lignes. Les parents du marié sont morts tous les deux. Les témoins, dont le père de la mariée, « ont déclaré ne savoir signer ». La seule signature est celle du recteur Girault.",
+          "lien": "actes/1777-mariage-gicquel-renard-mohon.jpg",
+          "cle": "au-mariage-gicquel-de-1777-a-mohon-seul-le-recteur-signe",
+          "image": "actes/1777-mariage-gicquel-renard-mohon.jpg",
+          "legende": "Mariage de Guillaume Gicquel et de Michelle Renard, 2 juillet 1777, Mohon"
         }
       ]
     },
@@ -7185,6 +7212,15 @@
           "cle": "la-premiere-tombe-devant-saint-pierre-resservie-trente-deux-ans-apres",
           "image": "actes/1739-inhumation-guillaume-eveno-guegon.jpg",
           "legende": "Inhumation de Guillaume Eveno, 15 janvier 1739, Guégon"
+        },
+        {
+          "sosa": 166,
+          "titre": "Deux ancêtres meurent à Guéhenno à dix-sept jours d'écart, en août 1857",
+          "texte": "Yves Even meurt au village de Kerloi le 5 août 1857, à soixante-huit ans ; son acte porte le numéro 39. Anne Cadoret meurt au village de Lilérent le 22 août, à soixante-trois ans ; son acte porte le numéro 46. Leurs arrière-petits-enfants, Vincent Dano et Andrée Charlo, se marient en 1890.",
+          "lien": "actes/1857-deces-yves-even-guehenno.jpg",
+          "cle": "deux-ancetres-meurent-a-guehenno-a-dix-sept-jours-d-ecart-en-aout-1857",
+          "image": "actes/1857-deces-yves-even-guehenno.jpg",
+          "legende": "Décès d'Yves Even, 6 août 1857, Guéhenno"
         }
       ]
     },
@@ -7664,6 +7700,15 @@
           "cle": "a-l-automne-1760-les-enterrements-de-bignan-remplissent-la-page-et-bea",
           "image": "actes/1760-sepulture-perrine-guillo-bignan.jpg",
           "legende": "Sépulture de Perrine Guillo, 1er octobre 1760, Bignan"
+        },
+        {
+          "sosa": 10,
+          "titre": "Le village de la Ville-Sotte est déjà dans le registre de Guéhenno en 1857",
+          "texte": "Sur la page du décès d'Yves Even, le registre enterre Marie Julienne Lecorff, trois ans, morte à la Ville-Sotte le 18 août 1857. Alexis Dano naît dans ce village trente-cinq ans plus tard.",
+          "lien": "actes/1857-deces-yves-even-guehenno.jpg",
+          "cle": "le-village-de-la-ville-sotte-est-deja-dans-le-registre-de-guehenno-en",
+          "image": "actes/1857-deces-yves-even-guehenno.jpg",
+          "legende": "Décès d'Yves Even, 6 août 1857, Guéhenno"
         }
       ]
     },
