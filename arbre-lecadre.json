@@ -4258,6 +4258,11 @@
       "sosa": 1031,
       "titre": "La famille de Barbe Moréac, à Bignan",
       "texte": "Son acte de mariage de 1704 nomme son frère Mathurin Moréac et son oncle Thomas Cadoret. Elle a vingt-deux ans, donc née vers 1682. Les baptêmes de Bignan de 1680 à 1684 restent à lire, en cherchant un couple Moréac × Cadoret."
+    },
+    {
+      "sosa": 1289,
+      "titre": "Perrine Guého : baptisée au Roc, dite de Guillac à son mariage",
+      "texte": "Son acte de décès de 1732 lui donne quatre-vingts ans, soit une naissance vers 1652, ce qui colle au baptême du Roc-Saint-André du 23 août 1651, fille de Gilles Guého et de Simone Baluare. Mais son mariage de 1675 la dit de la paroisse de Guillac. Il faut lire les baptêmes de Guillac de 1650 à 1655 pour écarter une homonyme."
     }
   ],
   "parcours": [],
@@ -6535,6 +6540,24 @@
           "titre": "Trois Dubot du village des Touches sont enterrés dans l'église de Guégon, sur quatre-vingts ans",
           "texte": "Jeanne Salouart est mise en terre dans l'église même, en décembre 1605, entre l'autel de sainte Marguerite et celui de sainte Anne. Son mari Guillaume Dubot l'y rejoint en janvier 1618. Leur fille Marie est enterrée dans le chœur en 1679. Au village, les autres vont au cimetière.",
           "lien": "actes/1605-inhumation-jeanne-salouart-guegon.jpg"
+        },
+        {
+          "sosa": 5180,
+          "titre": "À Guégon, le recteur compte les tombes depuis la statue de saint Pierre",
+          "texte": "Louis Farault, du village de Poulbou, est enterré le 3 janvier 1707 « en la première tombe devant saint Pierre ». Simone Le Mée l'est devant saint Pierre en 1685, Michelle Perrotin dans la troisième tombe en 1709. L'église sert de cimetière et chaque place y a son rang.",
+          "lien": "actes/1707-inhumation-louis-farault-guegon.jpg"
+        },
+        {
+          "sosa": 2590,
+          "titre": "Le village de Couesmean donne un prêtre, enterré à soixante-seize ans",
+          "texte": "Le 2 mai 1734, le recteur de Guégon inhume missire Pierre Farault, du village de Couesmean, mort la veille à soixante-seize ans. Trois hommes du village assistent, aucun ne sait signer. Couesmean est le village de Julien Farault et de Mathurine Le Douarin : le lien est le nom et le village, pas un acte.",
+          "lien": "actes/1734-inhumation-pierre-farault-pretre-guegon.jpg"
+        },
+        {
+          "sosa": 1289,
+          "titre": "Perrine Guého meurt à quatre-vingts ans, et son petit-fils la conduit au cimetière",
+          "texte": "Le 21 mars 1732, le curé du Roc-Saint-André écrit qu'elle meurt « en la communion des fidèles », au village de la Touche, âgée de quatre-vingts ans. Elle est enterrée au cimetière le lendemain, devant Julien Oger et deux voisins qui ne savent pas signer. Son âge renvoie à une naissance vers 1652.",
+          "lien": "actes/1732-deces-perrine-gueho-le-roc-saint-andre.jpg"
         }
       ]
     },
