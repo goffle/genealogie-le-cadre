@@ -5475,6 +5475,14 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/2760364/daogrp/0/1"
     },
     {
+      "date": "1885",
+      "titre": "Les fillettes de l'école prises de danse, rapport à l'Académie de médecine",
+      "commune": "Saint-Malo-des-Trois-Fontaines",
+      "dit": "Pages 31 et 32 du rapport sur les épidémies de 1885, imprimé en 1887. Depuis mars 1882, des élèves de l'école libre de filles tremblent puis se mettent à danser, jusqu'à vingt en même temps. L'institutrice parle d'un sort jeté par un vieux mendiant. Le rapport ne nomme personne de la famille. Livre numérisé par Google, consultable sur Internet Archive.",
+      "fichier": "actes/1885-ecole-saint-malo-trois-fontaines.jpg",
+      "lien": "https://archive.org/details/mmoiresvolume04fragoog"
+    },
+    {
       "date": "classe 1886",
       "titre": "Fiche militaire de Joseph Marie Le Cadre",
       "commune": "Vannes",
@@ -6371,6 +6379,17 @@
           "titre": "Vincent Dano est noté mort en 1902, mais il est au mariage de son fils en 1921",
           "texte": "Sa fiche militaire porte en bas « Décédé le 4 novembre 1902 à Rennes ». Le 3 mai 1921, à Helléan, l'acte de mariage d'Alexis le dit présent et consentant. L'armée a sans doute noté la mort d'un autre Vincent Dano.",
           "lien": "actes/1882-fiche-militaire-vincent-dano.jpg"
+        }
+      ]
+    },
+    {
+      "section": "Ce qui se passe au village",
+      "faits": [
+        {
+          "sosa": 35,
+          "titre": "À Saint-Malo-des-Trois-Fontaines, des fillettes de l'école se mettent à danser sans pouvoir s'arrêter, de 1882 à 1885",
+          "texte": "Chaque année vers mars, des élèves de 9 à 13 ans tremblent, puis dansent, jusqu'à vingt en même temps. L'institutrice, une religieuse, raconte qu'un vieil homme a demandé du pain à une petite fille, qu'elle a refusé, et qu'il a répondu : « Tu t'en repentiras, toi et tes compagnes ! » Elle arrête les crises en jetant un chapelet autour du cou des enfants. Le personnel de l'école est changé en août 1885 et les crises diminuent. La commune compte alors 763 habitants. Marie Anne Prêteseille est morte au Bois-Hervé, dans cette commune, en 1890. Le rapport ne dit pas si une enfant de la famille était à l'école.",
+          "lien": "actes/1885-ecole-saint-malo-trois-fontaines.jpg"
         }
       ]
     }
