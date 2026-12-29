@@ -1007,9 +1007,13 @@
       "prenoms": "Pierre",
       "nom": "Perrin",
       "preuve": "acte",
-      "bref": "Laboureur à Querbra, il sait signer",
-      "description": "Laboureur à Querbra, à Taupont. Il épouse Jeanne Lépinay le 25 février 1805. Il a trente ans à la naissance de son fils Jean François, en janvier 1806, et il signe l'acte. Il est déjà mort en août 1875.",
+      "bref": "Maçon à Querbra, remarié en 1805",
+      "description": "Né à Querbra, à Taupont, le 19 septembre 1776. Il est maçon et veuf de Marie Jeanne Thomas quand il épouse Jeanne Lépinay, le 25 février 1805. Ses parents sont déjà morts. Il est noté laboureur à la naissance de son fils Jean François, en janvier 1806. Il signe les deux actes. Il est déjà mort en août 1875.",
       "sources": [
+        {
+          "nom": "Mariage de Pierre Perrin et Jeanne Lépinay, Taupont, 25 février 1805",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890abad1e/daogrp/0/14"
+        },
         {
           "nom": "Naissance de Jean François Perrin, Taupont, 30 janvier 1806",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544889090cf59/daogrp/0/6"
@@ -1023,18 +1027,23 @@
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890f0f10f/daogrp/0/18"
         }
       ],
-      "naissance": "vers 1776",
-      "metier": "Laboureur",
-      "mariage": "25 février 1805, Taupont"
+      "naissance": "19 septembre 1776",
+      "metier": "Maçon, puis laboureur",
+      "mariage": "25 février 1805, Taupont",
+      "lieu_naissance": "Querbra, Taupont"
     },
     {
       "sosa": 69,
       "prenoms": "Jeanne",
       "nom": "Lépinay",
       "preuve": "acte",
-      "bref": "De Querbra, à Taupont",
-      "description": "Femme de Pierre Perrin, laboureur à Querbra. Elle y met au monde Jean François en janvier 1806. Elle est déjà morte en août 1875.",
+      "bref": "Née au Bois-Hervé",
+      "description": "Née au Bois-Hervé, à Mohon, le 6 novembre 1774. Elle vit à Querbra, à Taupont, quand elle épouse Pierre Perrin, à trente ans. Ses parents sont déjà morts. Elle a Jean François en janvier 1806. Elle est déjà morte en août 1875.",
       "sources": [
+        {
+          "nom": "Mariage de Pierre Perrin et Jeanne Lépinay, Taupont, 25 février 1805",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890abad1e/daogrp/0/14"
+        },
         {
           "nom": "Naissance de Jean François Perrin, Taupont, 30 janvier 1806",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544889090cf59/daogrp/0/6"
@@ -1048,7 +1057,9 @@
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890f0f10f/daogrp/0/18"
         }
       ],
-      "note": "Son nom est écrit Lépinet à son mariage et à la naissance de son fils, et Lépinay au décès de celui-ci."
+      "note": "Son nom est écrit Lépinay à son mariage et au décès de son fils, et Lépinet à la naissance de celui-ci.",
+      "naissance": "6 novembre 1774",
+      "lieu_naissance": "Bois-Hervé, Mohon"
     },
     {
       "sosa": 70,
@@ -1700,6 +1711,62 @@
         {
           "nom": "Naissance de Françoise Jéhanno, Bignan, 26 janvier 1805",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a24f7569de/daogrp/0/364"
+        }
+      ]
+    },
+    {
+      "sosa": 136,
+      "prenoms": "Vincent",
+      "nom": "Perrin",
+      "preuve": "acte",
+      "bref": "Père de Pierre, le maçon",
+      "description": "Père de Pierre Perrin, né à Querbra, à Taupont, en 1776. Il est mort avant février 1805.",
+      "sources": [
+        {
+          "nom": "Mariage de Pierre Perrin et Jeanne Lépinay, Taupont, 25 février 1805",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890abad1e/daogrp/0/14"
+        }
+      ]
+    },
+    {
+      "sosa": 137,
+      "prenoms": "Perrine",
+      "nom": "Hamonet",
+      "preuve": "acte",
+      "bref": "Mère de Pierre, le maçon",
+      "description": "Mère de Pierre Perrin, né à Querbra, à Taupont, en 1776. Elle est morte avant février 1805.",
+      "sources": [
+        {
+          "nom": "Mariage de Pierre Perrin et Jeanne Lépinay, Taupont, 25 février 1805",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890abad1e/daogrp/0/14"
+        }
+      ]
+    },
+    {
+      "sosa": 138,
+      "prenoms": "Jean",
+      "nom": "Lépinay",
+      "preuve": "acte",
+      "bref": "Père de Jeanne, du Bois-Hervé",
+      "description": "Père de Jeanne Lépinay, née au Bois-Hervé, à Mohon, en 1774, et de Joseph, né vers 1782. Il est mort avant février 1805.",
+      "sources": [
+        {
+          "nom": "Mariage de Pierre Perrin et Jeanne Lépinay, Taupont, 25 février 1805",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890abad1e/daogrp/0/14"
+        }
+      ]
+    },
+    {
+      "sosa": 139,
+      "prenoms": "Mathurine",
+      "nom": "Boullé",
+      "preuve": "acte",
+      "bref": "Mère de Jeanne, du Bois-Hervé",
+      "description": "Mère de Jeanne Lépinay, née au Bois-Hervé, à Mohon, en 1774. Elle est morte avant février 1805.",
+      "sources": [
+        {
+          "nom": "Mariage de Pierre Perrin et Jeanne Lépinay, Taupont, 25 février 1805",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890abad1e/daogrp/0/14"
         }
       ]
     },
@@ -4019,12 +4086,17 @@
     {
       "sosa": 46,
       "titre": "Le mariage d'Yves Guillo et de Brigitte Maugan",
-      "texte": "Avant 1852, car leur fils Julien a vingt-trois ans en novembre 1875. Il n'est ni dans les tables de Pleugriffet, de 1843 à 1862, ni dans celles de Bignan et de Radenac, de 1843 à 1852. Brigitte est née à Saint-Allouestre : les mariages de Saint-Allouestre sont les prochains à lire."
+      "texte": "Avant 1852, car leur fils Julien a vingt-trois ans en novembre 1875. Il n'est ni dans les tables de Pleugriffet, de 1843 à 1862, ni dans celles de Bignan, de Radenac et de Saint-Allouestre, de 1843 à 1852. Les autres communes voisines restent à lire."
     },
     {
-      "sosa": 68,
-      "titre": "L'acte de mariage de Pierre Perrin et de Jeanne Lépinay",
-      "texte": "La table de Taupont donne la date : le 6 ventôse an 13, soit le 25 février 1805. L'acte reste à lire. Il donnera leurs parents."
+      "sosa": 136,
+      "titre": "Le mariage de Vincent Perrin et de Perrine Hamonet",
+      "texte": "Avant septembre 1776, sans doute à Taupont. Il donnera peut-être leurs parents."
+    },
+    {
+      "sosa": 138,
+      "titre": "Le mariage de Jean Lépinay et de Mathurine Boullé",
+      "texte": "Avant novembre 1774, peut-être à Mohon, où leur fille Jeanne est née."
     },
     {
       "sosa": 6,
@@ -5152,6 +5224,14 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890f0f10f/daogrp/0/18"
     },
     {
+      "date": "25 février 1805",
+      "titre": "Mariage de Pierre Perrin et Jeanne Lépinay",
+      "commune": "Taupont",
+      "dit": "Le 6 ventôse an 13. Pierre, maçon, né à Kerbra le 19 septembre 1776, veuf de Marie Jeanne Thomas, fils de Vincent Perrin et de Perrine Hamonet, tous deux morts. Jeanne, née au Bois-Hervé le 6 novembre 1774, fille de Jean Lépinay et de Mathurine Boullé, morts aussi. Son frère Joseph, vingt-deux ans, est témoin. Seul le marié signe, en haut de la page suivante.",
+      "fichier": "actes/1805-mariage-pierre-perrin-jeanne-lepinay-taupont.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890abad1e/daogrp/0/14"
+    },
+    {
       "date": "30 janvier 1806",
       "titre": "Naissance de Jean François Perrin",
       "commune": "Taupont",
@@ -5914,7 +5994,7 @@
           "sosa": 68,
           "titre": "Jean François Perrin naît onze mois après le mariage de ses parents, en 1806",
           "texte": "Pierre Perrin et Jeanne Lépinay se marient à Taupont le 6 ventôse an 13 du calendrier de la République, soit le 25 février 1805. Leur fils Jean François naît le 30 janvier 1806.",
-          "lien": "actes/1805-mariage-perrin-lepinay-taupont-table.jpg"
+          "lien": "actes/1805-mariage-pierre-perrin-jeanne-lepinay-taupont.jpg"
         }
       ]
     },
@@ -6051,6 +6131,12 @@
           "titre": "La sœur de Jean Jéhanno a un « noble homme » pour parrain, en 1706",
           "texte": "Renée est la fille d'un laboureur de Kerguignas. Son parrain, Guillaume Tanguy, est procureur fiscal de Bignan : il représente le seigneur au tribunal. Le parrain et le père signent tous les deux.",
           "lien": "actes/1706-bapteme-renee-jehanno-bignan.jpg"
+        },
+        {
+          "sosa": 69,
+          "titre": "Jeanne Lépinay naît au Bois-Hervé en 1774, son fils y meurt en 1875",
+          "texte": "Jeanne quitte le Bois-Hervé pour Taupont, où elle se marie en 1805. Son fils Jean François Perrin naît à Taupont et meurt au Bois-Hervé en 1875. Émile Le Cadre, l'arrière-petit-fils de Jeanne, y naît en 1907.",
+          "lien": "actes/1805-mariage-pierre-perrin-jeanne-lepinay-taupont.jpg"
         }
       ]
     },
@@ -6170,6 +6256,12 @@
           "titre": "En 1718, la mère et la marraine du bébé Perrine Charlot portent le même nom",
           "texte": "Perrine Charlot est baptisée à Guégon le 15 janvier 1718. Sa mère s'appelle Perrine Farault et sa marraine aussi. Le bébé reçoit ce prénom.",
           "lien": "actes/1718-bapteme-perrine-charlot-guegon.jpg"
+        },
+        {
+          "sosa": 68,
+          "titre": "À son mariage, en 1805, Pierre Perrin est le seul de la noce à signer",
+          "texte": "Les quatre témoins déclarent ne pas savoir signer. Pierre, le maçon, signe sous le texte, à côté de l'adjoint du maire. Le nom de la mariée n'y est pas. Son fils Jean François sera maçon lui aussi, et signera à son tour.",
+          "lien": "actes/1805-mariage-pierre-perrin-jeanne-lepinay-taupont.jpg"
         }
       ]
     },
