@@ -4910,7 +4910,7 @@
       "date": "6 septembre 1724",
       "titre": "Baptême de Vincente Eveno",
       "commune": "Guégon",
-      "dit": "Page de gauche, deuxième acte. Née le jour même au village des Touches. Fille de Mathurin Eveno et de Jeanne Charlot. Son père signe.",
+      "dit": "Page de gauche, deuxième acte. Née le jour même au village des Touches, fille de Mathurin Eveno et de Jeanne Charlot. Le parrain est « Mathurin Bouricaud fils Yves », la marraine « Perrine Farault fille Julien ». Le curé écrit que tous sont de cette paroisse et ne savent signer, sauf le père et le parrain ; la signature de Mathurin Eveno est au bas de l'acte.",
       "fichier": "actes/1724-bapteme-vincente-eveno-guegon.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/719"
     },
@@ -6457,6 +6457,12 @@
           "titre": "À Guéhenno en 1681, la marraine donne son prénom à l'enfant, et l'acte le dit",
           "texte": "Le dernier jour de juillet 1681, le recteur baptise la fille de Pierre Hervo et de Perrine Le Merle. Il écrit que la marraine, Julienne Guilloux, « lui a imposé le nom de Julienne ». L'enfant a dix jours. Six mois plus tôt, l'autre Julienne Hervo de l'année a reçu le prénom de sa marraine, Julienne Golvet.",
           "lien": "actes/1681-bapteme-julienne-hervo-le-merle-guehenno.jpg"
+        },
+        {
+          "sosa": 1295,
+          "titre": "Le curé de Guégon nomme les gens par leur père : « Perrine Farault fille Julien »",
+          "texte": "Au baptême de Vincente Eveno, en septembre 1724, le parrain est écrit « Mathurin Bouricaud fils Yves » et la marraine « Perrine Farault fille Julien ». Cette marraine est la grand-mère de l'enfant, et la mention « fille Julien » est ce qui la rattache à Julien Farault. Seuls le père et le parrain savent signer.",
+          "lien": "actes/1724-bapteme-vincente-eveno-guegon.jpg"
         }
       ]
     },
@@ -6558,6 +6564,12 @@
           "titre": "Perrine Guého meurt à quatre-vingts ans, et son petit-fils la conduit au cimetière",
           "texte": "Le 21 mars 1732, le curé du Roc-Saint-André écrit qu'elle meurt « en la communion des fidèles », au village de la Touche, âgée de quatre-vingts ans. Elle est enterrée au cimetière le lendemain, devant Julien Oger et deux voisins qui ne savent pas signer. Son âge renvoie à une naissance vers 1652.",
           "lien": "actes/1732-deces-perrine-gueho-le-roc-saint-andre.jpg"
+        },
+        {
+          "sosa": 1291,
+          "titre": "Le recteur de Quily appelle Julienne Esmeraud « honorable femme », et personne ne sait signer",
+          "texte": "Le 7 novembre 1728, elle est enterrée dans le cimetière de l'église, à environ soixante ans, après avoir reçu ses sacrements. Marchent au convoi son mari Guillaume Le Fèvre, son gendre Guillaume Ruaud, François Jan et Julien Alain. Tous déclarent ne pas savoir signer.",
+          "lien": "actes/1728-inhumation-julienne-esmeraud-quily.jpg"
         }
       ]
     },
