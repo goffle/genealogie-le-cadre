@@ -1,5 +1,5 @@
 {
-  "mis_a_jour": "29 décembre 2026",
+  "mis_a_jour": "2026-12-29",
   "personnes": [
     {
       "sosa": 1,
@@ -6199,7 +6199,7 @@
         {
           "sosa": 268,
           "titre": "Joseph Jéhanno a besoin d'un juge pour se marier, en 1769",
-          "texte": "Il a vingt et un ans, et on est mineur jusqu'à vingt-cinq. Le curé attend le décret de la juridiction de la Haye Kerdaniel, et son curateur vient au mariage.",
+          "texte": "Il a vingt et un ans, et on est mineur jusqu'à vingt-cinq. Le curé attend le décret de la juridiction de la Haye Saint-Daniel, et son curateur vient au mariage.",
           "cle": "joseph-jehanno-a-besoin-d-un-juge-pour-se-marier-en-1769",
           "image": "actes/1769-mariage-joseph-jehanno-marguerite-morice-bignan.jpg",
           "legende": "Mariage de Joseph Jéhanno et Marguerite Morice, 27 janvier 1769, Bignan",
@@ -6210,7 +6210,7 @@
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 82",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/82",
-              "passage": "Joseph Jehanno decreté de justice par la jurisdiction de la ba… (?) St Daniel le vingt un decembre dernier"
+              "passage": "Joseph Jehanno decreté de justice par la jurisdiction de La Haye St Daniel le vingt un decembre dernier signé Olivier Groffas(?)"
             },
             {
               "document": "Baptême de Joseph Jéhanno",
@@ -7636,7 +7636,7 @@
               "commune": "Saint-Jean-Brévelay",
               "archives": "Archives du Morbihan, vue 222",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad6ebbe67eec7d063/daogrp/0/222",
-              "passage": "né le dix-septième du même mois"
+              "passage": "né le dixseptiesme dudit mois et an"
             }
           ],
           "confiance": 95,
@@ -7645,7 +7645,7 @@
         {
           "sosa": 10,
           "titre": "La marge de son acte de naissance raconte toute sa vie",
-          "texte": "Alexis Dano naît à la Ville-Sotte le 12 août 1892 à cinq heures du soir. Deux mentions ont été ajoutées plus tard dans la marge : son mariage à la mairie d'Helléan le 3 mai 1921 avec Adrienne Le Glévic, et son décès à Helléan le 8 janvier 1966. C'est de là que viennent ces deux dates.",
+          "texte": "Alexis Dano naît à la Ville-Sotte le 12 août 1892 à cinq heures du soir. Deux mentions ont été ajoutées plus tard dans la marge : son mariage à la mairie d'Helléan avec Adrienne Le Glévic, daté du 3 mai 1931 dans la marge alors que l'acte de mariage est du 3 mai 1921, et son décès à Helléan le 8 janvier 1966. C'est de là que viennent ces deux dates.",
           "cle": "la-marge-de-son-acte-de-naissance-raconte-toute-sa-vie",
           "image": "actes/1892-naissance-alexis-dano-guehenno.jpg",
           "legende": "Naissance d'Alexis Vincent Marie Dano, 13 août 1892, Guéhenno",
@@ -7656,11 +7656,11 @@
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 49",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf4419a270f4527d8/daogrp/0/49",
-              "passage": "contracté mariage à la mairie de Helléan le 3 mai 1921 avec Le Glévic Adrienne Marie Joseph … décédé le 8 janvier 1966 à Helléan"
+              "passage": "contracté mariage à la mairie de Helléan le 3 mai 1931(?) avec Le Glévic Adrienne Marie Joseph … décédé le 8 janvier 1966 à Helléan"
             }
           ],
-          "confiance": 95,
-          "pourquoi": "Les deux mentions marginales sont lues sur l'acte lui-même."
+          "confiance": 85,
+          "pourquoi": "Les deux mentions marginales sont lues sur l'acte lui-même. L'année du mariage y est écrite 1931, alors que le registre d'Helléan donne le 3 mai 1921 : l'une des deux est une erreur de plume, et rien ne dit laquelle."
         },
         {
           "sosa": 21,
@@ -7909,7 +7909,7 @@
               "commune": "Saint-Malo-des-Trois-Fontaines",
               "archives": "Archives du Morbihan, vue 83",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83",
-              "passage": "Les comparants et les témoins ont signé excepté Morvan, Marie et Guillemaud, Vincent qui ont déclaré ne le savoir faire"
+              "passage": "Les comparants et les témoins ont signé à l'exception de Morvan, Marie et Guillemaud, Vincent qui ont déclaré ne le savoir faire"
             },
             {
               "document": "Mariage d'Yves Morvan et Françoise Jéhanno",
@@ -8178,7 +8178,7 @@
               "commune": "Saint-Allouestre",
               "archives": "Archives du Morbihan, vue 77",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755f242b/daogrp/0/77",
-              "passage": "à l'exception de Allanic qui a signé avec nous"
+              "passage": "à l'exception de Allannic qui a signé avec nous"
             }
           ],
           "confiance": 96,
@@ -8499,7 +8499,7 @@
         {
           "sosa": 1024,
           "titre": "Julien Le Cadre meurt dans l'incendie de sa maison, en 1701",
-          "texte": "Le 23 avril 1701, au village de Resto, il est « étouffé du feu et de la fumée de l'incendie et embrasement de sa maison ». Il est enterré deux jours plus tard dans le chœur de l'église.",
+          "texte": "Le 23 avril 1701, au village de Resto, il est « estouffé de la fumée de l'incendie et ambrazement de sa maison ». Il est enterré deux jours plus tard dans le chœur de l'église.",
           "cle": "julien-le-cadre-meurt-dans-l-incendie-de-sa-maison-en-1701",
           "image": "actes/1701-sepulture-julien-le-cadre-saint-jean-brevelay.jpg",
           "legende": "Enterrement de Julien Le Cadre, 25 avril 1701, Saint-Jean-Brévelay",
@@ -8510,7 +8510,7 @@
               "commune": "Saint-Jean-Brévelay",
               "archives": "Archives du Morbihan, vue 383",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta589ad4bf9f8f0397/daogrp/0/383",
-              "passage": "étouffé du feu et de la fumée de l'incendie et embrasement de sa maison"
+              "passage": "par avoir esté estouffé de la fumée de l'incendie et ambrazement de sa maison"
             }
           ],
           "confiance": 97,
@@ -8907,7 +8907,7 @@
               "commune": "Quily",
               "archives": "Archives du Morbihan, vue 288",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/288",
-              "passage": "le corps d'honnorable femme Julienne Esmeraud du village de Crounelay, agée d'environ soixante ans"
+              "passage": "le corps d'honnorable femme Julienne Emeraud du village de Crounelay, âgée d'environ soixante ans"
             }
           ],
           "confiance": 96,
@@ -9545,7 +9545,7 @@
         {
           "sosa": 73,
           "titre": "L'âge de Julienne Perrin est écrit à l'envers à son mariage, en 1815",
-          "texte": "L'acte lui donne « trente ans moins un mois vingt et un jours ». Le compte est juste : née le 25 mars 1785, elle se marie le 4 février 1815.",
+          "texte": "L'acte lui donne « trente ans moins un mois vingt un jours ». Le compte est juste : née le 25 mars 1785, elle se marie le 4 février 1815.",
           "cle": "l-age-de-julienne-perrin-est-ecrit-a-l-envers-a-son-mariage-en-1815",
           "image": "actes/1815-mariage-gicquel-perrin-taupont.jpg",
           "legende": "Mariage de Julien Gicquel et de Julienne Yvonne Perrin, 4 février 1815, Taupont",
@@ -9684,7 +9684,7 @@
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 201",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/201",
-              "passage": "Ces deux derniers enregistrements sont transposés, ils devraient estre enregistré auparavant la sépulture de Michel Danet"
+              "passage": "Ces deux derniers enregistrements sont transposé, ils devroient estre enregistré auparavant la sepulture de Michel Danet"
             }
           ],
           "confiance": 96,
