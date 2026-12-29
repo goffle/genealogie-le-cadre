@@ -3167,7 +3167,7 @@
       "naissance": "3 février 1669",
       "deces": "23 avril 1701",
       "lieu_deces": "Resto, Saint-Jean-Brévelay",
-      "note": "Son mariage lui donne environ dix-huit ans, son enterrement trente. Son baptême de 1669 est le seul trouvé à ce nom dans la paroisse entre 1663 et 1669, et il nomme le même père que le mariage.",
+      "note": "Son mariage lui donne environ dix-huit ans, son enterrement trente. Le registre de la paroisse est lu acte par acte de janvier 1665 à janvier 1666 : aucun Le Cadre n'y est baptisé. Son baptême de 1669 nomme le même père que son mariage.",
       "lieu_naissance": "Saint-Jean-Brévelay"
     },
     {
@@ -9229,7 +9229,7 @@
             }
           ],
           "confiance": 94,
-          "pourquoi": "L'âge déclaré est lu dans le mariage et la vraie date dans le baptême."
+          "pourquoi": "L'âge déclaré est lu dans le mariage et la date dans le baptême de 1669. L'année 1665 du registre est lue acte par acte, de janvier 1665 à janvier 1666, sans aucun Le Cadre baptisé : un Julien plus âgé reste possible dans une année encore non lue."
         },
         {
           "sosa": 128,
