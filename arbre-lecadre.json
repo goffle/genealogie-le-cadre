@@ -4535,7 +4535,7 @@
       "date": "6 février 1681",
       "titre": "Baptême de Julienne Hervo, fille de François",
       "commune": "Guéhenno",
-      "dit": "En bas de la page de gauche. Fille de François Hervo et d'une femme Golvet : le curé a laissé un blanc à la place de son prénom. C'est la première des deux Julienne Hervo de 1681.",
+      "dit": "En bas de la page de gauche. Fille de François Hervo ; le curé écrit « née du mariage de François Hervo et de », puis passe au parrain sans nommer la mère. La marraine est Julienne Golvet, qui donne son prénom à l'enfant. C'est la première des deux Julienne Hervo de 1681.",
       "fichier": "actes/1681-bapteme-julienne-hervo-golvet-guehenno.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta4e124e76a32b1a81/daogrp/0/10"
     },
@@ -4551,7 +4551,7 @@
       "date": "31 juillet 1681",
       "titre": "Baptême de Julienne Hervo, fille de Pierre",
       "commune": "Guéhenno",
-      "dit": "Page de droite, deuxième acte. Fille de Pierre Hervo et de Perrine Le Merle. C'est la deuxième Julienne Hervo baptisée à Guéhenno la même année.",
+      "dit": "Page de droite, deuxième acte. « Le dernier jour de juillet 1681 a été baptisée par moi soussigné recteur une fille née de Pierre Hervo et de Perrine Le Merle ; parrain Jean Luque, marraine Julienne Guilloux, qui lui a imposé le nom de Julienne, et âgée de dix jours. » Les parents ne signent pas.",
       "fichier": "actes/1681-bapteme-julienne-hervo-le-merle-guehenno.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta4e124e76a32b1a81/daogrp/0/14"
     },
@@ -6386,6 +6386,12 @@
           "titre": "Une marraine Estoré revient dans deux familles de l'arbre, en 1699 et en 1711",
           "texte": "En 1711, la marraine de Julienne Dano, à Guéhenno, est Julienne Estoré du bourg. En 1699, celle de Pierre Le Cadre, à Saint-Jean-Brévelay, est Jacquette Estoré. Les deux paroisses se touchent.",
           "lien": "actes/1711-bapteme-julienne-dano-guehenno.jpg"
+        },
+        {
+          "sosa": 641,
+          "titre": "À Guéhenno en 1681, la marraine donne son prénom à l'enfant, et l'acte le dit",
+          "texte": "Le dernier jour de juillet 1681, le recteur baptise la fille de Pierre Hervo et de Perrine Le Merle. Il écrit que la marraine, Julienne Guilloux, « lui a imposé le nom de Julienne ». L'enfant a dix jours. Six mois plus tôt, l'autre Julienne Hervo de l'année a reçu le prénom de sa marraine, Julienne Golvet.",
+          "lien": "actes/1681-bapteme-julienne-hervo-le-merle-guehenno.jpg"
         }
       ]
     },
@@ -6600,6 +6606,12 @@
           "titre": "Le recteur de Guéhenno oublie d'écrire à temps le baptême de Louis Dano, en 1714",
           "texte": "Il l'ajoute après un enterrement, avec un autre acte. En dessous, il s'explique : « Ces deux derniers enregistrements sont transposés. »",
           "lien": "actes/1714-bapteme-louis-dano-guehenno.jpg"
+        },
+        {
+          "sosa": 641,
+          "titre": "Le curé de Guéhenno oublie le nom de la mère au milieu de sa phrase",
+          "texte": "Le 6 février 1681, il écrit que l'enfant est née du mariage de François Hervo « et de », puis passe au parrain. La mère n'est jamais nommée. C'est l'un des deux baptêmes qui pourraient être celui de la Julienne Hervo de notre arbre.",
+          "lien": "actes/1681-bapteme-julienne-hervo-golvet-guehenno.jpg"
         }
       ]
     },
