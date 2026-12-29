@@ -6216,6 +6216,18 @@
           "titre": "Au Roc-Saint-André il n'y a pas de curé : c'est le recteur de Quily qui marie",
           "texte": "Le 23 février 1675, l'acte dit que Laurent Oger est « de la trêve du Roc Saint-André » et Perrine Guého « de la paroisse de Guillac », et que la bénédiction est donnée par missire Alain Guillonet, recteur de Quily. Le mariage de ses parents, en 1650, appelle déjà le Roc une trêve. Laurent a dix-sept ans.",
           "lien": "actes/1675-mariage-oger-gueho-guillac.jpg"
+        },
+        {
+          "sosa": 2590,
+          "titre": "Le recteur de Guégon marie plusieurs couples dans le même acte, en février 1680",
+          "texte": "L'acte de Julien Farault et Mathurine Le Douarin, le 27 février 1680, est suivi sans respirer d'un autre couple de la même paroisse, puis d'un autre. L'inventaire des archives explique l'usage : quand il y avait urgence, à l'approche du carême par exemple, une seule messe mariait plusieurs couples.",
+          "lien": "actes/1680-mariage-farault-le-douarin-guegon.jpg"
+        },
+        {
+          "sosa": 512,
+          "titre": "À Guéhenno, les fiançailles sont un acte à part, trois semaines avant le mariage",
+          "texte": "Le 27 janvier 1792, le curé écrit « en face d'église les mutuelles promesses de futur mariage » entre Simon Le Cadre et Jeanne Merlet. Le mariage est célébré le 17 février. Trois autres couples de la paroisse se fiancent sur la même page ce mois-là. Jeanne Merlet signe les deux actes, Simon ne sait pas signer.",
+          "lien": "actes/1792-fiancailles-simon-le-cadre-jeanne-merlet-guehenno.jpg"
         }
       ]
     },
@@ -6537,6 +6549,12 @@
           "titre": "Taupont s'écrivait Tauppont en 1399",
           "texte": "Le dictionnaire des lieux donne les deux plus vieilles formes du nom, Tauppont en 1399 et Taulpont en 1426. La paroisse dépendait du doyenné de Lanouée, et son prieuré Saint-Nicolas, appelé aussi Saint-Golven, appartenait à l'abbaye de Saint-Gildas-de-Rhuys. C'est la paroisse des Perrin, au village de Querbra.",
           "lien": "actes/1870-taupont-dictionnaire.jpg"
+        },
+        {
+          "sosa": 645,
+          "titre": "À Quily, en 1695, le recteur écrit « mille six cent nonante cinq »",
+          "texte": "Le baptême de Marie Lefeuvre, le 30 mars 1695, commence par cette date écrite à la façon de l'Ouest. Le recteur note qu'elle est née le jour même, du légitime mariage de Guillaume Le Fèvre et de Julienne Esmeraud. Son grand-père Pierre Esmeraud est présent et c'est la seule signature de l'acte avec celle du recteur.",
+          "lien": "actes/1695-bapteme-marie-lefeuvre-quily.jpg"
         }
       ]
     },
@@ -6650,6 +6668,24 @@
           "titre": "À Saint-Jean-Brévelay, le curé note qui chaque mort laisse derrière lui",
           "texte": "Sur la page du baptême de Julien Le Cadre, en février 1669, deux enterrements sont écrits à côté. Le curé termine chacun par la même formule : le défunt « a laissé hoirs de corps », puis il nomme ces héritiers, un fils, un gendre, un beau-frère. C'est ainsi qu'un enterrement donne une famille entière.",
           "lien": "actes/1669-bapteme-julien-le-cadre-saint-jean-brevelay.jpg"
+        },
+        {
+          "sosa": 1288,
+          "titre": "Laurent Oger est enterré dans l'église du Roc-Saint-André, et non au cimetière",
+          "texte": "Il meurt le 5 avril 1718 au bourg du Roc, à soixante ans, après avoir reçu ses sacrements. Son corps est mis en terre le lendemain dans l'église même. Trois hommes du bourg assistent, aucun ne sait signer.",
+          "lien": "actes/1718-deces-laurent-oger-le-roc-saint-andre.jpg"
+        },
+        {
+          "sosa": 646,
+          "titre": "À sa mort, Mathurin Eveno est dit époux d'une autre femme que la nôtre",
+          "texte": "Il est enterré au cimetière de Guégon le 25 avril 1770, à soixante-cinq ans, du village de Maguéro. Le curé l'écrit « époux d'Anne Robert ». Jeanne Charlot, la mère de ses enfants, a été inhumée dans la même paroisse en 1751 : il s'est donc remarié entre les deux. Son âge renvoie à une naissance vers 1705.",
+          "lien": "actes/1770-inhumation-mathurin-eveno-guegon.jpg"
+        },
+        {
+          "sosa": 644,
+          "titre": "Le curé de Guégon écrit « laboureurs » au pluriel, pour le mari et la femme",
+          "texte": "Julien Oger meurt au bourg de Guégon le 1er mars 1779, à soixante-deux ans, et il est enterré le lendemain au cimetière. L'acte le dit « époux de Vincente Eveno, laboureurs du bourg » : le métier est écrit pour le couple, pas pour lui seul. Son âge renvoie à une naissance vers 1717.",
+          "lien": "actes/1779-deces-julien-oger-guegon.jpg"
         }
       ]
     },
