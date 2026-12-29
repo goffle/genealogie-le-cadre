@@ -7853,11 +7853,12 @@
               "date": "1907-01-23",
               "commune": "Saint-Malo-des-Trois-Fontaines",
               "archives": "Archives du Morbihan, vue 72",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880168ca5/daogrp/0/72"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880168ca5/daogrp/0/72",
+              "passage": "ACTE DE NAISSANCE de Le Cadre Émile Joseph Jean Marie, né au Bois-Hervé commune de St Malo des trois fontaines … fils légitime de Le Cadre Joseph Marie âgé de quarante ans, profession de cultivateur, et de Perrin Marie Françoise"
             }
           ],
-          "confiance": 25,
-          "pourquoi": "L'acte de 1907 donne bien Émile Joseph Jean Marie Le Cadre, mais son père y est Joseph Marie : aucun acte lu ne montre trois Émile de suite, donc rien ne prouve la suite annoncée."
+          "confiance": 50,
+          "pourquoi": "L'arrière-grand-père Émile est lu dans son acte de naissance de 1907. Le grand-père Émile vient du fichier des décès de l'INSEE. Le père Émile est dit par la famille, sans document. Le lien entre l'arrière-grand-père et le grand-père est un rapprochement probable, pas un acte lu : c'est le maillon le plus faible."
         },
         {
           "sosa": 67,
