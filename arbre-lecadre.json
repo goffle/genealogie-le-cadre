@@ -1008,7 +1008,7 @@
       "nom": "Perrin",
       "preuve": "acte",
       "bref": "Laboureur à Querbra, il sait signer",
-      "description": "Laboureur à Querbra, à Taupont. Il a trente ans à la naissance de son fils Jean François, en janvier 1806, et il signe l'acte. Il est déjà mort en août 1875.",
+      "description": "Laboureur à Querbra, à Taupont. Il épouse Jeanne Lépinay le 25 février 1805. Il a trente ans à la naissance de son fils Jean François, en janvier 1806, et il signe l'acte. Il est déjà mort en août 1875.",
       "sources": [
         {
           "nom": "Naissance de Jean François Perrin, Taupont, 30 janvier 1806",
@@ -1017,10 +1017,15 @@
         {
           "nom": "Décès de Jean François Perrin, Saint-Malo-des-Trois-Fontaines, 20 août 1875",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/19"
+        },
+        {
+          "nom": "Table des mariages de Taupont, 1802-1812",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890f0f10f/daogrp/0/18"
         }
       ],
       "naissance": "vers 1776",
-      "metier": "Laboureur"
+      "metier": "Laboureur",
+      "mariage": "25 février 1805, Taupont"
     },
     {
       "sosa": 69,
@@ -1037,9 +1042,13 @@
         {
           "nom": "Décès de Jean François Perrin, Saint-Malo-des-Trois-Fontaines, 20 août 1875",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/19"
+        },
+        {
+          "nom": "Table des mariages de Taupont, 1802-1812",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890f0f10f/daogrp/0/18"
         }
       ],
-      "note": "Son nom est écrit Lepinet à la naissance de son fils et Lépinay au décès de celui-ci."
+      "note": "Son nom est écrit Lépinet à son mariage et à la naissance de son fils, et Lépinay au décès de celui-ci."
     },
     {
       "sosa": 70,
@@ -4014,8 +4023,8 @@
     },
     {
       "sosa": 68,
-      "titre": "Le mariage de Pierre Perrin et de Jeanne Lépinay",
-      "texte": "Avant 1806, sans doute à Taupont. Il donnera leurs parents. Les tables de Taupont sont à lire de 1792 à 1812."
+      "titre": "L'acte de mariage de Pierre Perrin et de Jeanne Lépinay",
+      "texte": "La table de Taupont donne la date : le 6 ventôse an 13, soit le 25 février 1805. L'acte reste à lire. Il donnera leurs parents."
     },
     {
       "sosa": 6,
@@ -5135,6 +5144,14 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a24f7569de/daogrp/0/364"
     },
     {
+      "date": "25 février 1805",
+      "titre": "Mariage de Pierre Perrin et Jeanne Lépinay (table)",
+      "commune": "Taupont",
+      "dit": "Ligne de la table des mariages, un peu plus bas que le milieu : « Perrin Pierre avec Jeanne Lépinet », le 6 ventôse an 13. La table ne donne pas les parents.",
+      "fichier": "actes/1805-mariage-perrin-lepinay-taupont-table.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890f0f10f/daogrp/0/18"
+    },
+    {
       "date": "30 janvier 1806",
       "titre": "Naissance de Jean François Perrin",
       "commune": "Taupont",
@@ -5892,6 +5909,12 @@
           "titre": "Jeanne Le Roch a besoin d'un juge pour se marier, en 1683",
           "texte": "L'acte lui donne dix-sept ans et dit que son mariage est « décrété » par une juridiction. C'est la seule des cinq mariées du jour dans ce cas.",
           "lien": "actes/1683-mariage-julien-le-cadre-jeanne-le-roch-saint-jean-brevelay.jpg"
+        },
+        {
+          "sosa": 68,
+          "titre": "Jean François Perrin naît onze mois après le mariage de ses parents, en 1806",
+          "texte": "Pierre Perrin et Jeanne Lépinay se marient à Taupont le 6 ventôse an 13 du calendrier de la République, soit le 25 février 1805. Leur fils Jean François naît le 30 janvier 1806.",
+          "lien": "actes/1805-mariage-perrin-lepinay-taupont-table.jpg"
         }
       ]
     },
