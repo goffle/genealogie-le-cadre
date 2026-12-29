@@ -5956,6 +5956,14 @@
       "dit": "Émile Le Cadre, couvreur, épouse Berthe Marie Françoise Gicquel, lingère, née à Guillac le 27 décembre 1904, fille de Jean Marie Gicquel et de Françoise Martin, cultivateurs au Bois-Hervé.",
       "fichier": "actes/1928-mariage-le-cadre-gicquel-saint-malo-des-trois-fontaines.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta3028f30326eaa59b/daogrp/0/119"
+    },
+    {
+      "date": "18 septembre 1665",
+      "titre": "Baptême de Joseph Le Tolguenner",
+      "commune": "Saint-Jean-Brévelay",
+      "dit": "Fils de Jan Le Tolguenner et d'Ysabeau Le Gouariz, né la veille. Jean Le Cadre est parrain, Guillemette Gillet marraine. Le prêtre écrit « fille légitime » pour un garçon.",
+      "fichier": "actes/1665-bapteme-joseph-le-tolguenner-saint-jean-brevelay.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad6ebbe67eec7d063/daogrp/0/367"
     }
   ],
   "faits": [
@@ -8496,7 +8504,7 @@
         {
           "sosa": 2048,
           "titre": "En 1666, le parrain de Guillaume Le Cadre signe l'acte, alors que le père ne sait pas écrire",
-          "texte": "Le 7 février 1666, à Saint-Jean-Brévelay, le prêtre Louis Loric baptise Guillaume Le Cadre, né la veille, de Jean Le Cadre et de Perrine Conan. Le parrain, Guillaume Conan, écrit son nom sous l'acte. Jean Le Cadre ne signe aucun des actes de ses enfants. Le prêtre, lui, écrit « fille légitime » pour un garçon.",
+          "texte": "Le 7 février 1666, à Saint-Jean-Brévelay, le prêtre Louis Loric baptise Guillaume Le Cadre, né la veille, de Jean Le Cadre et de Perrine Conan. Le parrain, Guillaume Conan, écrit son nom sous l'acte. Jean Le Cadre ne signe aucun des actes de ses enfants. L'acte dit « fille légitime » pour un garçon : les prêtres de cette paroisse écrivent « fille » de routine, même pour les garçons, et le 31 octobre 1665 l'un d'eux barre le mot après l'avoir écrit.",
           "cle": "en-1666-le-parrain-de-guillaume-le-cadre-signe-lacte-alors-que-le-pere",
           "image": "actes/1666-bapteme-guillaume-le-cadre-saint-jean-brevelay.jpg",
           "legende": "Baptême de Guillaume Le Cadre, 7 février 1666, Saint-Jean-Brévelay",
@@ -8508,10 +8516,18 @@
               "archives": "Archives du Morbihan, vue 375",
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad6ebbe67eec7d063/daogrp/0/375",
               "passage": "le cadre né le sixiesme jour du mesme mois et an, fille legitime de Jan et de Perrine Conan ses père et mère, ont esté parain et maraine Guillaume Conan, Isabelle Le Gouarin"
+            },
+            {
+              "document": "Baptême de Joseph Le Tolguenner",
+              "date": "1665-09-18",
+              "commune": "Saint-Jean-Brévelay",
+              "archives": "Archives du Morbihan, vue 367",
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad6ebbe67eec7d063/daogrp/0/367",
+              "passage": "baptisé Joseph Le Tolguenner né le 17e jour desdits mois et an, fille legitime de Jan Le Tolguenner et d'Ysabeau Le Gouariz ses père et mère, ont esté parain et maraine Jan Le Cadre et Guillemette Gillet"
             }
           ],
           "confiance": 92,
-          "pourquoi": "La signature « Guillaume Conan » est écrite sous l'acte, à côté de celle du prêtre. Le mot « fille » est bien celui du registre, relu à fort grossissement."
+          "pourquoi": "La signature « Guillaume Conan » est écrite sous l'acte, à côté de celle du prêtre. Le mot « fille » est bien celui du registre : on le retrouve pour Joseph Le Tolguenner le 18 septembre 1665 et barré pour Guillaume Vally le 31 octobre 1665."
         }
       ]
     },
@@ -10457,6 +10473,34 @@
           ],
           "confiance": 94,
           "pourquoi": "L'acte de 1857 nomme le village ; le rapprochement avec 1892 est le nom du lieu."
+        },
+        {
+          "sosa": 2048,
+          "titre": "En septembre 1665, Jean Le Cadre est parrain du fils des Le Tolguenner, et cinq mois plus tard leur mère est marraine de son fils",
+          "texte": "Le 18 septembre 1665, à Saint-Jean-Brévelay, Jean Le Cadre tient sur les fonts Joseph, le fils de Jan Le Tolguenner et d'Ysabeau Le Gouariz. Le 7 février 1666, c'est Isabelle Le Gouarin qui est marraine de son propre fils Guillaume. Les deux familles se rendent donc la place de parrain à cinq mois d'écart.",
+          "cle": "en-septembre-1665-jean-le-cadre-est-parrain-du-fils-des-le-tolguenner",
+          "image": "actes/1665-bapteme-joseph-le-tolguenner-saint-jean-brevelay.jpg",
+          "legende": "Baptême de Joseph Le Tolguenner, 18 septembre 1665, Saint-Jean-Brévelay",
+          "sources": [
+            {
+              "document": "Baptême de Joseph Le Tolguenner",
+              "date": "1665-09-18",
+              "commune": "Saint-Jean-Brévelay",
+              "archives": "Archives du Morbihan, vue 367",
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad6ebbe67eec7d063/daogrp/0/367",
+              "passage": "baptisé Joseph Le Tolguenner né le 17e jour desdits mois et an, fille legitime de Jan Le Tolguenner et d'Ysabeau Le Gouariz ses père et mère, ont esté parain et maraine Jan Le Cadre et Guillemette Gillet"
+            },
+            {
+              "document": "Baptême de Guillaume Le Cadre",
+              "date": "1666-02-07",
+              "commune": "Saint-Jean-Brévelay",
+              "archives": "Archives du Morbihan, vue 375",
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad6ebbe67eec7d063/daogrp/0/375",
+              "passage": "ont esté parain et maraine Guillaume Conan, Isabelle Le Gouarin"
+            }
+          ],
+          "confiance": 85,
+          "pourquoi": "Les deux actes se lisent sans peine. « Ysabeau Le Gouariz » et « Isabelle Le Gouarin » sont deux façons d'écrire le même nom dans la même paroisse à cinq mois d'écart, mais rien dans les actes ne dit que c'est la même femme."
         }
       ]
     },
