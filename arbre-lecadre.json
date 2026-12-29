@@ -560,8 +560,12 @@
       "lieu_deces": "Bois-Hervé, Saint-Malo-des-Trois-Fontaines",
       "preuve": "acte",
       "bref": "Morte trois ans avant le mariage de sa fille",
-      "note": "Son nom est écrit Prêteseille à son décès et Prêtseille à celui de son mari.",
+      "note": "Son nom est écrit Presteseil à sa naissance, Prêteseille à son décès et Prêtseille à celui de son mari.",
       "sources": [
+        {
+          "nom": "Naissance de Marie Anne Prêteseille, Mohon, 16 septembre 1817",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c997fcf/daogrp/0/29"
+        },
         {
           "nom": "Acte de mariage Le Cadre – Perrin, Saint-Malo-des-Trois-Fontaines, 11 janvier 1893",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83"
@@ -579,10 +583,10 @@
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/88"
         }
       ],
-      "description": "Cultivatrice au Bois-Hervé, née à Mohon. Elle a quarante-cinq ans à la naissance de sa fille Marie Françoise, en 1862. Elle meurt au Bois-Hervé le 17 janvier 1890, à dix heures du soir, trois ans avant le mariage de sa fille.",
+      "description": "Née à minuit au Bois-Hervé, déclarée le 16 septembre 1817 à Mohon. Cultivatrice, elle a quarante-quatre ans à la naissance de sa fille Marie Françoise, en 1862. Elle meurt au Bois-Hervé le 17 janvier 1890, à dix heures du soir, trois ans avant le mariage de sa fille.",
       "metier": "Cultivatrice",
-      "naissance": "vers 1816",
-      "lieu_naissance": "Mohon"
+      "naissance": "16 septembre 1817",
+      "lieu_naissance": "Bois-Hervé, Mohon"
     },
     {
       "sosa": 36,
@@ -948,24 +952,34 @@
       "prenoms": "Thomas",
       "nom": "Prêteseille",
       "preuve": "acte",
-      "bref": "Mort avant 1890",
-      "description": "Père de Marie Anne, née à Mohon vers 1816. Il est déjà mort en janvier 1890.",
+      "bref": "Laboureur au Bois-Hervé",
+      "description": "Laboureur au Bois-Hervé, alors sur la commune de Mohon. Il a trente-neuf ans à la naissance de sa fille Marie Anne, en septembre 1817. Il ne sait pas signer. Il est déjà mort en janvier 1890.",
       "sources": [
+        {
+          "nom": "Naissance de Marie Anne Prêteseille, Mohon, 16 septembre 1817",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c997fcf/daogrp/0/29"
+        },
         {
           "nom": "Décès de Marie Anne Prêteseille, Saint-Malo-des-Trois-Fontaines, 18 janvier 1890",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/88"
         }
-      ]
+      ],
+      "naissance": "vers 1778",
+      "metier": "Laboureur"
     },
     {
       "sosa": 71,
-      "prenoms": "Marie Anne",
-      "nom": "Peltes",
+      "prenoms": "Marie Françoise",
+      "nom": "Peillet",
       "preuve": "acte",
-      "bref": "Morte avant 1890",
-      "description": "Mère de Marie Anne Prêteseille, née à Mohon vers 1816. Elle est déjà morte en janvier 1890.",
-      "note": "Son nom se lit mal. L'orthographe reste à confirmer.",
+      "bref": "Du Bois-Hervé",
+      "description": "Femme de Thomas Prêteseille, laboureur au Bois-Hervé. Elle y met au monde Marie Anne en septembre 1817. Elle est déjà morte en janvier 1890.",
+      "note": "À la naissance de sa fille, elle s'appelle Marie Françoise Peillet. Au décès de sa fille, elle est nommée Marie Anne, avec un nom qui se lit mal.",
       "sources": [
+        {
+          "nom": "Naissance de Marie Anne Prêteseille, Mohon, 16 septembre 1817",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c997fcf/daogrp/0/29"
+        },
         {
           "nom": "Décès de Marie Anne Prêteseille, Saint-Malo-des-Trois-Fontaines, 18 janvier 1890",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/88"
@@ -3762,11 +3776,6 @@
       "texte": "À Taupont, vers 1806. La table de 1802 à 1812 reste à lire. Elle dira qui sont Pierre Perrin et Jeanne Lépinay."
     },
     {
-      "sosa": 71,
-      "titre": "La naissance de Marie Anne Prêteseille",
-      "texte": "À Mohon, vers 1816. La table de 1813 à 1822 reste à lire. L'acte donnera le vrai nom de sa mère, qui se lit mal à son décès."
-    },
-    {
       "sosa": 22,
       "titre": "La naissance et le décès de Pierre Le Glévic",
       "texte": "Né le 6 janvier 1845 et mort le 4 juillet 1904 à Saint-Allouestre. Les deux actes restent à lire."
@@ -4884,6 +4893,14 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c97e984/daogrp/0/14"
     },
     {
+      "date": "16 septembre 1817",
+      "titre": "Naissance de Marie Anne Prêteseille",
+      "commune": "Mohon",
+      "dit": "Née à minuit au Bois-Hervé, fille de Thomas Presteseil, 39 ans, laboureur, et de Marie Françoise Peillet. Ni le père ni les deux témoins ne savent signer.",
+      "fichier": "actes/1817-naissance-marie-anne-preteseille-mohon.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c997fcf/daogrp/0/29"
+    },
+    {
       "date": "15 mars 1822",
       "titre": "Décès de Perrine Le Cloirec",
       "commune": "Saint-Jean-Brévelay",
@@ -5191,7 +5208,7 @@
       "date": "18 janvier 1890",
       "titre": "Décès de Marie Anne Prêteseille",
       "commune": "Saint-Malo-des-Trois-Fontaines",
-      "dit": "Acte 1. Née à Mohon, veuve de Jean François Perrin, elle meurt la veille au Bois-Hervé, à dix heures du soir. Elle est fille de Thomas Prêteseille. Le nom de sa mère se lit mal, sans doute Peltes.",
+      "dit": "Acte 1. Née à Mohon, veuve de Jean François Perrin, elle meurt la veille au Bois-Hervé, à dix heures du soir. Elle est fille de Thomas Prêteseille. Le nom de sa mère, Peillet, y est mal écrit.",
       "fichier": "actes/1890-deces-marie-anne-preteseille-saint-malo.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/88"
     },
@@ -5497,6 +5514,11 @@
           "sosa": 42,
           "titre": "Mathurin Charlo est déclaré onze semaines après sa naissance, en 1826",
           "texte": "Il naît à Lilérent le 19 mars à onze heures du soir. Son père Gilles ne va à la mairie de Guéhenno que le 3 juin."
+        },
+        {
+          "sosa": 35,
+          "titre": "Marie Anne Prêteseille naît et meurt au Bois-Hervé, dans deux communes différentes",
+          "texte": "En 1817, sa naissance au Bois-Hervé est déclarée à Mohon. En 1890, sa mort au Bois-Hervé est déclarée à Saint-Malo-des-Trois-Fontaines."
         }
       ]
     },
