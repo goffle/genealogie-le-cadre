@@ -820,20 +820,25 @@
       "sosa": 46,
       "nom": "Guillo",
       "deces": "23 novembre 1875",
-      "lieu_deces": "Saint-Allouestre",
-      "description": "Laboureur à Réguémiant, à Pleugriffet. Il a quarante et un ans à la naissance de sa fille Marie Julienne, en février 1858. Il ne sait pas signer. Il meurt à Saint-Allouestre le 23 novembre 1875, douze ans avant le mariage de Marie Julienne.",
+      "lieu_deces": "Kerbernard, Saint-Allouestre",
+      "description": "Né à Bignan. Laboureur à Réguémiant, à Pleugriffet, à la naissance de sa fille Marie Julienne, en février 1858. Il ne sait pas signer. Il meurt à Kerbernard, à Saint-Allouestre, le 23 novembre 1875 à cinq heures du matin, à cinquante-neuf ans. Son fils Julien, vingt-trois ans, déclare sa mort.",
       "preuve": "acte",
       "prenoms": "Yves",
       "sources": [
+        {
+          "nom": "Décès d'Yves Guillo, Saint-Allouestre, 23 novembre 1875",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544887558aa0c/daogrp/0/21"
+        },
         {
           "nom": "Naissance de Marie Julienne Guillo, Pleugriffet, 10 février 1858",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488428bce0d/daogrp/0/9"
         }
       ],
-      "naissance": "vers 1817",
+      "naissance": "vers 1816",
       "metier": "Laboureur",
       "bref": "Laboureur à Réguémiant",
-      "note": "Son nom est écrit Guillot en 1858 et Guillo en 1887."
+      "note": "Son nom est écrit Guillot en 1858 et Guillo en 1887.",
+      "lieu_naissance": "Bignan"
     },
     {
       "sosa": 47,
@@ -1393,6 +1398,35 @@
         {
           "nom": "Décès de Mathurin Le Hazif, Saint-Allouestre, 20 avril 1836",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757c39f4/daogrp/0/39"
+        }
+      ]
+    },
+    {
+      "sosa": 92,
+      "prenoms": "Mathurin",
+      "nom": "Guillo",
+      "preuve": "acte",
+      "bref": "Son fils est né à Bignan",
+      "description": "Père d'Yves Guillo, né à Bignan vers 1816. Il est mort avant novembre 1875.",
+      "sources": [
+        {
+          "nom": "Décès d'Yves Guillo, Saint-Allouestre, 23 novembre 1875",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544887558aa0c/daogrp/0/21"
+        }
+      ]
+    },
+    {
+      "sosa": 93,
+      "prenoms": "Marie",
+      "nom": "Nogray",
+      "preuve": "acte",
+      "bref": "Son fils est né à Bignan",
+      "description": "Mère d'Yves Guillo, né à Bignan vers 1816. Elle est morte avant novembre 1875.",
+      "note": "La première lettre du nom est difficile à lire sur l'acte de 1875.",
+      "sources": [
+        {
+          "nom": "Décès d'Yves Guillo, Saint-Allouestre, 23 novembre 1875",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544887558aa0c/daogrp/0/21"
         }
       ]
     },
@@ -3905,7 +3939,7 @@
     {
       "sosa": 46,
       "titre": "Le mariage d'Yves Guillo et de Brigitte Maugan",
-      "texte": "À Pleugriffet, avant 1858. Les tables de 1843 à 1852 restent à lire."
+      "texte": "Avant 1852, car leur fils Julien a vingt-trois ans en novembre 1875. Il n'est pas dans les tables de Pleugriffet, de 1843 à 1862. Yves est né à Bignan : c'est la première commune à lire."
     },
     {
       "sosa": 68,
@@ -5332,6 +5366,14 @@
       "dit": "Acte 19. Maçon, né à Taupont, soixante-neuf ans. Il est fils de Pierre Perrin et de Jeanne Lépinay. Son fils Pierre Marie, maçon lui aussi, déclare sa mort et signe.",
       "fichier": "actes/1875-deces-jean-francois-perrin-saint-malo.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/19"
+    },
+    {
+      "date": "23 novembre 1875",
+      "titre": "Décès d'Yves Guillo",
+      "commune": "Saint-Allouestre",
+      "dit": "Acte 18. Né à Bignan, 59 ans, laboureur, mari de Brigitte Maugan. Il est mort le jour même à cinq heures du matin à Kerbernard. Fils des défunts Mathurin et Marie Nogray. Déclaré par son fils Julien, 23 ans.",
+      "fichier": "actes/1875-deces-yves-guillo-saint-allouestre.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544887558aa0c/daogrp/0/21"
     },
     {
       "date": "7 octobre 1879",
