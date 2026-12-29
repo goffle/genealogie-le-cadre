@@ -4253,6 +4253,11 @@
       "sosa": 2584,
       "titre": "L'année de la charge de fabrique de Vincent Eveno",
       "texte": "La page porte « mille six cent soixante et huict », ce qui ferait 1668, alors que l'acte est classé en 1678. Il faut relire la ligne entière et le haut de la page sur le site du Morbihan."
+    },
+    {
+      "sosa": 1031,
+      "titre": "La famille de Barbe Moréac, à Bignan",
+      "texte": "Son acte de mariage de 1704 nomme son frère Mathurin Moréac et son oncle Thomas Cadoret. Elle a vingt-deux ans, donc née vers 1682. Les baptêmes de Bignan de 1680 à 1684 restent à lire, en cherchant un couple Moréac × Cadoret."
     }
   ],
   "parcours": [],
@@ -4700,7 +4705,7 @@
       "date": "29 janvier 1704",
       "titre": "Mariage de Jacques Jeffredo et Barbe Moréac",
       "commune": "Saint-Jean-Brévelay",
-      "dit": "Registre de la paroisse, page de droite. Ils ont vingt-deux ans tous les deux. Elle est de Bignan. Julien et Pierre Jeffredo, oncles du marié, sont témoins.",
+      "dit": "Registre de la paroisse, page de droite. Bans les 6, 13 et 20 janvier. Ils ont vingt-deux ans tous les deux ; elle est de Bignan. Le curé écrit que le mariage a été autorisé par deux juridictions de châtellenie, « comme il est dû », certificats à l'appui. Sont présents Julien et Pierre Jeffredo, oncles du marié, Thomas Cadoret, oncle de la mariée, et Mathurin Moréac, son frère. Aucun ne signe.",
       "fichier": "actes/1704-mariage-jacques-jeffredo-barbe-moreac-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta589ad4bf9f8f0397/daogrp/0/435"
     },
@@ -6106,6 +6111,12 @@
           "titre": "Le mariage de Vincent Perrin et de Perrine Hamonet est annoncé trois dimanches de suite, en 1775",
           "texte": "Le curé de Taupont lit les annonces à la grand-messe, les 5, 12 et 19 février. Vincent est de Taupont et Perrine est de La Grée-Saint-Laurent. Le 19 février, il annonce aussi quatorze autres mariages.",
           "lien": "actes/1775-annonces-mariage-perrin-hamonet-taupont.jpg"
+        },
+        {
+          "sosa": 1031,
+          "titre": "Marier un garçon de Saint-Jean-Brévelay et une fille de Bignan demande le certificat de deux justices",
+          "texte": "En janvier 1704, le curé publie les bans trois dimanches de suite, puis note que le mariage a été autorisé par les juridictions des deux châtellenies dont dépendent les mariés, sur certificat de chacune. À la fin de l'acte, quatre parents sont là : deux oncles Jeffredo, l'oncle Thomas Cadoret et le frère Mathurin Moréac. Aucun ne sait signer.",
+          "lien": "actes/1704-mariage-jacques-jeffredo-barbe-moreac-saint-jean-brevelay.jpg"
         }
       ]
     },
@@ -6260,6 +6271,12 @@
           "titre": "À son mariage, en 1805, la date de naissance de Jeanne Lépinay est juste au jour près",
           "texte": "L'acte de mariage la dit née le 6 novembre 1774. Le registre de baptême de Mohon donne la même date, trente ans plus tôt.",
           "lien": "actes/1774-bapteme-jeanne-lepinay-mohon.jpg"
+        },
+        {
+          "sosa": 2048,
+          "titre": "André Le Cadre est baptisé le lendemain de sa naissance, et porte le prénom de son parrain",
+          "texte": "Le recteur de Saint-Jean-Brévelay écrit, le 18 septembre 1660, qu'il baptise André Le Cadre, né le dix-septième du même mois, fils de Jean Le Cadre et de Perrine Conan. Le parrain s'appelle André Le Cadre lui aussi. C'est le plus ancien des Le Cadre de l'arbre à porter un prénom lu dans un registre.",
+          "lien": "actes/1660-bapteme-andre-le-cadre-saint-jean-brevelay.jpg"
         }
       ]
     },
