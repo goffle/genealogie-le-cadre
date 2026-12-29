@@ -132,13 +132,18 @@ main:has(.histoire:not([hidden]), .diapos:not([hidden])) header { display: none;
 .texte a { color: var(--c); }
 .degre { font-size: 13px; color: var(--muted); line-height: 1.5; }
 .degre a { color: var(--c); }
-.degre b { font-weight: 600; color: var(--ink); }
-.degre .sur b { color: #1a6b3c; }
-.degre .probable b { color: #8a5a00; }
-.degre .a_verifier b { color: #9a2b2b; }
-.degres { display: flex; flex-wrap: wrap; gap: 4px; margin: 0; }
+.degre button { font-weight: 600; color: var(--ink); font-size: 13px; }
+.degre button::after { content: " ▾"; color: var(--muted); font-weight: 400; }
+.degre.haut button { color: #1a6b3c; }
+.degre.moyen button { color: #8a5a00; }
+.degre.bas button { color: #9a2b2b; }
+.pourquoi { font-size: 13px; color: var(--muted); line-height: 1.55; border-left: 2px solid var(--soft); padding-left: 12px; display: grid; gap: 6px; }
+.pourquoi p { margin: 0; font-size: 13px; max-width: 60ch; }
+.pourquoi q { color: var(--ink); }
+.degres { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 0; }
 .degres button { padding: 6px 14px; border-radius: 999px; color: var(--muted); font-size: 13.5px; }
 .degres button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
+.degres .note { font-size: 12.5px; color: var(--muted); flex: 1 1 100%; }
 .qui { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .qui button { border: 1px solid var(--c); color: var(--c); border-radius: 999px; padding: 6px 14px; font-size: 14px; }
 .qui button:hover { background: var(--soft); }
@@ -420,35 +425,52 @@ function conter(histoire) {
   $("v-histoire").innerHTML = `<h1>${esc(histoire.titre)}</h1><p class="preuve">${esc(histoire.prudence)}</p>${histoire.chapitres.map((c) => `<section>${figure(c, `<img src="${esc(c.image)}" alt="${esc(c.legende)}">`)}<h2>${esc(c.titre)}</h2>${c.texte.map((t) => `<p>${passage(t)}</p>`).join("")}</section>`).join("")}`;
 }
 const dansLeRecit = (cle) => document.querySelector(`[data-fait="${cle}"]`);
-const DEGRES = { sur: "Sûr", probable: "Probable", a_verifier: "À vérifier" };
+const MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"];
+const quand = (s) => {
+  if (s.date_dite) return s.date_dite;
+  if (!s.date) return "";
+  const [a, m, j] = s.date.split("-");
+  if (!m) return a;
+  return j ? `${Number(j) === 1 ? "1er" : Number(j)} ${MOIS[Number(m) - 1]} ${a}` : `${MOIS[Number(m) - 1]} ${a}`;
+};
+const bande = (n) => (n >= 80 ? "haut" : n >= 60 ? "moyen" : "bas");
+const BANDES = { tous: "Tous", haut: "80 % et plus", moyen: "60 à 79 %", bas: "moins de 60 %" };
 const document_ = (s) => {
-  const dit = `${esc(s.document)}${s.date ? `, ${esc(s.date)}` : ""}${s.commune ? `, ${esc(s.commune)}` : ""}`;
+  const dit = `${esc(s.document)}${quand(s) ? `, ${esc(quand(s))}` : ""}${s.commune ? `, ${esc(s.commune)}` : ""}`;
   return s.lien ? `<a href="${esc(s.lien)}" target="_blank" rel="noreferrer">${dit}</a>` : dit;
 };
 const preuves = (f) => {
   const qui = gens.get(f.sosa);
-  const bouts = [`<b>${DEGRES[f.confiance] || "À vérifier"}</b>`];
+  const bouts = [`<button data-pourquoi="${esc(f.cle)}" aria-expanded="false">${f.confiance} %</button>`];
   for (const s of f.sources || []) bouts.push(document_(s));
-  if (!(f.sources || []).length) bouts.push("aucun document");
   if (qui && qui.preuve === "recoupe") bouts.push("lien de famille probable");
-  return `<p class="degre ${esc(f.confiance || "a_verifier")}">${bouts.join(" · ")}</p>`;
+  const détail = [`<p>${esc(f.pourquoi)}</p>`];
+  for (const s of f.sources || []) {
+    const ou = [esc(s.document), s.archives ? esc(s.archives) : ""].filter(Boolean).join(" · ");
+    détail.push(s.passage ? `<p><q>${esc(s.passage)}</q> — ${ou}</p>` : `<p>${ou}</p>`);
+  }
+  return `<p class="degre ${bande(f.confiance)}">${bouts.join(" · ")}</p><div class="pourquoi" id="pourquoi-${esc(f.cle)}" hidden>${détail.join("")}</div>`;
 };
 function illustrer(f) {
   if (!f.image) return "";
   if (!f.image.startsWith("actes/")) return figure(f, `<img src="${esc(f.image)}" alt="${esc(f.legende)}" loading="lazy">`);
   return figure(f, `<a href="${esc(f.image)}" target="_blank" aria-label="Agrandir l’image"><img class="document" src="${esc(f.image)}" alt="${esc(f.legende)}" loading="lazy"></a>`);
 }
-let tous = [], degre = "tous";
+let tous = [], degre = "tous", trier = false;
 function relier(sections) {
   tous = sections.flatMap((s) => s.faits.map((f) => ({ ...f, section: s.section })));
-  const compte = (d) => tous.filter((f) => d === "tous" || f.confiance === d).length;
-  $("degres").innerHTML = ["tous", "sur", "probable", "a_verifier"].map((d) => `<button data-degre="${d}" aria-pressed="${d === degre}">${d === "tous" ? "Tous" : DEGRES[d]} ${compte(d)}</button>`).join("");
+  const compte = (d) => tous.filter((f) => d === "tous" || bande(f.confiance) === d).length;
+  $("degres").innerHTML = Object.keys(BANDES).map((d) => `<button data-degre="${d}" aria-pressed="${d === degre}">${BANDES[d]} ${compte(d)}</button>`).join("")
+    + `<button data-trier="1" aria-pressed="${trier}">Du moins sûr au plus sûr</button>`
+    + `<p class="note">Le pourcentage dit à quel point le fait est prouvé par les documents. C’est une estimation, pas une mesure.</p>`;
   filtrer(degre);
 }
 function filtrer(d) {
   degre = d;
-  for (const b of $("degres").children) b.setAttribute("aria-pressed", b.dataset.degre === d);
-  pages = tous.filter((f) => d === "tous" || f.confiance === d);
+  for (const b of $("degres").querySelectorAll("[data-degre]")) b.setAttribute("aria-pressed", b.dataset.degre === d);
+  $("degres").querySelector("[data-trier]").setAttribute("aria-pressed", trier);
+  pages = tous.filter((f) => d === "tous" || bande(f.confiance) === d);
+  if (trier) pages = [...pages].sort((a, b) => a.confiance - b.confiance);
   $("pages").innerHTML = pages.map((f) => `<article class="page">${illustrer(f)}<div class="texte"><h2>${esc(f.titre)}</h2><p>${esc(f.texte)}</p>${preuves(f)}<div class="qui"><button data-aller="${f.sosa}">${esc(nomComplet(gens.get(f.sosa)))}</button><span class="lien">${lien(f.sosa)}</span></div>${dansLeRecit(f.cle) ? `<div class="qui"><button data-passage="${f.cle}">Lire ce moment dans le récit</button></div>` : ""}</div></article>`).join("");
   const sections = [...new Set(pages.map((f) => f.section))];
   $("chapitres").innerHTML = sections.map((s) => `<button data-page="${pages.findIndex((f) => f.section === s)}">${esc(s)}</button>`).join("");
@@ -505,6 +527,12 @@ function cliquer(e) {
   if (b.dataset.tourne) tourner(page + Number(b.dataset.tourne));
   if (b.dataset.page) tourner(Number(b.dataset.page), "instant");
   if (b.dataset.degre) filtrer(b.dataset.degre);
+  if (b.dataset.trier) { trier = !trier; filtrer(degre); }
+  if (b.dataset.pourquoi) {
+    const bloc = $(`pourquoi-${b.dataset.pourquoi}`);
+    bloc.hidden = !bloc.hidden;
+    b.setAttribute("aria-expanded", String(!bloc.hidden));
+  }
   if (b.dataset.fait) {
     if (!pages.some((f) => f.cle === b.dataset.fait)) filtrer("tous");
     page = pages.findIndex((f) => f.cle === b.dataset.fait);
