@@ -4732,6 +4732,14 @@
       "lien": "https://archive.org/details/inventairesommai04morb"
     },
     {
+      "date": "5 avril 1705",
+      "titre": "Le recteur de Bignan meurt subitement",
+      "commune": "Bignan",
+      "dit": "L'inventaire des archives du Morbihan relève, dans le registre de Bignan : « 5 avril 1705. Inhumation, dans l'église paroissiale, de messire Guy de Quélen, recteur de Bignan, décédé subitement. » La même page donne la bénédiction des quatre cloches de Bignan, le 15 août 1749, et un baptême de 1759 signé du père, Pierre Guillemot, du village de Kerdel.",
+      "fichier": "actes/1705-inventaire-recteur-bignan.jpg",
+      "lien": "https://archive.org/details/inventairesommai04morb"
+    },
+    {
       "date": "5 août 1706",
       "titre": "Baptême de Renée Jéhanno",
       "commune": "Bignan",
@@ -6677,6 +6685,12 @@
           "titre": "À Taupont, des hommes meurent de froid en rentrant du marché, le 13 novembre 1762",
           "texte": "Il neige, et le soir un vent glacé se lève. Jean Vandange revient du marché de Josselin. Il se couche près d'un buisson, presque arrivé chez lui, et il y meurt. Le curé connaissait trois autres hommes, « assez jeunes et forts », morts de la même façon en revenant d'un autre marché. Vincent Perrin et sa femme vivent à Taupont quatorze ans plus tard, à la naissance de leur fils Pierre.",
           "lien": "actes/1762-froid-taupont.jpg"
+        },
+        {
+          "sosa": 537,
+          "titre": "Deux mois après le baptême de Jacquette Le Brazidec, le recteur de Bignan meurt d'un coup",
+          "texte": "Jacquette est baptisée à Bignan le 7 février 1705. Le 5 avril, le recteur de la paroisse, Guy de Quélen, est enterré dans l'église même, « décédé subitement ». L'inventaire des archives du Morbihan recopie la ligne du registre.",
+          "lien": "actes/1705-inventaire-recteur-bignan.jpg"
         }
       ]
     },
