@@ -5972,7 +5972,8 @@
               "date": "1720-02-09",
               "commune": "Saint-Jean-Brévelay",
               "archives": "Archives du Morbihan, vue 20",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta61cf5b9e49401957/daogrp/0/20"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta61cf5b9e49401957/daogrp/0/20",
+              "passage": "Pierre Lecadre, son mariage decreté par la jurisdiction de Bourgouët(?) en datte le 27 janvier dernier, signé Loaisel commis au greffe, et Guillemette Jahier de la petite forest"
             }
           ],
           "confiance": 70,
@@ -5991,7 +5992,8 @@
               "date": "1683-03-01",
               "commune": "Saint-Jean-Brévelay",
               "archives": "Archives du Morbihan, vue 580",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad908475fde044550/daogrp/0/580"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad908475fde044550/daogrp/0/580",
+              "passage": "entre Julien Le Cadre agé d'environ dix et huict(?) ans assisté de Jan Le Cadre son père"
             },
             {
               "document": "Baptême de Julien Le Cadre",
@@ -6001,8 +6003,8 @@
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad908475fde044550/daogrp/0/46"
             }
           ],
-          "confiance": 92,
-          "pourquoi": "Les deux dates sont lues dans deux actes ; l'âge est la soustraction."
+          "confiance": 70,
+          "pourquoi": "L'acte lui donne « environ dix et huict(?) ans », alors que le baptême de 1669 en donnerait quatorze ; le marié et l'enfant baptisé peuvent ne pas être la même personne."
         },
         {
           "sosa": 128,
@@ -6017,7 +6019,8 @@
               "date": "1792-02-17",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 14",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta7633f720f5b9f77f/daogrp/0/14"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta7633f720f5b9f77f/daogrp/0/14",
+              "passage": "la publication des bans du futur mariage à contracter entre Symon Le Cadre fils de Julien et feue Julienne Le Bare de Bignan d'une part, et Jeanne Merlet fille de Guillaume et feue Jacquette, de cette paroisse"
             },
             {
               "document": "Baptême de Simon Mathurin Le Cadre",
@@ -6063,7 +6066,8 @@
               "date": "1772-03-06",
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 150",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/150"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/150",
+              "passage": "un fils auquel on a donné le nom de Mathurin, né hyer du légitime mariage de Joseph Jéhano et Marguerite Morice du village de Kichiun ; parain et maraine ont esté Mathurin Jéhano et Jaquette Morice"
             },
             {
               "document": "Baptême de Jacquette Morice",
@@ -6103,7 +6107,8 @@
               "date": "1769-01-27",
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 82",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/82"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/82",
+              "passage": "publications des bans de mariage de Joseph Jehanno … et Marguerite Morice fille de Guillaume demeurants au village de K…"
             },
             {
               "document": "Baptême de Marguerite Morice",
@@ -6183,7 +6188,8 @@
               "date": "1740-02-26",
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 430",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/430"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/430",
+              "passage": "ayant veü aussi la dispense du quatrieme degré de consanguinité qui est entre les dittes parties en datte du 1er du present"
             }
           ],
           "confiance": 96,
@@ -6202,7 +6208,8 @@
               "date": "1769-01-27",
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 82",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/82"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/82",
+              "passage": "Joseph Jehanno decreté de justice par la jurisdiction de la ba… (?) St Daniel le vingt un decembre dernier"
             },
             {
               "document": "Baptême de Joseph Jéhanno",
@@ -6228,7 +6235,8 @@
               "date": "1804-01-24",
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 330",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a24f7569de/daogrp/0/330"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a24f7569de/daogrp/0/330",
+              "passage": "Joseph Morvan, fils majeur de Mathurin et de Jacquette Morice, âgé de vingt huit ans, veuf de Mathurine Péro(?), originaire de Bignan et domicilié de la commune de Saint Jean Brévelay"
             },
             {
               "document": "Baptême de Perrine Le Clère",
@@ -6261,7 +6269,8 @@
               "date": "1812-10-09",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 218",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/218"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/218",
+              "passage": "du futur mariage à contracter entre Pierre Arthur âgé de trente ans … et Jacquette Even âgée de trente ans, fille de Charles et Françoise Conin"
             }
           ],
           "confiance": 95,
@@ -6280,7 +6289,8 @@
               "date": "1846-02-08",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 160",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/160"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/160",
+              "passage": "veuf de feue Marie Caudal décédée à Guéhenno le huit juillet mil huit cent quarante cinq … et Perrinne Arhur cultivatrice native et domiciliée de cette commune"
             }
           ],
           "confiance": 90,
@@ -6299,7 +6309,8 @@
               "date": "1890-11-02",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 146",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5e778f8deaff403f/daogrp/0/146"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5e778f8deaff403f/daogrp/0/146",
+              "passage": "reconnaissent pour leur légitime enfant la nommée Charlo Marie née le trois avril mil huit cent quatre vingt trois à Guéhenno"
             }
           ],
           "confiance": 96,
@@ -6318,7 +6329,8 @@
               "date": "1862-02-16",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 406",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/406"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/406",
+              "passage": "L'AN mil huit cent soixante-deux, le seize février, à quatre heures du soir … 1o Vincent Dano âgé de trente ans … 2o Perrine Marie Rotiel âgée de vingt ans"
             },
             {
               "document": "Mariage de Vincent Marie Dano et d'Andrée Marie Julienne Charlo",
@@ -6344,7 +6356,8 @@
               "date": "1887-06-26",
               "commune": "Saint-Allouestre",
               "archives": "Archives du Morbihan, vue 77",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755f242b/daogrp/0/77"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755f242b/daogrp/0/77",
+              "passage": "veuf de feue Louise Marie Rio, décédée en cette commune le trente octobre mil huit cent quatre vingt six"
             }
           ],
           "confiance": 96,
@@ -6383,7 +6396,8 @@
               "date": "1928-09-16",
               "commune": "Saint-Malo-des-Trois-Fontaines",
               "archives": "Archives du Morbihan, vue 119",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta3028f30326eaa59b/daogrp/0/119"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta3028f30326eaa59b/daogrp/0/119",
+              "passage": "Le Cadre Émile Joseph Marie, couvreur à St Malo des 3 Fontaines … demeurant à Bois Hervé … Gicquel Berthe Marie Françoise, lingère"
             }
           ],
           "confiance": 96,
@@ -6402,7 +6416,8 @@
               "date": "1890-11-02",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 146",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5e778f8deaff403f/daogrp/0/146"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5e778f8deaff403f/daogrp/0/146",
+              "passage": "L'an mil huit cent quatre-vingt-dix, le deux novembre à huit heures du matin"
             },
             {
               "document": "Mariage d'Alexis Dano et d'Adrienne Le Glévic",
@@ -6435,7 +6450,8 @@
               "date": "1784-02-20",
               "commune": "Guégon",
               "archives": "Archives du Morbihan, vue 592",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8454b0178d5a38dd/daogrp/0/592"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8454b0178d5a38dd/daogrp/0/592",
+              "passage": "François Marie Dano … fils de feu Louis et Yvonne Dinahet … et Mathurine Oger … fille de feu Julien et Vincente Eveno ; Mathurin Dano … fils de feu Louis et Yvonne Dinahet … et Yvonne Oger … fille de feu Julien et Vincente Eveno"
             }
           ],
           "confiance": 94,
@@ -6454,7 +6470,8 @@
               "date": "1710-05-03",
               "commune": "Quily",
               "archives": "Archives du Morbihan, vue 190",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/190"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/190",
+              "passage": "Marie Le Feuvre âgée de quinzes ans, fille de Guillaume Le Feuvre & de Julienne Esmeraud"
             },
             {
               "document": "Baptême de Marie Lefeuvre",
@@ -6480,7 +6497,8 @@
               "date": "1685-06-07",
               "commune": "Quily",
               "archives": "Archives du Morbihan, vue 28",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/28"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/28",
+              "passage": "ayant descouuert y auoir empeschement du quatriesme degré de consanguinité entre Guillaume Le Febure … et Julienne Esmeraud … ayant esté dispensé par Monseigneur Reuerendissime Euesque de Vennes le quatriesme jour d'aoust mil six cent quatre vingt quatre"
             }
           ],
           "confiance": 96,
@@ -6526,7 +6544,8 @@
               "date": "1588-07",
               "commune": "Guégon",
               "archives": "Archives du Morbihan, vue 13",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaff4951e91bddb840/daogrp/0/13"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaff4951e91bddb840/daogrp/0/13",
+              "passage": "Le 20e du mois de juillet furent espouzés en l'église(?) de Guégon … Gilles Dubot et Jeanne Salouart … et Thomasse Dubot"
             }
           ],
           "confiance": 75,
@@ -6565,7 +6584,8 @@
               "date": "1700-02-04",
               "commune": "Guégon",
               "archives": "Archives du Morbihan, vue 291",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/291"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/291",
+              "passage": "a esté par moy recteur de Guégon receu en face d'église les promesses de futur mariage entre Julien Charlot et Perrine Farault, tous deux de cette paroisse … ont signé, O. Farault ptre"
             }
           ],
           "confiance": 70,
@@ -6584,7 +6604,8 @@
               "date": "1862-05-07",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 396",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/396"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/396",
+              "passage": "Mathurin Charlo âgé de trente six ans … un enfant du sexe féminin né au dit village de Châteauneuf hier soir à neuf heures et demie, de lui déclarant et de Jeanne Marie Martin son épouse … les prénoms d'Onésime Marie Mathurine"
             }
           ],
           "confiance": 88,
@@ -6603,7 +6624,8 @@
               "date": "1857-02-03",
               "commune": "Helléan",
               "archives": "Archives du Morbihan, vue 282",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1fe7eaf06535efab/daogrp/0/282"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1fe7eaf06535efab/daogrp/0/282",
+              "passage": "L'an mil huit cent cinquante sept, le trois février, aux sept heures du soir … et de feue Marie Boullé aussi décédée le deux juin mil huit cent cinquante six"
             }
           ],
           "confiance": 96,
@@ -6642,7 +6664,8 @@
               "date": "1857-07-05",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 314",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/314"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/314",
+              "passage": "la première le dimanche vingt cinq janvier à l'heure de midi, et la seconde le dimanche sept juin"
             }
           ],
           "confiance": 96,
@@ -6661,7 +6684,8 @@
               "date": "1890-11-02",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 146",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5e778f8deaff403f/daogrp/0/146"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5e778f8deaff403f/daogrp/0/146",
+              "passage": "Martin Julien âgé de cinquante cinq ans … qui a dit être oncle de l'épouse"
             }
           ],
           "confiance": 96,
@@ -6680,7 +6704,8 @@
               "date": "1812-10-09",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 218",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/218"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/218",
+              "passage": "entre Pierre Arthur âgé de trente ans, fils de feu Mathurin et Catherine Picaud, natif et domicilié de Guéhenno"
             }
           ],
           "confiance": 80,
@@ -6719,7 +6744,8 @@
               "date": "1764-03-02",
               "commune": "Saint-Jean-Brévelay",
               "archives": "Archives du Morbihan, vue 125",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta377587504b227017/daogrp/0/125"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta377587504b227017/daogrp/0/125",
+              "passage": "vû deplus le décret de mariage de Julienne Le Bare fait par la jurisdiction du Collédo s'exerçante en St Jean Brévelay en datte du vingt sixième jour de janvier de la présente année"
             }
           ],
           "confiance": 96,
@@ -6738,7 +6764,8 @@
               "date": "1744-02-10",
               "commune": "Guégon",
               "archives": "Archives du Morbihan, vue 392",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/392"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/392",
+              "passage": "interrogé Julien Ogé de la p(aroi)sse de Serent âgé d'environ vingt et huict ans et Vincente Eveno de celle cy âgée d'environ vingt … en présence de Jan et Ollivier Farault, Louis Nizan"
             },
             {
               "document": "Baptême d'Olivier Charlot",
@@ -6771,7 +6798,8 @@
               "date": "1792-02-17",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 14",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta7633f720f5b9f77f/daogrp/0/14"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta7633f720f5b9f77f/daogrp/0/14",
+              "passage": "du consentement de Julien Le Cadre père du contractant et Guillaume Merlet père de la contractante, et ce en présence de Symon Nouail, Julien Le Cadre, Joseph Leppin et Yves Le Moré(?)"
             },
             {
               "document": "Baptême de Simon Mathurin Le Cadre",
@@ -6797,7 +6825,8 @@
               "date": "1769-01-27",
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 82",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/82"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta1af32e8686b5e72c/daogrp/0/82",
+              "passage": "L'an de grace mil sept cent soixante neuf le vingt septieme jour de janvier"
             }
           ],
           "confiance": 94,
@@ -6816,7 +6845,8 @@
               "date": "1708-02-20",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 142",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/142"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/142",
+              "passage": "L'an de grace mil sept cens huit le vingtieme jour du mois de febvrier … la publication des bans du mariage à contracter entre Louis Dano et Julienne Hervo"
             }
           ],
           "confiance": 94,
@@ -6835,7 +6865,8 @@
               "date": "1683-03-01",
               "commune": "Saint-Jean-Brévelay",
               "archives": "Archives du Morbihan, vue 580",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad908475fde044550/daogrp/0/580"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad908475fde044550/daogrp/0/580",
+              "passage": "et Janne Le Roch agée de dix sept ans, dont le mariage est decrété par la jurisdiction de Treffrat(?), signé Lespan, guissier"
             }
           ],
           "confiance": 93,
@@ -6854,7 +6885,8 @@
               "date": "1805-02-25",
               "commune": "Taupont",
               "archives": "Archives du Morbihan, vue 14",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890abad1e/daogrp/0/14"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890abad1e/daogrp/0/14",
+              "passage": "L'an treize de la République, le six du mois de ventôse … déclarons, au nom de la loi, que Pierre Perrin et Jeanne Lepinay sont unis par le mariage"
             },
             {
               "document": "Naissance de Jean François Perrin",
@@ -6880,7 +6912,8 @@
               "date_dite": "12 et 19 février 1775",
               "commune": "Taupont",
               "archives": "Archives du Morbihan, vue 219",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488903e3b0c/daogrp/0/219"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488903e3b0c/daogrp/0/219",
+              "passage": "La 2de publication de mariage … entre Vincent Perrin de cette psse et Perrine Hamonet de la Grée St Laurent … ont été faites le dimanche 12e février 1775 au prône de la grand'messe"
             }
           ],
           "confiance": 88,
@@ -6899,7 +6932,8 @@
               "date": "1704-01-29",
               "commune": "Saint-Jean-Brévelay",
               "archives": "Archives du Morbihan, vue 435",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta589ad4bf9f8f0397/daogrp/0/435"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta589ad4bf9f8f0397/daogrp/0/435",
+              "passage": "a esté décrété par les jurisdictions de la châtellenie de Grégo…(?) et de …(?), comme il m'est dit par les certificats desdites deux jurisdictions"
             }
           ],
           "confiance": 96,
@@ -6952,7 +6986,8 @@
               "date": "1680-02-27",
               "commune": "Guégon",
               "archives": "Archives du Morbihan, vue 239",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/239"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/239",
+              "passage": "Julien Farault et Mathurine Le Douarin tous les deux de cette paroisse ; Pierre Le Floc et Jeanne Lebreton tous les deux de cette paroisse"
             }
           ],
           "confiance": 75,
@@ -6991,7 +7026,8 @@
               "date": "1921-05-03",
               "commune": "Helléan",
               "archives": "Archives du Morbihan, vue 9",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta63ad8ced1df0ae06/daogrp/0/9"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta63ad8ced1df0ae06/daogrp/0/9",
+              "passage": "fille majeure de feu Pierre, décédé à Saint Allouestre le quatre juillet mil neuf cent quatre, et de Guillo Marie Julienne, présente et consentante au mariage de sa fille"
             }
           ],
           "confiance": 96,
@@ -7082,7 +7118,8 @@
               "date": "1766-02-08",
               "commune": "Saint-Jean-Brévelay",
               "archives": "Archives du Morbihan, vue 167",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta377587504b227017/daogrp/0/167"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta377587504b227017/daogrp/0/167",
+              "passage": "ay baptisé un fils né le même jour à Rivaut(?) du légitime mariage de Julien Le Cadre et Julienne Le Bare, auquel on a donné le nom de Guillaume ; parain et maraine ont été Guillaume Le Cadre et Anne Dreano"
             },
             {
               "document": "Baptême de Simon Mathurin Le Cadre",
@@ -7128,7 +7165,8 @@
               "date": "1747-02-13",
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 568",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/568"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/568",
+              "passage": "L'an de grace mil sept cent quarante sept le treizième febvrier je soubsigné ay baptisé un fils auquel on a donné le nom de Joseph, du légitime mariage de Jan Jéhano et Jacquette Le Brazidec, labr. du village de Kichun"
             },
             {
               "document": "Baptême de Jacquette Le Brazidec",
@@ -7201,7 +7239,8 @@
               "date": "1898-06-18",
               "commune": "Saint-Allouestre",
               "archives": "Archives du Morbihan, vue 51",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448875696bac/daogrp/0/51"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448875696bac/daogrp/0/51",
+              "passage": "Adrienne Marie Josèphe Le Glévic … fille légitime de Pierre Le Glévic âgé de cinquante trois ans, profession de laboureur, et de Marie Julienne Guillo âgée de quarante ans"
             }
           ],
           "confiance": 92,
@@ -7234,7 +7273,8 @@
           "cle": "emile-le-cadre-et-sa-femme-yvonne-dano-sont-nes-tous-les-deux-un-6",
           "sources": [
             {
-              "document": "Fichier des personnes décédées de l’INSEE"
+              "document": "Fichier des personnes décédées de l’INSEE",
+              "passage": "Où regarder : fichier des personnes décédées de l'INSEE, les lignes LE CADRE Émile et DANO Yvonne."
             }
           ],
           "confiance": 55,
@@ -7273,7 +7313,8 @@
               "date": "1904-12-27",
               "commune": "Guillac",
               "archives": "Archives du Morbihan, vue 168",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e5d29b56/daogrp/0/168"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54487e5d29b56/daogrp/0/168",
+              "passage": "ACTE DE NAISSANCE de Berthe Marie Françoise Gicquel, née au Bourg commune de Guillac le jour d'aujourd'hui … Premier témoin, François Victor Le Roy âgé de quarante six ans, profession de sabotier, demeurant à Guillac"
             }
           ],
           "confiance": 70,
@@ -7292,7 +7333,8 @@
               "date": "1911",
               "commune": "Saint-Malo-des-Trois-Fontaines",
               "archives": "Archives du Morbihan, vue 7",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550463/daogrp/0/7"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/3550463/daogrp/0/7",
+              "passage": "Le Cadre Joseph 1866 chef cultiv. ; Le Cadre née Perrin Marie Françoise 1862 sa femme ; Joseph M. 1893 son fils maçon ; Noémie 1897 sa fille ; Augustin 1899 ; Joachim 1900 ; Marguerite 1902 ; Joséphine 1904 ; Émile Jh 1907 son fils"
             }
           ],
           "confiance": 94,
@@ -7331,7 +7373,8 @@
               "date": "1826-06-03",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 393",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/393"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/393",
+              "passage": "L'an mil huit cent vingt six le trois juin à huit heures du soir … il lui est né au village de Lillerant le dix neuf mars à onze heures du soir un enfant du sexe masculin"
             }
           ],
           "confiance": 96,
@@ -7350,7 +7393,8 @@
               "date": "1890-01-18",
               "commune": "Saint-Malo-des-Trois-Fontaines",
               "archives": "Archives du Morbihan, vue 88",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/88"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/88",
+              "passage": "Prêteseille, Marie-Anne, née en la commune de Mohon … décédée le jour d'hier à dix heures du soir, au Bois-Hervé, commune de Saint-Malo-des-Trois-Fontaines, veuve de Perrin, Jean-François"
             },
             {
               "document": "Naissance de Marie Anne Prêteseille",
@@ -7376,7 +7420,8 @@
               "date": "1862-05-16",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 396",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/396"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/396",
+              "passage": "Vincent Dano âgé de trente ans, cultivateur domicilié au village de Châteauneuf en cette commune … un enfant du sexe masculin né au dit village de Châteauneuf hier soir à cinq heures, de lui déclarant et de Marie Perrine Rathiel son épouse"
             }
           ],
           "confiance": 92,
@@ -7395,7 +7440,8 @@
               "date": "1866-08-08",
               "commune": "Saint-Jean-Brévelay",
               "archives": "Archives du Morbihan, vue 148",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtac7a0dd59d938bb1f/daogrp/0/148"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtac7a0dd59d938bb1f/daogrp/0/148",
+              "passage": "Premier témoin, Mathurin … profession de sacriste, demeurant au bourg ; second témoin, Louis Hervé … profession de sacriste … ne savoir signer excepté Hervé qui signe"
             }
           ],
           "confiance": 96,
@@ -7414,7 +7460,8 @@
               "date": "1806-01-30",
               "commune": "Taupont",
               "archives": "Archives du Morbihan, vue 6",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544889090cf59/daogrp/0/6"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544889090cf59/daogrp/0/6",
+              "passage": "en présence de Jean François Perrin, âgé de vingt huit ans, et de Jacques Le Gentil, âgé de trente cinq ans, laboureurs au même lieu"
             }
           ],
           "confiance": 96,
@@ -7433,7 +7480,8 @@
               "date": "1708-11-19",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 151",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/151"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/151",
+              "passage": "L'an de grace mil sept cent huit le dix neufiesme jour du mois de novembre … baptisé une fille née le même jour, du mariage de Loüis Dano et Julienne Hervo … on luy a imposé le nom de Marie"
             }
           ],
           "confiance": 92,
@@ -7512,7 +7560,8 @@
               "date": "1805-02-25",
               "commune": "Taupont",
               "archives": "Archives du Morbihan, vue 14",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890abad1e/daogrp/0/14"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448890abad1e/daogrp/0/14",
+              "passage": "Jeanne Lepinay âgée de trente ans et trois mois, née au Bois Hervé commune de Mohon le six novembre mil sept cent soixante quatorze"
             },
             {
               "document": "Décès de Jean François Perrin",
@@ -7545,7 +7594,8 @@
               "date": "1776-09-19",
               "commune": "Taupont",
               "archives": "Archives du Morbihan, vue 250",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488903e3b0c/daogrp/0/250"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488903e3b0c/daogrp/0/250",
+              "passage": "Pierre Perrin fils légitime de Vincent et de Perrine Hamonet sa femme … ont été parrain Pierre Hamonet et marraine Marie Jamel(?)"
             }
           ],
           "confiance": 96,
@@ -7564,7 +7614,8 @@
               "date": "1774-11-07",
               "commune": "Mohon",
               "archives": "Archives du Morbihan, vue 396",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c155962/daogrp/0/396"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544882c155962/daogrp/0/396",
+              "passage": "Janne Lepinay fille légitime de Jan et de Mathurine Boulé née au Bois Hervé le 6 9bre 1774 a été baptisée le jour suivant dans cette église"
             }
           ],
           "confiance": 94,
@@ -7603,7 +7654,8 @@
               "date": "1892-08-13",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 49",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf4419a270f4527d8/daogrp/0/49"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf4419a270f4527d8/daogrp/0/49",
+              "passage": "contracté mariage à la mairie de Helléan le 3 mai 1921 avec Le Glévic Adrienne Marie Joseph … décédé le 8 janvier 1966 à Helléan"
             }
           ],
           "confiance": 95,
@@ -7622,7 +7674,8 @@
               "date": "1859-12-01",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 360",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/360"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/360",
+              "passage": "âgé de trente quatre ans, cultivateur demeurant à Lilleron en cette commune, lequel nous a présenté un enfant du sexe féminin né à Lilleron hier à onze heures du soir"
             }
           ],
           "confiance": 96,
@@ -7641,7 +7694,8 @@
               "date": "1801-05-10",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 97",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/97"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/97",
+              "passage": "Le vingt floréal an neuf (10 mai 1801) Symon Le Cadre laboureur au Collédo nous a déclaré … qu'il luy est né ce jour de son mariage avec Jeanne Meslet un fils à qui on a donné le nom de Mathurin ; le père et les témoins ont déclaré ne savoir signer, en foy de quoy j'ai signé. Fleury maire"
             }
           ],
           "confiance": 94,
@@ -7725,7 +7779,8 @@
               "date": "1748-02-23",
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 587",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/587"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/587",
+              "passage": "les publications des bans de mariage de Guillaume Morice et Perrine Guillo, tous deux veufs et majeurs de cette paroisse … les parties et témoins déclaré ne scavoir signer à l'exception dudit marié. G. Morice"
             }
           ],
           "confiance": 75,
@@ -7778,7 +7833,8 @@
               "date": "1928-09-16",
               "commune": "Saint-Malo-des-Trois-Fontaines",
               "archives": "Archives du Morbihan, vue 119",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta3028f30326eaa59b/daogrp/0/119"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta3028f30326eaa59b/daogrp/0/119",
+              "passage": "Le Cadre … Lecadre"
             }
           ],
           "confiance": 96,
@@ -7800,8 +7856,8 @@
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880168ca5/daogrp/0/72"
             }
           ],
-          "confiance": 35,
-          "pourquoi": "Un seul des trois Émile est dans un acte ; les deux autres viennent de l'INSEE et de la famille."
+          "confiance": 25,
+          "pourquoi": "L'acte de 1907 donne bien Émile Joseph Jean Marie Le Cadre, mais son père y est Joseph Marie : aucun acte lu ne montre trois Émile de suite, donc rien ne prouve la suite annoncée."
         },
         {
           "sosa": 67,
@@ -7816,7 +7872,8 @@
               "date": "1901-07-29",
               "commune": "Saint-Malo-des-Trois-Fontaines",
               "archives": "Archives du Morbihan, vue 18",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/18"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888009ed73/daogrp/0/18",
+              "passage": "fille de feu Morvan, Yves et de feue Anos(?), Jeanne"
             },
             {
               "document": "Mariage d'Yves Morvan et Françoise Jéhanno",
@@ -7849,7 +7906,8 @@
               "date": "1893-01-11",
               "commune": "Saint-Malo-des-Trois-Fontaines",
               "archives": "Archives du Morbihan, vue 83",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83",
+              "passage": "Les comparants et les témoins ont signé excepté Morvan, Marie et Guillemaud, Vincent qui ont déclaré ne le savoir faire"
             },
             {
               "document": "Mariage d'Yves Morvan et Françoise Jéhanno",
@@ -7882,7 +7940,8 @@
               "date": "1843-12-17",
               "commune": "Saint-Jean-Brévelay",
               "archives": "Archives du Morbihan, vue 20",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/20"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/20",
+              "passage": "en présence de Mathurin Morvan âgé de quarante ans, maçon du même village Kervan, et de Jean Gillet âgé de vingt huit ans, domestique forgeron de ce bourg"
             }
           ],
           "confiance": 70,
@@ -7921,7 +7980,8 @@
               "date": "1804-01-24",
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 330",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a24f7569de/daogrp/0/330"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a24f7569de/daogrp/0/330",
+              "passage": "Perrine Le Clère, majeure, fille de feu Julien et de Mathurinne Blanchard"
             },
             {
               "document": "Décès de Perrine Le Cloirec",
@@ -7961,7 +8021,8 @@
               "date": "1710-05-03",
               "commune": "Quily",
               "archives": "Archives du Morbihan, vue 190",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/190"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544886911d836/daogrp/0/190",
+              "passage": "ont les dits espouse & temoins declarès ne scauoir signer, et le dit espoux a signè"
             }
           ],
           "confiance": 96,
@@ -8003,8 +8064,8 @@
               "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab1a398a83ab8fb68/daogrp/0/7"
             }
           ],
-          "confiance": 96,
-          "pourquoi": "La reconnaissance et le nom de naissance sont écrits dans l'acte de mariage."
+          "confiance": 88,
+          "pourquoi": "La reconnaissance est écrite en petit entre les lignes du formulaire ; sur ce cliché les mots ne se lisent pas assez pour être recopiés."
         },
         {
           "sosa": 68,
@@ -8067,7 +8128,8 @@
               "date": "1890-11-02",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 146",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5e778f8deaff403f/daogrp/0/146"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5e778f8deaff403f/daogrp/0/146",
+              "passage": "Les comparants et les témoins ont déclaré ne savoir signer excepté le contractant et le témoin Charlo Pierre qui signent"
             },
             {
               "document": "Mariage d'Aubin Dano et Marie Nouvel",
@@ -8240,11 +8302,12 @@
               "date": "1621-06-24",
               "commune": "Le Roc-Saint-André",
               "archives": "Archives du Morbihan, vue 50",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/50"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/50",
+              "passage": "Junij(?) 1621 fuit baptizat(us)(?) … Ogerio(?) Joannes filius(?)"
             }
           ],
-          "confiance": 45,
-          "pourquoi": "Le cliché est trop pâle : la date et « Joannes filius » se lisent, les parents non."
+          "confiance": 40,
+          "pourquoi": "L'acte est en latin et les mots « Ogerio » et « Joannes » s'y lisent, mais le reste de la ligne est trop pâle pour être recopié ; le lien avec la famille repose sur le nom seul."
         },
         {
           "sosa": 288,
@@ -8282,8 +8345,8 @@
               "lien": "https://archive.org/details/dictionnairetopo00roseuoft"
             }
           ],
-          "confiance": 25,
-          "pourquoi": "La page jointe ne porte pas la notice Taupont : le document qui dirait ce fait n'est pas retrouvé."
+          "confiance": 15,
+          "pourquoi": "L'image gardée dans le dépôt est la page 261 du dictionnaire, qui s'arrête aux noms en Stang : l'entrée Taupont n'y est pas, donc la graphie de 1399 n'est appuyée par rien de lu."
         },
         {
           "sosa": 645,
@@ -8398,7 +8461,8 @@
               "date": "1875-11-23",
               "commune": "Saint-Allouestre",
               "archives": "Archives du Morbihan, vue 21",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544887558aa0c/daogrp/0/21"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544887558aa0c/daogrp/0/21",
+              "passage": "La déclaration du décès sus-mentionné a été faite par Julien Guillo, demeurant à Kerbernard, âgé de vingt trois ans, profession de laboureur, qui a dit être fils du défunt"
             }
           ],
           "confiance": 96,
@@ -8462,7 +8526,8 @@
               "date": "1760-04-19",
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 85",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/85"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/85",
+              "passage": "L'an de grace mil sept cent soixante le dix neuf avril a esté inhumé dans le cimetière de cette paroisse le corps de Michelle Jossic morte hier âgée d'environ 45 ans … ont assisté au convoy Mathurin Morvan son mary"
             },
             {
               "document": "Mariage de Mathurin Morvan et Jacquette Morice",
@@ -8562,7 +8627,8 @@
               "date": "1869-08-09",
               "commune": "Saint-Jean-Brévelay",
               "archives": "Archives du Morbihan, vue 82",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/82"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/82",
+              "passage": "ACTE DE DÉCÈS de Yves Morvan … décédé le huit août à cinq heures du matin, à Kéran Terre Neuve … époux de Françoise Jéhanno"
             },
             {
               "document": "Naissance de Joseph Marie Le Cadre, déclaré sous le nom de Morvan",
@@ -8588,7 +8654,8 @@
               "date": "1871-09-18",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 650",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/650"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/650",
+              "passage": "âgé de soixante treize ans … décédé le dix sept septembre à sept heures du soir, à Kervaux(?) terre neuve, commune de Guéhenno, époux de Perrine Arhur"
             },
             {
               "document": "Décès de Mathurin Le Cadre",
@@ -8614,7 +8681,8 @@
               "date": "1839-01-07",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 65",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/65"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/65",
+              "passage": "fils des feus Mathurin Rothiel décédé à Châteauneuf le vingt quatre août mil huit cent trente huit et de Jeanne Le Douarain décédée à Châteauneuf le vingt six août mil huit cent dix huit"
             }
           ],
           "confiance": 94,
@@ -8700,7 +8768,8 @@
               "date": "1730-02-08",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 363",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/363"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab0b2b96d624fb955/daogrp/0/363",
+              "passage": "Julienne Hervo agée de quarante cinq ans, decedée en ce bourg … dont le corps fut inhumé le deuxiesme jour dudit mois en presence de Louis Dano son mary, Louis Dano son fils"
             },
             {
               "document": "Baptême de Julienne Hervo, fille de Pierre",
@@ -8726,7 +8795,8 @@
               "date": "1605-12-15",
               "commune": "Guégon",
               "archives": "Archives du Morbihan, vue 84",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaff4951e91bddb840/daogrp/0/84"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaff4951e91bddb840/daogrp/0/84",
+              "passage": "Jeanne Sallouart femme Gilles Dubot eut sa sépulture en l'église de Guégon, entre(?) l'autel Ste Marguerite et … le quinziesme(?) jour de décembre mil six cens cinq"
             },
             {
               "document": "Inhumation de Guillaume Dubot",
@@ -8759,7 +8829,8 @@
               "date": "1707-01-03",
               "commune": "Guégon",
               "archives": "Archives du Morbihan, vue 402",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/402"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/402",
+              "passage": "l'an mil sept cent sept fut enterré le corps de Louis Farault du village de Porhin(?) en la première tombe devant St Pierre"
             },
             {
               "document": "Inhumation de Simone Le Mée",
@@ -8792,7 +8863,8 @@
               "date": "1734-05-02",
               "commune": "Guégon",
               "archives": "Archives du Morbihan, vue 178",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/178"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/178",
+              "passage": "L'an de grace mille sept cent trente quatre le deux may a été inhumé missir Pierre Farault du village de Coërmean âgé de soixante saize ans, mort du jour précédent après avoir receü ses sacrements"
             }
           ],
           "confiance": 88,
@@ -8965,7 +9037,8 @@
               "date": "1875-08-20",
               "commune": "Saint-Malo-des-Trois-Fontaines",
               "archives": "Archives du Morbihan, vue 19",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/19"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/19",
+              "passage": "âgé de soixante-neuf ans, profession de maçon … la déclaration … faite par Perrin Pierre-Marie … âgé de vingt-six ans, profession de maçon, qui a dit être fils du défunt"
             }
           ],
           "confiance": 96,
@@ -9071,7 +9144,8 @@
               "date": "1857-08-06",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 315",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/315"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/315",
+              "passage": "fils des feus Charles Even et de Jeanne Conin, veuf de Perrine Arhur, est décédé à Kerloi en cette commune le cinq août à sept heures du soir, à l'âge de soixante huit ans"
             },
             {
               "document": "Mariage de Vincent Marie Dano et d'Andrée Marie Julienne Charlo",
@@ -9129,7 +9203,8 @@
               "date": "1831-03-30",
               "commune": "Saint-Allouestre",
               "archives": "Archives du Morbihan, vue 134",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757822d9/daogrp/0/134"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488757822d9/daogrp/0/134",
+              "passage": "Simon Le Cadre âgé de soixante douze ans, cultivateur, veuf de Jeanne Merlet, est décédé le vingt neuf du courant environ deux heures du matin chez le dit Fulgence Le Corre son gendre"
             },
             {
               "document": "Baptême de Simon Mathurin Le Cadre",
@@ -9175,7 +9250,8 @@
               "date": "1843-12-17",
               "commune": "Saint-Jean-Brévelay",
               "archives": "Archives du Morbihan, vue 20",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/20"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6a79b04732e62613/daogrp/0/20",
+              "passage": "un enfant du sexe féminin né hier au soir vers minuit au même lieu, de lui déclarant et de Françoise Jéhanno agée de trente sept ans son épouse … le prénom de Marie"
             }
           ],
           "confiance": 92,
@@ -9194,7 +9270,8 @@
               "date": "1893-01-11",
               "commune": "Saint-Malo-des-Trois-Fontaines",
               "archives": "Archives du Morbihan, vue 83",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83",
+              "passage": "fils majeur de Le Cadre Mathurin décédé … à Saint Jean Brévelay le dix sept octobre mil huit cent soixante dix neuf"
             },
             {
               "document": "Décès de Mathurin Le Cadre",
@@ -9220,7 +9297,8 @@
               "date": "1879-10-07",
               "commune": "Saint-Jean-Brévelay",
               "archives": "Archives du Morbihan, vue 100",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta198ad3f4553dc250/daogrp/0/100"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta198ad3f4553dc250/daogrp/0/100",
+              "passage": "né en la commune de Saint Jean Brévelay (rayé) Guéhenno"
             }
           ],
           "confiance": 96,
@@ -9266,7 +9344,8 @@
               "date": "1804-01-24",
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 330",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a24f7569de/daogrp/0/330"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a24f7569de/daogrp/0/330",
+              "passage": "et Perrine Le Clère, majeure, fille de feu Julien et de Mathurinne Blanchard, âgée de trente ans"
             },
             {
               "document": "Baptême de Perrine Le Clère",
@@ -9292,7 +9371,8 @@
               "date": "1879-10-07",
               "commune": "Saint-Jean-Brévelay",
               "archives": "Archives du Morbihan, vue 100",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta198ad3f4553dc250/daogrp/0/100"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta198ad3f4553dc250/daogrp/0/100",
+              "passage": "âgé de quarante six ans, profession de cultivateur … décédé le sept octobre à trois heures du soir"
             },
             {
               "document": "Naissance de Mathurin Le Cadre",
@@ -9385,7 +9465,8 @@
               "date": "1688-02-06",
               "commune": "Guégon",
               "archives": "Archives du Morbihan, vue 114",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/114"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/114",
+              "passage": "Guillemette Le Breton du village de Poulbout, décédée le 5 (mois rayé et corrigé) 1688 … a esté inhumée dans le chanceau de l'église de Guégon à la 2e tombe devant le St Sacrement, le 6"
             }
           ],
           "confiance": 75,
@@ -9518,7 +9599,8 @@
               "date": "1718-01-15",
               "commune": "Guégon",
               "archives": "Archives du Morbihan, vue 588",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/588"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/588",
+              "passage": "L'an de grace mil sept cent dix sept (« sept » rayé, « huit » écrit au-dessus) le quinzième jour du mois de janvier"
             }
           ],
           "confiance": 96,
@@ -9564,7 +9646,8 @@
               "date": "1784-02-20",
               "commune": "Guégon",
               "archives": "Archives du Morbihan, vue 592",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8454b0178d5a38dd/daogrp/0/592"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8454b0178d5a38dd/daogrp/0/592",
+              "passage": "Mathurin Dano âgé de vingt sept ans fils de feu Louis et Yvonne Dinahet"
             },
             {
               "document": "Baptême de Mathurin Dano",
@@ -9859,7 +9942,8 @@
               "date": "1885",
               "commune": "Saint-Malo-des-Trois-Fontaines",
               "archives": "Internet Archive",
-              "lien": "https://archive.org/details/mmoiresvolume04fragoog"
+              "lien": "https://archive.org/details/mmoiresvolume04fragoog",
+              "passage": "Où regarder : Rapport général sur les épidémies de 1885, pages 31 et 32, l'école libre des filles de Saint-Malo-des-Trois-Fontaines."
             },
             {
               "document": "Décès de Marie Anne Prêteseille",
@@ -10047,7 +10131,8 @@
               "date": "1519",
               "commune": "Taupont",
               "archives": "Internet Archive",
-              "lien": "https://archive.org/details/inventairesommai04morb"
+              "lien": "https://archive.org/details/inventairesommai04morb",
+              "passage": "Où regarder : l'introduction de l'inventaire des archives du Morbihan, page XI, « Création des registres paroissiaux », la liste des paroisses et leur première année."
             }
           ],
           "confiance": 88,
@@ -10066,7 +10151,8 @@
               "date": "1609",
               "commune": "Le Roc-Saint-André",
               "archives": "Internet Archive",
-              "lien": "https://archive.org/details/inventairesommai04morb"
+              "lien": "https://archive.org/details/inventairesommai04morb",
+              "passage": "Où regarder : l'introduction de l'inventaire des archives du Morbihan, page XIII, « Propriété des registres », le passage sur le Roc-Saint-André et Guillaume Poullain."
             }
           ],
           "confiance": 70,
@@ -10125,7 +10211,8 @@
               "date": "1705-12-30",
               "commune": "Guégon",
               "archives": "Internet Archive",
-              "lien": "https://archive.org/details/inventairesommai04morb"
+              "lien": "https://archive.org/details/inventairesommai04morb",
+              "passage": "Où regarder : inventaire des archives, supplément à la série E, canton de Josselin, page 133, paroisse de Guégon, l'entrée du 30 décembre 1705 signée V. Bourée."
             }
           ],
           "confiance": 78,
@@ -10144,7 +10231,8 @@
               "date": "1705-12-30",
               "commune": "Guégon",
               "archives": "Internet Archive",
-              "lien": "https://archive.org/details/inventairesommai04morb"
+              "lien": "https://archive.org/details/inventairesommai04morb",
+              "passage": "Où regarder : inventaire des archives, supplément à la série E, canton de Josselin, page 133, paroisse de Guégon, l'entrée du 20 mai 1682."
             },
             {
               "document": "Inhumation de Louis Farault",
@@ -10237,7 +10325,8 @@
               "date": "1531",
               "commune": "Bignan",
               "archives": "Internet Archive",
-              "lien": "https://archive.org/details/inventairesommai04morb"
+              "lien": "https://archive.org/details/inventairesommai04morb",
+              "passage": "Où regarder : inventaire des archives du Morbihan, page 286, commune de Bignan, registre 1531-1599, la première entrée de 1531 en latin sur la cherté du seigle et du froment."
             }
           ],
           "confiance": 88,
@@ -10290,7 +10379,8 @@
               "date": "1760-10-01",
               "commune": "Bignan",
               "archives": "Archives du Morbihan, vue 88",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/88"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/88",
+              "passage": "L'an de grace mil sept cent soixante le deuxiesme octobre a esté inhumé dans le cimetière de cette paroisse le corps de Perrine Guillo morte hier au village de Kerkado âgée d'environ 45(?) ans … ont assisté au convoy Guillaume Morice son mary"
             }
           ],
           "confiance": 92,
@@ -10309,7 +10399,8 @@
               "date": "1857-08-06",
               "commune": "Guéhenno",
               "archives": "Archives du Morbihan, vue 315",
-              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/315"
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/315",
+              "passage": "Marie Julienne Lecorff … est décédée au même lieu de la Ville Sotte, le dix huit août à dix heures du soir, à l'âge de trois ans"
             },
             {
               "document": "Naissance d'Alexis Vincent Marie Dano",
@@ -10360,7 +10451,8 @@
               "date": "1799-11-04",
               "commune": "Guéhenno",
               "archives": "Internet Archive",
-              "lien": "https://archive.org/details/bulletinpoly190002sociuoft"
+              "lien": "https://archive.org/details/bulletinpoly190002sociuoft",
+              "passage": "Où regarder : le livre sur la chouannerie dans le Morbihan, page 344, le combat du Mont et l'arrivée du général Schildt aux environs de Guéhenno."
             }
           ],
           "confiance": 70,
