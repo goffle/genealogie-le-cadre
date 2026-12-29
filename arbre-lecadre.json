@@ -5056,6 +5056,14 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544a3d20b101d/daogrp/0/711"
     },
     {
+      "date": "6 février 1755",
+      "titre": "Un tremblement de terre à Mohon",
+      "commune": "Mohon",
+      "dit": "Note du registre de la paroisse, recopiée page 324 de l'Inventaire des archives du Morbihan, colonne de gauche : « La nuit du 5 au 6 février 1755, environ minuit, on a senti une violente secousse de tremblement de terre ». Aucun ancêtre n'est nommé. Livre consultable sur Internet Archive.",
+      "fichier": "actes/1755-tremblement-de-terre-mohon.jpg",
+      "lien": "https://archive.org/details/inventairesommai04morb"
+    },
+    {
       "date": "19 avril 1760",
       "titre": "Sépulture de Michelle Jossic",
       "commune": "Bignan",
@@ -5078,6 +5086,14 @@
       "dit": "Registre de la paroisse, page de droite, avant-dernier acte. Morte la veille à Kercado, âgée de 80 ans. Son fils, Guillaume Morice, est là et signe « g morice ».",
       "fichier": "actes/1760-sepulture-yvonne-thebaut-bignan.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta95369dac72476ac2/daogrp/0/88"
+    },
+    {
+      "date": "13 novembre 1762",
+      "titre": "La neige et le vent qui tuent au retour du marché",
+      "commune": "Taupont",
+      "dit": "Note du curé Le Clerc, écrite en 1767 à la fin du registre des enterrements de 1762, et recopiée page 264 de l'Inventaire des archives du Morbihan. Elle commence en bas de la colonne de gauche. Aucun ancêtre n'est nommé. Livre consultable sur Internet Archive.",
+      "fichier": "actes/1762-froid-taupont.jpg",
+      "lien": "https://archive.org/details/inventairesommai04morb"
     },
     {
       "date": "14 février 1763",
@@ -6597,6 +6613,18 @@
           "titre": "La ferme des Dano, la Villéon, appartenait déjà à des nobles en 1427",
           "texte": "Une liste de 1427 la donne à Jehan Légal. En 1514, elle est au fils de François Lambart, et elle est « franche » : elle ne paie pas l'impôt des paysans. Louis Dano y est laboureur au dix-huitième siècle. Son fils Mathurin y naît en 1751, à la « métairie noble de la Villéon ».",
           "lien": "actes/1514-reformation-la-villeon-guehenno.jpg"
+        },
+        {
+          "sosa": 288,
+          "titre": "La terre tremble à Mohon dans la nuit du 5 au 6 février 1755",
+          "texte": "La secousse arrive vers minuit. Le registre de la paroisse la dit violente, et parle d'environ deux minutes. Mathurin Gicquel et Jeanne Picard se sont mariés à Mohon seize ans plus tôt, et leur fils Guillaume a environ sept ans. Le registre ne dit pas ce que la famille a senti.",
+          "lien": "actes/1755-tremblement-de-terre-mohon.jpg"
+        },
+        {
+          "sosa": 136,
+          "titre": "À Taupont, des hommes meurent de froid en rentrant du marché, le 13 novembre 1762",
+          "texte": "Il neige, et le soir un vent glacé se lève. Jean Vandange revient du marché de Josselin. Il se couche près d'un buisson, presque arrivé chez lui, et il y meurt. Le curé connaissait trois autres hommes, « assez jeunes et forts », morts de la même façon en revenant d'un autre marché. Vincent Perrin et sa femme vivent à Taupont quatorze ans plus tard, à la naissance de leur fils Pierre.",
+          "lien": "actes/1762-froid-taupont.jpg"
         }
       ]
     },
