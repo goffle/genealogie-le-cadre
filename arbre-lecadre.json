@@ -5276,6 +5276,14 @@
       "lien": "https://archive.org/details/lettremesneveux00guilgoog"
     },
     {
+      "date": "4 novembre 1799",
+      "titre": "Le combat du Mont, en Guéhenno",
+      "commune": "Guéhenno",
+      "dit": "Une étude de la Société polymathique du Morbihan raconte la journée, d'après les lettres de l'administration de Pontivy conservées aux archives du Morbihan. Cadoudal campe ses hommes au village du Mont, en Guéhenno, à huit cents mètres d'une colonne républicaine de quatre-vingt-dix-huit soldats qui dort au bourg. Le matin du 4 novembre, un jeune paysan de la commune guide la colonne par le Mont. Une décharge l'arrête, le capitaine fait donner la baïonnette, et il ne reste bientôt que trente-huit hommes : quinze sont cernés dans un taillis, vingt-trois atteignent Vannes. Les chouans perdent huit hommes. Le bruit des fusils s'entend jusqu'à Pontivy. Page 344 du bulletin.",
+      "fichier": "actes/1799-combat-du-mont-guehenno.jpg",
+      "lien": "https://archive.org/details/bulletinpoly190002sociuoft"
+    },
+    {
       "date": "10 mai 1801",
       "titre": "Naissance de Mathurin Le Cadre",
       "commune": "Guéhenno",
@@ -6702,6 +6710,12 @@
           "titre": "Un Mathurin Jéhanno de Kerichin est au premier combat des chouans du Morbihan, en 1793",
           "texte": "Des soldats de la République emmènent l'abbé Le Clerc, curé de Saint-Jean-Brévelay. Des hommes de Bignan les attaquent sur la route de Josselin et le délivrent, mais il meurt de sa blessure trois semaines après. Le livre cite « Mathurin Jeanno, de Kerichein ». C'est très probablement notre Mathurin : même nom, même village, et il a vingt et un ans. Mais un autre Mathurin Jéhanno, son parrain, vivait à la même époque. Le livre date le combat du 8 septembre 1793.",
           "lien": "actes/1793-combat-colledo-mathurin-jehanno.jpg"
+        },
+        {
+          "sosa": 160,
+          "titre": "Une bataille se livre dans un village de Guéhenno, où Mathurin Dano a quarante-sept ans",
+          "texte": "Le 4 novembre 1799, les chouans de Cadoudal écrasent une colonne de la République au village du Mont, en Guéhenno. Mathurin Dano est né dans cette commune et y meurt en 1825 ; il a quarante-sept ans ce jour-là. Les fusils s'entendent jusqu'à Pontivy, à trente kilomètres.",
+          "lien": "actes/1799-combat-du-mont-guehenno.jpg"
         }
       ]
     }
