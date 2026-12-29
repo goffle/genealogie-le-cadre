@@ -540,21 +540,27 @@
         {
           "nom": "Naissance de Marie Françoise Perrin, Saint-Malo-des-Trois-Fontaines, 11 novembre 1862",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880198f6e/daogrp/0/47"
+        },
+        {
+          "nom": "Décès de Jean François Perrin, Saint-Malo-des-Trois-Fontaines, 20 août 1875",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/19"
         }
       ],
-      "description": "Maçon. Il a cinquante-six ans à la naissance de sa fille Marie Françoise, en 1862, et il signe l'acte lui-même. Il meurt le 20 août 1875, quand elle a douze ans.",
+      "description": "Maçon, né à Taupont. Il a cinquante-six ans à la naissance de sa fille Marie Françoise, en 1862, et il signe l'acte lui-même. Il meurt au Bois-Hervé le 20 août 1875, à quatre heures du matin. Son fils Pierre Marie est maçon aussi.",
       "metier": "Maçon",
-      "naissance": "vers 1806"
+      "naissance": "vers 1806",
+      "lieu_naissance": "Taupont",
+      "lieu_deces": "Bois-Hervé, Saint-Malo-des-Trois-Fontaines"
     },
     {
       "sosa": 35,
       "prenoms": "Marie Anne",
-      "nom": "Breteseille",
+      "nom": "Prêteseille",
       "deces": "17 janvier 1890",
-      "lieu_deces": "Saint-Malo-des-Trois-Fontaines, Morbihan",
+      "lieu_deces": "Bois-Hervé, Saint-Malo-des-Trois-Fontaines",
       "preuve": "acte",
       "bref": "Morte trois ans avant le mariage de sa fille",
-      "note": "Nommée dans l’acte de mariage de Marie Françoise, en 1893. Son nom est difficile à lire ; l’orthographe reste à confirmer.",
+      "note": "Son nom est écrit Prêteseille à son décès et Prêtseille à celui de son mari.",
       "sources": [
         {
           "nom": "Acte de mariage Le Cadre – Perrin, Saint-Malo-des-Trois-Fontaines, 11 janvier 1893",
@@ -563,11 +569,20 @@
         {
           "nom": "Naissance de Marie Françoise Perrin, Saint-Malo-des-Trois-Fontaines, 11 novembre 1862",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880198f6e/daogrp/0/47"
+        },
+        {
+          "nom": "Décès de Jean François Perrin, Saint-Malo-des-Trois-Fontaines, 20 août 1875",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/19"
+        },
+        {
+          "nom": "Décès de Marie Anne Prêteseille, Saint-Malo-des-Trois-Fontaines, 18 janvier 1890",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/88"
         }
       ],
-      "description": "Cultivatrice au Bois-Hervé. Elle a quarante-cinq ans à la naissance de sa fille Marie Françoise, en 1862. Elle meurt à Saint-Malo-des-Trois-Fontaines le 17 janvier 1890, trois ans avant le mariage de sa fille. Son nom est difficile à lire dans les actes.",
+      "description": "Cultivatrice au Bois-Hervé, née à Mohon. Elle a quarante-cinq ans à la naissance de sa fille Marie Françoise, en 1862. Elle meurt au Bois-Hervé le 17 janvier 1890, à dix heures du soir, trois ans avant le mariage de sa fille.",
       "metier": "Cultivatrice",
-      "naissance": "vers 1817"
+      "naissance": "vers 1816",
+      "lieu_naissance": "Mohon"
     },
     {
       "sosa": 36,
@@ -776,7 +791,7 @@
     {
       "sosa": 64,
       "nom": "Le Cadre",
-      "description": "Né à Guéhenno le 20 floréal an IX. Son père est laboureur au Collédo. Il devient laboureur au village de Kervaux. Veuf de Marie Caudal en juillet 1845, il épouse Perrine Arhur le 8 février 1846. Elle est née en 1810 : ce n'est pas la Perrine Arhur des Even. Il ne sait pas signer. Il est déjà mort en 1879.",
+      "description": "Né à Guéhenno le 20 floréal an IX. Son père est laboureur au Collédo. Il devient laboureur au village de Kervaux. Veuf de Marie Caudal en juillet 1845, il épouse Perrine Arhur le 8 février 1846. Elle est née en 1810 : ce n'est pas la Perrine Arhur des Even. Il ne sait pas signer. Il meurt à Kervaux Terre-Neuve le 17 septembre 1871, à soixante-dix ans. L'acte lui en donne soixante-treize.",
       "preuve": "acte",
       "prenoms": "Mathurin",
       "naissance": "10 mai 1801",
@@ -795,8 +810,14 @@
         {
           "nom": "Naissance de Mathurin Le Cadre, Guéhenno, 10 mai 1801",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/97"
+        },
+        {
+          "nom": "Décès de Mathurin Le Cadre père, Guéhenno, 18 septembre 1871",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/650"
         }
-      ]
+      ],
+      "deces": "17 septembre 1871",
+      "lieu_deces": "Kervaux Terre-Neuve, Guéhenno"
     },
     {
       "sosa": 65,
@@ -893,6 +914,63 @@
       "prenoms": "Françoise",
       "lieu_naissance": "Bignan",
       "bref": "Née en pluviôse an XIII"
+    },
+    {
+      "sosa": 68,
+      "prenoms": "Pierre",
+      "nom": "Perrin",
+      "preuve": "acte",
+      "bref": "Mort avant 1875",
+      "description": "Père de Jean François, le maçon du Bois-Hervé, né à Taupont vers 1806. Il est déjà mort en août 1875.",
+      "sources": [
+        {
+          "nom": "Décès de Jean François Perrin, Saint-Malo-des-Trois-Fontaines, 20 août 1875",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/19"
+        }
+      ]
+    },
+    {
+      "sosa": 69,
+      "prenoms": "Jeanne",
+      "nom": "Lépinay",
+      "preuve": "acte",
+      "bref": "Morte avant 1875",
+      "description": "Mère de Jean François Perrin, né à Taupont vers 1806. Elle est déjà morte en août 1875.",
+      "sources": [
+        {
+          "nom": "Décès de Jean François Perrin, Saint-Malo-des-Trois-Fontaines, 20 août 1875",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/19"
+        }
+      ]
+    },
+    {
+      "sosa": 70,
+      "prenoms": "Thomas",
+      "nom": "Prêteseille",
+      "preuve": "acte",
+      "bref": "Mort avant 1890",
+      "description": "Père de Marie Anne, née à Mohon vers 1816. Il est déjà mort en janvier 1890.",
+      "sources": [
+        {
+          "nom": "Décès de Marie Anne Prêteseille, Saint-Malo-des-Trois-Fontaines, 18 janvier 1890",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/88"
+        }
+      ]
+    },
+    {
+      "sosa": 71,
+      "prenoms": "Marie Anne",
+      "nom": "Peltes",
+      "preuve": "acte",
+      "bref": "Morte avant 1890",
+      "description": "Mère de Marie Anne Prêteseille, née à Mohon vers 1816. Elle est déjà morte en janvier 1890.",
+      "note": "Son nom se lit mal. L'orthographe reste à confirmer.",
+      "sources": [
+        {
+          "nom": "Décès de Marie Anne Prêteseille, Saint-Malo-des-Trois-Fontaines, 18 janvier 1890",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/88"
+        }
+      ]
     },
     {
       "sosa": 72,
@@ -1189,6 +1267,10 @@
         {
           "nom": "Mariage de Simon Le Cadre et Jeanne Merlet, Guéhenno, 17 février 1792",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta7633f720f5b9f77f/daogrp/0/14"
+        },
+        {
+          "nom": "Décès de Mathurin Le Cadre père, Guéhenno, 18 septembre 1871",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/650"
         }
       ],
       "naissance": "5 février 1767",
@@ -1221,6 +1303,10 @@
         {
           "nom": "Mariage de Simon Le Cadre et Jeanne Merlet, Guéhenno, 17 février 1792",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta7633f720f5b9f77f/daogrp/0/14"
+        },
+        {
+          "nom": "Décès de Mathurin Le Cadre père, Guéhenno, 18 septembre 1871",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/650"
         }
       ],
       "note": "L'acte de 1846 dit que Jeanne Merlet est morte à Guéhenno le 19 novembre 1819. Mais la Jeanne Merlet morte ce jour-là est la femme de Mathurin Jean. La date de sa mort reste donc à trouver.",
@@ -2628,6 +2714,68 @@
       "note": "Le mariage de Julien en 1744 ne nomme pas ses parents. Il le dit de la paroisse de Sérent, dont dépendait Le Roc-Saint-André. Julien meurt à soixante-deux ans le 1er mars 1779, l'âge exact de l'enfant baptisé en février 1717."
     },
     {
+      "sosa": 646,
+      "prenoms": "Mathurin",
+      "nom": "Eveno",
+      "preuve": "recoupe",
+      "bref": "Marié à seize ans",
+      "description": "Il naît au village de la Ville Beuve. Il a seize ans quand il épouse Jeanne Charlot, le 10 février 1722. Il signe au baptême de sa fille Vincente, en 1724. Devenu veuf, il se remarie avec Anne Robert. Il meurt à la Vieille Ville à soixante-quatre ans.",
+      "sources": [
+        {
+          "nom": "Baptême de Mathurin Eveno, Guégon, 9 juin 1705",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/380"
+        },
+        {
+          "nom": "Mariage de Mathurin Eveno et Jeanne Charlot, Guégon, 10 février 1722",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/665"
+        },
+        {
+          "nom": "Baptême de Vincente Eveno, Guégon, 6 septembre 1724",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/719"
+        },
+        {
+          "nom": "Inhumation de Mathurin Eveno, Guégon, 25 avril 1770",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8454b0178d5a38dd/daogrp/0/223"
+        }
+      ],
+      "naissance": "9 juin 1705",
+      "lieu_naissance": "Guégon",
+      "deces": "24 avril 1770",
+      "lieu_deces": "Guégon",
+      "note": "Le mariage de Vincente en 1744 ne nomme pas ses parents. Il la dit de Guégon, âgée d'environ vingt ans. L'enfant baptisée en septembre 1724 en a alors dix-neuf."
+    },
+    {
+      "sosa": 647,
+      "prenoms": "Jeanne",
+      "nom": "Charlot",
+      "preuve": "recoupe",
+      "bref": "Mariée trois jours après ses quinze ans",
+      "description": "Elle naît au bourg de Guégon. Elle épouse Mathurin Eveno le 10 février 1722. Leur fille Vincente naît au village des Touches en 1724. Elle meurt à la Vieille Ville à quarante-quatre ans.",
+      "sources": [
+        {
+          "nom": "Baptême de Jeanne Charlot, Guégon, 7 février 1707",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/404"
+        },
+        {
+          "nom": "Mariage de Mathurin Eveno et Jeanne Charlot, Guégon, 10 février 1722",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/665"
+        },
+        {
+          "nom": "Baptême de Vincente Eveno, Guégon, 6 septembre 1724",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/719"
+        },
+        {
+          "nom": "Inhumation de Jeanne Charlot, Guégon, 13 mars 1751",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/537"
+        }
+      ],
+      "naissance": "7 février 1707",
+      "lieu_naissance": "Guégon",
+      "deces": "12 mars 1751",
+      "lieu_deces": "Guégon",
+      "note": "Le mariage de Vincente en 1744 ne nomme pas ses parents. Il la dit de Guégon, âgée d'environ vingt ans. L'enfant baptisée en septembre 1724 en a alors dix-neuf."
+    },
+    {
       "sosa": 1024,
       "prenoms": "Julien",
       "nom": "Le Cadre",
@@ -2933,6 +3081,135 @@
       "note": "L'acte de 1728 lui donne environ soixante ans. Elle aurait alors eu dix-sept ans et un premier mari déjà mort en 1685 : l'âge est sans doute trop bas."
     },
     {
+      "sosa": 1292,
+      "prenoms": "Guillaume",
+      "nom": "Eveno",
+      "preuve": "acte",
+      "bref": "Père à quarante-cinq ans",
+      "description": "Il naît au village des Touches. Il épouse Françoise Janvier à Josselin, le 17 juin 1704. Leur fils Mathurin naît un an plus tard. Il meurt aux Touches, à soixante-dix-huit ans.",
+      "sources": [
+        {
+          "nom": "Baptême de Guillaume Eveno, Guégon, 29 mai 1660",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/581"
+        },
+        {
+          "nom": "Mariage de Guillaume Eveno et Françoise Janvier, Josselin, 17 juin 1704",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta203905c9292814c2/daogrp/0/180"
+        },
+        {
+          "nom": "Baptême de Mathurin Eveno, Guégon, 9 juin 1705",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/380"
+        },
+        {
+          "nom": "Inhumation de Guillaume Eveno, Guégon, 15 janvier 1739",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/269"
+        }
+      ],
+      "naissance": "28 mai 1660",
+      "lieu_naissance": "Guégon",
+      "deces": "14 janvier 1739",
+      "lieu_deces": "Guégon",
+      "note": "Le mariage de 1704 ne donne ni son âge ni ses parents. L'acte de 1739 le dit du village des Touches, âgé d'environ soixante-dix-huit ans : c'est le village et l'âge de l'enfant né en 1660. Un arbre publié sur Geneanet lui donne une autre femme, Marie Le Moine, mariée en 1682."
+    },
+    {
+      "sosa": 1293,
+      "prenoms": "Françoise",
+      "nom": "Janvier",
+      "preuve": "acte",
+      "bref": "Mariée à Josselin",
+      "description": "Elle vit dans la paroisse Sainte-Croix de Josselin quand elle épouse Guillaume Eveno, le 17 juin 1704. Leur fils Mathurin naît en juin 1705. Elle meurt au village des Touches, sept ans avant son mari.",
+      "sources": [
+        {
+          "nom": "Baptême de Françoise Janvier, Guégon, 16 février 1661",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/588"
+        },
+        {
+          "nom": "Mariage de Guillaume Eveno et Françoise Janvier, Josselin, 17 juin 1704",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta203905c9292814c2/daogrp/0/180"
+        },
+        {
+          "nom": "Baptême de Mathurin Eveno, Guégon, 9 juin 1705",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/380"
+        },
+        {
+          "nom": "Inhumation de Françoise Janvier, Guégon, 14 février 1732",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/129"
+        }
+      ],
+      "naissance": "vers février 1661",
+      "lieu_naissance": "Guégon",
+      "deces": "13 février 1732",
+      "lieu_deces": "Guégon",
+      "note": "Le baptême de 1661 est sans doute le sien, mais ce n'est pas certain. Elle aurait eu quarante-quatre ans à la naissance de Mathurin. L'acte de 1732 lui donne environ soixante-huit ans, contre soixante-dix d'après ce baptême."
+    },
+    {
+      "sosa": 1294,
+      "prenoms": "Julien",
+      "nom": "Charlot",
+      "preuve": "acte",
+      "bref": "Marié en même temps que trois autres couples",
+      "description": "Il a vingt-quatre ans quand il épouse Perrine Farault, le 22 février 1700. Ils vivent au bourg de Guégon à la naissance de leur fille Jeanne, en 1707. Il meurt au village de la Ville Daniel.",
+      "sources": [
+        {
+          "nom": "Baptême de Julien Charlot, Guégon, 26 juillet 1675",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/172"
+        },
+        {
+          "nom": "Mariage de Julien Charlot et Perrine Farault, Guégon, 22 février 1700",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/292"
+        },
+        {
+          "nom": "Baptême de Jeanne Charlot, Guégon, 7 février 1707",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/404"
+        },
+        {
+          "nom": "Inhumation de Julien Charlot, Guégon, 22 mai 1742",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/356"
+        }
+      ],
+      "naissance": "26 juillet 1675",
+      "lieu_naissance": "Guégon",
+      "deces": "21 mai 1742",
+      "lieu_deces": "Guégon"
+    },
+    {
+      "sosa": 1295,
+      "prenoms": "Perrine",
+      "nom": "Farault",
+      "preuve": "acte",
+      "bref": "Mariée à dix-huit ans",
+      "description": "Elle épouse Julien Charlot le 22 février 1700, dix-huit jours après ses fiançailles. Leur fille Jeanne naît au bourg de Guégon en 1707. Perrine meurt au bourg.",
+      "sources": [
+        {
+          "nom": "Mariage de Julien Charlot et Perrine Farault, Guégon, 22 février 1700",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/292"
+        },
+        {
+          "nom": "Baptême de Jeanne Charlot, Guégon, 7 février 1707",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/404"
+        },
+        {
+          "nom": "Inhumation de Perrine Farault, Guégon, 17 mars 1736",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/210"
+        },
+        {
+          "nom": "Fiançailles de Julien Charlot et Perrine Farault, Guégon, 4 février 1700",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/291"
+        },
+        {
+          "nom": "Baptême d'Olivier Charlot, Guégon, 2 mars 1710",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/450"
+        },
+        {
+          "nom": "Baptême de Perrine Charlot, Guégon, 15 janvier 1718",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/588"
+        }
+      ],
+      "naissance": "vers 1682",
+      "deces": "16 mars 1736",
+      "lieu_deces": "Guégon"
+    },
+    {
       "sosa": 2048,
       "prenoms": "Jean",
       "nom": "Le Cadre",
@@ -3073,227 +3350,6 @@
       ]
     },
     {
-      "sosa": 5152,
-      "prenoms": "Jean",
-      "nom": "Oger",
-      "preuve": "recoupe",
-      "bref": "Le plus ancien Oger connu",
-      "description": "Son fils Jean est baptisé au Roc-Saint-André le 24 juin 1621. Le curé écrit l'acte en latin.",
-      "sources": [
-        {
-          "nom": "Baptême de Jean Oger, Le Roc-Saint-André, 24 juin 1621",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/50"
-        }
-      ],
-      "note": "Le mariage de 1650 ne nomme pas les parents de Jean. L'acte de décès de 1693 lui donne environ soixante-douze ans, ce qui correspond à ce baptême de juin 1621."
-    },
-    {
-      "sosa": 5153,
-      "prenoms": "Yvonne",
-      "nom": "Vailland",
-      "preuve": "recoupe",
-      "bref": "Mère d'un enfant né en 1621",
-      "description": "Femme de Jean Oger. L'acte de baptême de leur fils Jean, en latin, l'appelle « Yvona Vailland ».",
-      "sources": [
-        {
-          "nom": "Baptême de Jean Oger, Le Roc-Saint-André, 24 juin 1621",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/50"
-        }
-      ],
-      "note": "Le mariage de 1650 ne nomme pas les parents de Jean. L'acte de décès de 1693 lui donne environ soixante-douze ans, ce qui correspond à ce baptême de juin 1621."
-    },
-    {
-      "sosa": 646,
-      "prenoms": "Mathurin",
-      "nom": "Eveno",
-      "preuve": "recoupe",
-      "bref": "Marié à seize ans",
-      "description": "Il naît au village de la Ville Beuve. Il a seize ans quand il épouse Jeanne Charlot, le 10 février 1722. Il signe au baptême de sa fille Vincente, en 1724. Devenu veuf, il se remarie avec Anne Robert. Il meurt à la Vieille Ville à soixante-quatre ans.",
-      "sources": [
-        {
-          "nom": "Baptême de Mathurin Eveno, Guégon, 9 juin 1705",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/380"
-        },
-        {
-          "nom": "Mariage de Mathurin Eveno et Jeanne Charlot, Guégon, 10 février 1722",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/665"
-        },
-        {
-          "nom": "Baptême de Vincente Eveno, Guégon, 6 septembre 1724",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/719"
-        },
-        {
-          "nom": "Inhumation de Mathurin Eveno, Guégon, 25 avril 1770",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta8454b0178d5a38dd/daogrp/0/223"
-        }
-      ],
-      "naissance": "9 juin 1705",
-      "lieu_naissance": "Guégon",
-      "deces": "24 avril 1770",
-      "lieu_deces": "Guégon",
-      "note": "Le mariage de Vincente en 1744 ne nomme pas ses parents. Il la dit de Guégon, âgée d'environ vingt ans. L'enfant baptisée en septembre 1724 en a alors dix-neuf."
-    },
-    {
-      "sosa": 647,
-      "prenoms": "Jeanne",
-      "nom": "Charlot",
-      "preuve": "recoupe",
-      "bref": "Mariée trois jours après ses quinze ans",
-      "description": "Elle naît au bourg de Guégon. Elle épouse Mathurin Eveno le 10 février 1722. Leur fille Vincente naît au village des Touches en 1724. Elle meurt à la Vieille Ville à quarante-quatre ans.",
-      "sources": [
-        {
-          "nom": "Baptême de Jeanne Charlot, Guégon, 7 février 1707",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/404"
-        },
-        {
-          "nom": "Mariage de Mathurin Eveno et Jeanne Charlot, Guégon, 10 février 1722",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/665"
-        },
-        {
-          "nom": "Baptême de Vincente Eveno, Guégon, 6 septembre 1724",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/719"
-        },
-        {
-          "nom": "Inhumation de Jeanne Charlot, Guégon, 13 mars 1751",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/537"
-        }
-      ],
-      "naissance": "7 février 1707",
-      "lieu_naissance": "Guégon",
-      "deces": "12 mars 1751",
-      "lieu_deces": "Guégon",
-      "note": "Le mariage de Vincente en 1744 ne nomme pas ses parents. Il la dit de Guégon, âgée d'environ vingt ans. L'enfant baptisée en septembre 1724 en a alors dix-neuf."
-    },
-    {
-      "sosa": 1292,
-      "prenoms": "Guillaume",
-      "nom": "Eveno",
-      "preuve": "acte",
-      "bref": "Père à quarante-cinq ans",
-      "description": "Il naît au village des Touches. Il épouse Françoise Janvier à Josselin, le 17 juin 1704. Leur fils Mathurin naît un an plus tard. Il meurt aux Touches, à soixante-dix-huit ans.",
-      "sources": [
-        {
-          "nom": "Baptême de Guillaume Eveno, Guégon, 29 mai 1660",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/581"
-        },
-        {
-          "nom": "Mariage de Guillaume Eveno et Françoise Janvier, Josselin, 17 juin 1704",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta203905c9292814c2/daogrp/0/180"
-        },
-        {
-          "nom": "Baptême de Mathurin Eveno, Guégon, 9 juin 1705",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/380"
-        },
-        {
-          "nom": "Inhumation de Guillaume Eveno, Guégon, 15 janvier 1739",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/269"
-        }
-      ],
-      "naissance": "28 mai 1660",
-      "lieu_naissance": "Guégon",
-      "deces": "14 janvier 1739",
-      "lieu_deces": "Guégon",
-      "note": "Le mariage de 1704 ne donne ni son âge ni ses parents. L'acte de 1739 le dit du village des Touches, âgé d'environ soixante-dix-huit ans : c'est le village et l'âge de l'enfant né en 1660. Un arbre publié sur Geneanet lui donne une autre femme, Marie Le Moine, mariée en 1682."
-    },
-    {
-      "sosa": 1293,
-      "prenoms": "Françoise",
-      "nom": "Janvier",
-      "preuve": "acte",
-      "bref": "Mariée à Josselin",
-      "description": "Elle vit dans la paroisse Sainte-Croix de Josselin quand elle épouse Guillaume Eveno, le 17 juin 1704. Leur fils Mathurin naît en juin 1705. Elle meurt au village des Touches, sept ans avant son mari.",
-      "sources": [
-        {
-          "nom": "Baptême de Françoise Janvier, Guégon, 16 février 1661",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/588"
-        },
-        {
-          "nom": "Mariage de Guillaume Eveno et Françoise Janvier, Josselin, 17 juin 1704",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta203905c9292814c2/daogrp/0/180"
-        },
-        {
-          "nom": "Baptême de Mathurin Eveno, Guégon, 9 juin 1705",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/380"
-        },
-        {
-          "nom": "Inhumation de Françoise Janvier, Guégon, 14 février 1732",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/129"
-        }
-      ],
-      "naissance": "vers février 1661",
-      "lieu_naissance": "Guégon",
-      "deces": "13 février 1732",
-      "lieu_deces": "Guégon",
-      "note": "Le baptême de 1661 est sans doute le sien, mais ce n'est pas certain. Elle aurait eu quarante-quatre ans à la naissance de Mathurin. L'acte de 1732 lui donne environ soixante-huit ans, contre soixante-dix d'après ce baptême."
-    },
-    {
-      "sosa": 1294,
-      "prenoms": "Julien",
-      "nom": "Charlot",
-      "preuve": "acte",
-      "bref": "Marié en même temps que trois autres couples",
-      "description": "Il a vingt-quatre ans quand il épouse Perrine Farault, le 22 février 1700. Ils vivent au bourg de Guégon à la naissance de leur fille Jeanne, en 1707. Il meurt au village de la Ville Daniel.",
-      "sources": [
-        {
-          "nom": "Baptême de Julien Charlot, Guégon, 26 juillet 1675",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/172"
-        },
-        {
-          "nom": "Mariage de Julien Charlot et Perrine Farault, Guégon, 22 février 1700",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/292"
-        },
-        {
-          "nom": "Baptême de Jeanne Charlot, Guégon, 7 février 1707",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/404"
-        },
-        {
-          "nom": "Inhumation de Julien Charlot, Guégon, 22 mai 1742",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/356"
-        }
-      ],
-      "naissance": "26 juillet 1675",
-      "lieu_naissance": "Guégon",
-      "deces": "21 mai 1742",
-      "lieu_deces": "Guégon"
-    },
-    {
-      "sosa": 1295,
-      "prenoms": "Perrine",
-      "nom": "Farault",
-      "preuve": "acte",
-      "bref": "Mariée à dix-huit ans",
-      "description": "Elle épouse Julien Charlot le 22 février 1700, dix-huit jours après ses fiançailles. Leur fille Jeanne naît au bourg de Guégon en 1707. Perrine meurt au bourg.",
-      "sources": [
-        {
-          "nom": "Mariage de Julien Charlot et Perrine Farault, Guégon, 22 février 1700",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/292"
-        },
-        {
-          "nom": "Baptême de Jeanne Charlot, Guégon, 7 février 1707",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/404"
-        },
-        {
-          "nom": "Inhumation de Perrine Farault, Guégon, 17 mars 1736",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta64565a3fd78ac2ec/daogrp/0/210"
-        },
-        {
-          "nom": "Fiançailles de Julien Charlot et Perrine Farault, Guégon, 4 février 1700",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/291"
-        },
-        {
-          "nom": "Baptême d'Olivier Charlot, Guégon, 2 mars 1710",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/450"
-        },
-        {
-          "nom": "Baptême de Perrine Charlot, Guégon, 15 janvier 1718",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaf561fcf63ae03a61/daogrp/0/588"
-        }
-      ],
-      "naissance": "vers 1682",
-      "deces": "16 mars 1736",
-      "lieu_deces": "Guégon"
-    },
-    {
       "sosa": 2584,
       "prenoms": "Vincent",
       "nom": "Eveno",
@@ -3416,104 +3472,6 @@
       "note": "Le mariage de Julien en 1700 ne nomme pas ses parents. Il lui donne vingt-quatre ans, l'âge exact de l'enfant baptisé en juillet 1675."
     },
     {
-      "sosa": 5168,
-      "prenoms": "Yves",
-      "nom": "Eveno",
-      "preuve": "recoupe",
-      "bref": "Le plus ancien Eveno connu",
-      "description": "Mari de Marie Dubot. Leur fils Vincent est baptisé à Guégon le 26 février 1629.",
-      "sources": [
-        {
-          "nom": "Baptême de Vincent Eveno, Guégon, 26 février 1629",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/275"
-        },
-        {
-          "nom": "Inhumation d'Yves Eveno, Guégon, 9 décembre 1658",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e00b2d69854e2b0/daogrp/0/11"
-        }
-      ],
-      "deces": "décembre 1658",
-      "lieu_deces": "Guégon",
-      "note": "L'acte d'inhumation de 1658 ne donne que son nom. C'est peut-être un autre Yves Eveno."
-    },
-    {
-      "sosa": 5169,
-      "prenoms": "Marie",
-      "nom": "Dubot",
-      "preuve": "recoupe",
-      "bref": "Orpheline de mère à trois ans",
-      "description": "Son fils Vincent naît quand elle a vingt-six ans. Elle vit au village des Touches. Elle est enterrée dans le chœur de l'église à soixante-seize ans.",
-      "sources": [
-        {
-          "nom": "Baptême de Marie Dubot, Guégon, 15 août 1602",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/90"
-        },
-        {
-          "nom": "Baptême de Vincent Eveno, Guégon, 26 février 1629",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/275"
-        },
-        {
-          "nom": "Inhumation de Marie Dubot, Guégon, 26 février 1679",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/216"
-        }
-      ],
-      "naissance": "15 août 1602",
-      "lieu_naissance": "Guégon",
-      "deces": "février 1679",
-      "lieu_deces": "Guégon",
-      "note": "Le baptême de 1602 est sans doute celui de la femme d'Yves Eveno. Elle est enterrée comme habitante des Touches, le village où vivait Guillaume Dubot. La marraine de son fils s'appelle Salouart, comme sa mère."
-    },
-    {
-      "sosa": 10338,
-      "prenoms": "Guillaume",
-      "nom": "Dubot",
-      "preuve": "recoupe",
-      "bref": "Marié en 1588, sous Henri III",
-      "description": "Il vit au village des Touches. Il épouse Jeanne Salouart en juillet 1588, le même jour que Thomasse Dubot et Grégoire Salouart. Il est enterré dans l'église.",
-      "sources": [
-        {
-          "nom": "Mariage de Guillaume Dubot et Jeanne Salouart, Guégon, juillet 1588",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaff4951e91bddb840/daogrp/0/13"
-        },
-        {
-          "nom": "Baptême de Marie Dubot, Guégon, 15 août 1602",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/90"
-        },
-        {
-          "nom": "Inhumation de Guillaume Dubot, Guégon, 17 janvier 1618",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaff4951e91bddb840/daogrp/0/95"
-        }
-      ],
-      "deces": "janvier 1618",
-      "lieu_deces": "Guégon",
-      "note": "Le baptême de 1602 est sans doute celui de la femme d'Yves Eveno. Elle est enterrée comme habitante des Touches, le village où vivait Guillaume Dubot. La marraine de son fils s'appelle Salouart, comme sa mère."
-    },
-    {
-      "sosa": 10339,
-      "prenoms": "Jeanne",
-      "nom": "Salouart",
-      "preuve": "recoupe",
-      "bref": "Morte quand sa fille a trois ans",
-      "description": "Elle épouse Guillaume Dubot en juillet 1588. Leur fille Marie naît quatorze ans plus tard. Elle est enterrée dans l'église, entre deux autels.",
-      "sources": [
-        {
-          "nom": "Mariage de Guillaume Dubot et Jeanne Salouart, Guégon, juillet 1588",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaff4951e91bddb840/daogrp/0/13"
-        },
-        {
-          "nom": "Baptême de Marie Dubot, Guégon, 15 août 1602",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/90"
-        },
-        {
-          "nom": "Inhumation de Jeanne Salouart, Guégon, 15 décembre 1605",
-          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaff4951e91bddb840/daogrp/0/84"
-        }
-      ],
-      "deces": "décembre 1605",
-      "lieu_deces": "Guégon",
-      "note": "Le baptême de 1602 est sans doute celui de la femme d'Yves Eveno. Elle est enterrée comme habitante des Touches, le village où vivait Guillaume Dubot. La marraine de son fils s'appelle Salouart, comme sa mère."
-    },
-    {
       "sosa": 2590,
       "prenoms": "Julien",
       "nom": "Farault",
@@ -3580,6 +3538,84 @@
       "naissance": "vers le 4 juin 1663",
       "lieu_naissance": "Guégon",
       "note": "Le baptême de Perrine n'a pas été retrouvé et son mariage ne nomme pas ses parents. Quatre indices mènent à cette famille. Le parrain de son fils, en 1710, s'appelle Olivier Farault, comme un fils de Julien né en 1690. La marraine de sa fille, en 1718, est une fille de Julien Farault. Un prêtre, Pierre Farault, est à ses fiançailles et marie sa fille Jeanne : il meurt à Couesmean, le village de Julien. Entre les enfants de 1681 et de 1685, il y a la place pour Perrine."
+    },
+    {
+      "sosa": 5152,
+      "prenoms": "Jean",
+      "nom": "Oger",
+      "preuve": "recoupe",
+      "bref": "Le plus ancien Oger connu",
+      "description": "Son fils Jean est baptisé au Roc-Saint-André le 24 juin 1621. Le curé écrit l'acte en latin.",
+      "sources": [
+        {
+          "nom": "Baptême de Jean Oger, Le Roc-Saint-André, 24 juin 1621",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/50"
+        }
+      ],
+      "note": "Le mariage de 1650 ne nomme pas les parents de Jean. L'acte de décès de 1693 lui donne environ soixante-douze ans, ce qui correspond à ce baptême de juin 1621."
+    },
+    {
+      "sosa": 5153,
+      "prenoms": "Yvonne",
+      "nom": "Vailland",
+      "preuve": "recoupe",
+      "bref": "Mère d'un enfant né en 1621",
+      "description": "Femme de Jean Oger. L'acte de baptême de leur fils Jean, en latin, l'appelle « Yvona Vailland ».",
+      "sources": [
+        {
+          "nom": "Baptême de Jean Oger, Le Roc-Saint-André, 24 juin 1621",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafc96585087a57f47/daogrp/0/50"
+        }
+      ],
+      "note": "Le mariage de 1650 ne nomme pas les parents de Jean. L'acte de décès de 1693 lui donne environ soixante-douze ans, ce qui correspond à ce baptême de juin 1621."
+    },
+    {
+      "sosa": 5168,
+      "prenoms": "Yves",
+      "nom": "Eveno",
+      "preuve": "recoupe",
+      "bref": "Le plus ancien Eveno connu",
+      "description": "Mari de Marie Dubot. Leur fils Vincent est baptisé à Guégon le 26 février 1629.",
+      "sources": [
+        {
+          "nom": "Baptême de Vincent Eveno, Guégon, 26 février 1629",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/275"
+        },
+        {
+          "nom": "Inhumation d'Yves Eveno, Guégon, 9 décembre 1658",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta6e00b2d69854e2b0/daogrp/0/11"
+        }
+      ],
+      "deces": "décembre 1658",
+      "lieu_deces": "Guégon",
+      "note": "L'acte d'inhumation de 1658 ne donne que son nom. C'est peut-être un autre Yves Eveno."
+    },
+    {
+      "sosa": 5169,
+      "prenoms": "Marie",
+      "nom": "Dubot",
+      "preuve": "recoupe",
+      "bref": "Orpheline de mère à trois ans",
+      "description": "Son fils Vincent naît quand elle a vingt-six ans. Elle vit au village des Touches. Elle est enterrée dans le chœur de l'église à soixante-seize ans.",
+      "sources": [
+        {
+          "nom": "Baptême de Marie Dubot, Guégon, 15 août 1602",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/90"
+        },
+        {
+          "nom": "Baptême de Vincent Eveno, Guégon, 26 février 1629",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/275"
+        },
+        {
+          "nom": "Inhumation de Marie Dubot, Guégon, 26 février 1679",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta371945aae1f3683b/daogrp/0/216"
+        }
+      ],
+      "naissance": "15 août 1602",
+      "lieu_naissance": "Guégon",
+      "deces": "février 1679",
+      "lieu_deces": "Guégon",
+      "note": "Le baptême de 1602 est sans doute celui de la femme d'Yves Eveno. Elle est enterrée comme habitante des Touches, le village où vivait Guillaume Dubot. La marraine de son fils s'appelle Salouart, comme sa mère."
     },
     {
       "sosa": 5180,
@@ -3652,6 +3688,56 @@
         }
       ],
       "note": "Le lien passe par Mathurine, dont le mariage de 1680 ne nomme pas les parents."
+    },
+    {
+      "sosa": 10338,
+      "prenoms": "Guillaume",
+      "nom": "Dubot",
+      "preuve": "recoupe",
+      "bref": "Marié en 1588, sous Henri III",
+      "description": "Il vit au village des Touches. Il épouse Jeanne Salouart en juillet 1588, le même jour que Thomasse Dubot et Grégoire Salouart. Il est enterré dans l'église.",
+      "sources": [
+        {
+          "nom": "Mariage de Guillaume Dubot et Jeanne Salouart, Guégon, juillet 1588",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaff4951e91bddb840/daogrp/0/13"
+        },
+        {
+          "nom": "Baptême de Marie Dubot, Guégon, 15 août 1602",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/90"
+        },
+        {
+          "nom": "Inhumation de Guillaume Dubot, Guégon, 17 janvier 1618",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaff4951e91bddb840/daogrp/0/95"
+        }
+      ],
+      "deces": "janvier 1618",
+      "lieu_deces": "Guégon",
+      "note": "Le baptême de 1602 est sans doute celui de la femme d'Yves Eveno. Elle est enterrée comme habitante des Touches, le village où vivait Guillaume Dubot. La marraine de son fils s'appelle Salouart, comme sa mère."
+    },
+    {
+      "sosa": 10339,
+      "prenoms": "Jeanne",
+      "nom": "Salouart",
+      "preuve": "recoupe",
+      "bref": "Morte quand sa fille a trois ans",
+      "description": "Elle épouse Guillaume Dubot en juillet 1588. Leur fille Marie naît quatorze ans plus tard. Elle est enterrée dans l'église, entre deux autels.",
+      "sources": [
+        {
+          "nom": "Mariage de Guillaume Dubot et Jeanne Salouart, Guégon, juillet 1588",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaff4951e91bddb840/daogrp/0/13"
+        },
+        {
+          "nom": "Baptême de Marie Dubot, Guégon, 15 août 1602",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta50728447fdd53da8/daogrp/0/90"
+        },
+        {
+          "nom": "Inhumation de Jeanne Salouart, Guégon, 15 décembre 1605",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaff4951e91bddb840/daogrp/0/84"
+        }
+      ],
+      "deces": "décembre 1605",
+      "lieu_deces": "Guégon",
+      "note": "Le baptême de 1602 est sans doute celui de la femme d'Yves Eveno. Elle est enterrée comme habitante des Touches, le village où vivait Guillaume Dubot. La marraine de son fils s'appelle Salouart, comme sa mère."
     }
   ],
   "pistes": [
@@ -4986,7 +5072,7 @@
       "date": "11 novembre 1862",
       "titre": "Naissance de Marie Françoise Perrin",
       "commune": "Saint-Malo-des-Trois-Fontaines",
-      "dit": "Née à neuf heures du soir au Bois-Hervé, fille de Jean François Perrin, 56 ans, maçon, et de Marie Anne Breteseille, 45 ans, cultivatrice. Le père signe en grosses capitales.",
+      "dit": "Née à neuf heures du soir au Bois-Hervé, fille de Jean François Perrin, 56 ans, maçon, et de Marie Anne Prêteseille, 45 ans, cultivatrice. Le père signe en grosses capitales.",
       "fichier": "actes/1862-naissance-marie-francoise-perrin-saint-malo-des-trois-fontaines.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta5448880198f6e/daogrp/0/47"
     },
@@ -5015,12 +5101,28 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtaa6f9a27e081621f7/daogrp/0/82"
     },
     {
+      "date": "18 septembre 1871",
+      "titre": "Décès de Mathurin Le Cadre père",
+      "commune": "Guéhenno",
+      "dit": "Acte 32. Il meurt la veille à sept heures du soir, à Kervaux Terre-Neuve. Il est fils de Simon Le Cadre et de Jeanne Merlet, et mari de Perrine Arhur. Deux voisins déclarent sa mort.",
+      "fichier": "actes/1871-deces-mathurin-le-cadre-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/650"
+    },
+    {
       "date": "9 juillet 1873",
       "titre": "Mariage de Mathurin Le Cadre et Marie Morvan",
       "commune": "Saint-Jean-Brévelay",
       "dit": "Acte 8, page de droite. Il a trente-sept ans, elle vingt-neuf. En petit, au milieu : ils reconnaissent Joseph Marie Morvan « pour leur fils ». La mère de Marie est présente. Les mariés ne savent pas signer.",
       "fichier": "actes/1873-mariage-mathurin-le-cadre-marie-morvan-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtab1a398a83ab8fb68/daogrp/0/7"
+    },
+    {
+      "date": "20 août 1875",
+      "titre": "Décès de Jean François Perrin",
+      "commune": "Saint-Malo-des-Trois-Fontaines",
+      "dit": "Acte 19. Maçon, né à Taupont, soixante-neuf ans. Il est fils de Pierre Perrin et de Jeanne Lépinay. Son fils Pierre Marie, maçon lui aussi, déclare sa mort et signe.",
+      "fichier": "actes/1875-deces-jean-francois-perrin-saint-malo.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/19"
     },
     {
       "date": "7 octobre 1879",
@@ -5071,6 +5173,14 @@
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488755f242b/daogrp/0/77"
     },
     {
+      "date": "18 janvier 1890",
+      "titre": "Décès de Marie Anne Prêteseille",
+      "commune": "Saint-Malo-des-Trois-Fontaines",
+      "dit": "Acte 1. Née à Mohon, veuve de Jean François Perrin, elle meurt la veille au Bois-Hervé, à dix heures du soir. Elle est fille de Thomas Prêteseille. Le nom de sa mère se lit mal, sans doute Peltes.",
+      "fichier": "actes/1890-deces-marie-anne-preteseille-saint-malo.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta544888006c28e/daogrp/0/88"
+    },
+    {
       "date": "2 novembre 1890",
       "titre": "Mariage de Vincent Marie Dano et d'Andrée Marie Julienne Charlo",
       "commune": "Guéhenno",
@@ -5090,7 +5200,7 @@
       "date": "11 janvier 1893",
       "titre": "Mariage de Joseph Marie Le Cadre et de Marie Françoise Perrin",
       "commune": "Saint-Malo-des-Trois-Fontaines",
-      "dit": "Joseph Marie Le Cadre, 26 ans, né à Saint-Jean-Brévelay le 8 août 1866, est fils de feu Mathurin Le Cadre et de Marie Morvan. Marie Françoise Perrin, 30 ans, est fille de feu Jean François Perrin et de feue Marie Anne Breteseille.",
+      "dit": "Joseph Marie Le Cadre, 26 ans, né à Saint-Jean-Brévelay le 8 août 1866, est fils de feu Mathurin Le Cadre et de Marie Morvan. Marie Françoise Perrin, 30 ans, est fille de feu Jean François Perrin et de feue Marie Anne Prêteseille.",
       "fichier": "actes/1893-mariage-le-cadre-perrin-saint-malo-des-trois-fontaines.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta54488800dbb02/daogrp/0/83"
     },
@@ -5482,6 +5592,11 @@
           "sosa": 66,
           "titre": "Yves Morvan meurt le jour des trois ans de son petit-fils Joseph, en 1869",
           "texte": "Le 8 août 1866, c'est lui qui va déclarer la naissance de Joseph à la mairie, parce que le père n'est pas nommé. Il meurt le 8 août 1869."
+        },
+        {
+          "sosa": 64,
+          "titre": "Mathurin Le Cadre père et fils meurent dans deux villages du même nom",
+          "texte": "Le père meurt en 1871 à Kervaux Terre-Neuve, à Guéhenno. Le fils meurt en 1879 à Kervau Terre-Neuve, à Saint-Jean-Brévelay."
         }
       ]
     },
