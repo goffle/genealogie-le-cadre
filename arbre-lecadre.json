@@ -2020,8 +2020,8 @@
       "prenoms": "Renée",
       "nom": "Guillo",
       "preuve": "acte",
-      "bref": "Morte en 1818",
-      "description": "Femme de Mathurin Nouvel. Veuve en 1814, elle meurt le 7 mai 1818. L'acte de mariage de sa fille Marie donne la date.",
+      "bref": "Morte à cinquante ans",
+      "description": "Femme de Mathurin Nouvel. Veuve en 1814, elle meurt le 7 mai 1818 et est enterrée le lendemain. Sa sépulture lui donne cinquante ans, ce qui la fait naître vers 1768.",
       "sources": [
         {
           "nom": "Décès de Mathurin Nouvel, Guéhenno, 13 février 1814",
@@ -2030,9 +2030,14 @@
         {
           "nom": "Mariage d'Aubin Dano et Marie Nouvel, Guéhenno, 21 juin 1823",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/340"
+        },
+        {
+          "nom": "Sépulture de Renée Guillo, Guéhenno, 7 mai 1818",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/265"
         }
       ],
-      "deces": "7 mai 1818"
+      "deces": "7 mai 1818",
+      "naissance": "vers 1768"
     },
     {
       "sosa": 164,
@@ -9302,6 +9307,32 @@
           ],
           "confiance": 85,
           "pourquoi": "Les deux décès sont lus sur leurs actes ; le lien d'arrière-petits-enfants vient de l'arbre."
+        },
+        {
+          "sosa": 164,
+          "titre": "Le maire qui enregistre la mort de Mathurin Ratiel porte le nom de sa femme",
+          "texte": "Le 24 août 1838, à Guéhenno, la mort de Mathurin Ratiel est reçue par le maire, qui s'appelle Vincent Le Douarain. Sa femme, morte vingt ans plus tôt, s'appelait Jeanne Le Douarain, et son père à elle s'appelait lui aussi Vincent Le Douarain. L'acte ne dit rien d'un lien entre ces hommes.",
+          "cle": "le-maire-qui-enregistre-la-mort-de-mathurin-ratiel-porte-le-nom-de-sa-femme",
+          "sources": [
+            {
+              "document": "Décès de Mathurin Ratiel",
+              "date": "1838-08-24",
+              "commune": "Guéhenno",
+              "archives": "Archives du Morbihan, vue 60",
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/60",
+              "passage": "par devant nous vincent le douarain maire et officier de l'état civil de la commune de Guéhenno"
+            },
+            {
+              "document": "Sépulture de Jeanne Le Douarain",
+              "date": "1818-08-26",
+              "commune": "Guéhenno",
+              "archives": "Archives du Morbihan, vue 267",
+              "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/267",
+              "passage": "jeanne le douarain, fille des feus vincent le douarain et mathurine le gavrel, épouse de mathurin rotiel"
+            }
+          ],
+          "confiance": 95,
+          "pourquoi": "Les deux actes sont lus. Le nom du maire et celui du père de Jeanne sont les mêmes, mais aucun acte ne dit qu'ils sont parents."
         }
       ]
     },
