@@ -2039,16 +2039,22 @@
       "prenoms": "Mathurin",
       "nom": "Ratiel",
       "preuve": "acte",
-      "bref": "Mort à Château-Neuf",
-      "description": "Il meurt à Château-Neuf, à Guéhenno, le 24 août 1838. Son fils Vincent se marie le 7 janvier suivant. Son nom est écrit Rothiel.",
+      "bref": "Né à Billio, mort à Château-Neuf",
+      "description": "Il naît à Billio vers 1762 et meurt laboureur à Château-Neuf, à Guéhenno, le 24 août 1838, à soixante-seize ans. Son fils Vincent se marie le 7 janvier suivant. Son nom est écrit Rothiel.",
       "sources": [
         {
           "nom": "Mariage de Vincent Ratiel et Marie Françoise Even, Guéhenno, 7 janvier 1839",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/65"
+        },
+        {
+          "nom": "Décès de Mathurin Ratiel, Guéhenno, 24 août 1838",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/60"
         }
       ],
       "deces": "24 août 1838",
-      "lieu_deces": "Château-Neuf, Guéhenno"
+      "lieu_deces": "Château-Neuf, Guéhenno",
+      "naissance": "vers 1762",
+      "lieu_naissance": "Billio"
     },
     {
       "sosa": 165,
@@ -2056,11 +2062,15 @@
       "nom": "Le Douarain",
       "preuve": "acte",
       "bref": "Morte quand son fils a onze ans",
-      "description": "Elle meurt à Château-Neuf, à Guéhenno, le 26 août 1818. Son fils Vincent a onze ans.",
+      "description": "Elle meurt à Château-Neuf, à Guéhenno, le 26 août 1818, et est enterrée le lendemain en présence de son mari. Son fils Vincent a onze ans.",
       "sources": [
         {
           "nom": "Mariage de Vincent Ratiel et Marie Françoise Even, Guéhenno, 7 janvier 1839",
           "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/65"
+        },
+        {
+          "nom": "Sépulture de Jeanne Le Douarain, Guéhenno, 26 août 1818",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/267"
         }
       ],
       "deces": "26 août 1818",
@@ -4118,6 +4128,62 @@
       "deces": "décembre 1605",
       "lieu_deces": "Guégon",
       "note": "Le baptême de 1602 est sans doute celui de la femme d'Yves Eveno. Elle est enterrée comme habitante des Touches, le village où vivait Guillaume Dubot. La marraine de son fils s'appelle Salouart, comme sa mère."
+    },
+    {
+      "sosa": 328,
+      "prenoms": "François",
+      "nom": "Ratiel",
+      "preuve": "acte",
+      "bref": "Mort avant 1838",
+      "description": "Père de Mathurin Ratiel. L'acte de décès de son fils, en août 1838, le dit déjà mort. Son nom y est écrit Rothiel.",
+      "sources": [
+        {
+          "nom": "Décès de Mathurin Ratiel, Guéhenno, 24 août 1838",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/60"
+        }
+      ]
+    },
+    {
+      "sosa": 329,
+      "prenoms": "Jeanne",
+      "nom": "Tanguy",
+      "preuve": "acte",
+      "bref": "Morte avant 1838",
+      "description": "Mère de Mathurin Ratiel. L'acte de décès de son fils, en août 1838, la dit déjà morte.",
+      "sources": [
+        {
+          "nom": "Décès de Mathurin Ratiel, Guéhenno, 24 août 1838",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/60"
+        }
+      ]
+    },
+    {
+      "sosa": 330,
+      "prenoms": "Vincent",
+      "nom": "Le Douarain",
+      "preuve": "acte",
+      "bref": "Mort avant 1818",
+      "description": "Père de Jeanne Le Douarain. Sa sépulture de 1818 le dit déjà mort.",
+      "sources": [
+        {
+          "nom": "Sépulture de Jeanne Le Douarain, Guéhenno, 26 août 1818",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/267"
+        }
+      ]
+    },
+    {
+      "sosa": 331,
+      "prenoms": "Mathurine",
+      "nom": "Le Gavrel",
+      "preuve": "acte",
+      "bref": "Morte avant 1818",
+      "description": "Mère de Jeanne Le Douarain. La sépulture de sa fille, en août 1818, la dit déjà morte.",
+      "sources": [
+        {
+          "nom": "Sépulture de Jeanne Le Douarain, Guéhenno, 26 août 1818",
+          "url": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/267"
+        }
+      ]
     }
   ],
   "pistes": [
@@ -4179,7 +4245,7 @@
     {
       "sosa": 162,
       "titre": "Les parents de Mathurin Nouvel et de Renée Guillo",
-      "texte": "Un arbre publié sur Geneanet dit qu'ils se marient à Guéhenno le 19 avril 1790. L'acte reste à lire."
+      "texte": "Un arbre publié sur Geneanet dit qu'ils se marient à Guéhenno le 19 avril 1790. L'acte reste à lire. Leurs deux actes de décès sont lus et ne nomment aucun parent : celui de Mathurin Nouvel, le 13 février 1814, et la sépulture de Renée Guillo, le 7 mai 1818, qui la dit âgée de cinquante ans."
     },
     {
       "sosa": 2049,
@@ -4270,6 +4336,16 @@
       "sosa": 1024,
       "titre": "Chercher un baptême de Julien Le Cadre avant 1669",
       "texte": "Son mariage de 1683 lui donne environ dix-huit ans, son baptême de 1669 quatorze. Dans le registre de Saint-Jean-Brévelay de 1654 à 1667 (vues du registre R3), sont lues sans aucun baptême Le Cadre : toute l'année 1665 et janvier 1666 (vues 345 à 374), puis l'année 1664 du 29 mai au 31 décembre (vues 344 à 329). Reprendre à la vue 328, puis descendre 327 à 318 pour le début de 1664, puis 317 à 310 pour la fin de 1663. Le 18 septembre 1665, Jean Le Cadre est parrain à la vue 367 : il est bien dans la paroisse ces années-là. Aucun Julien Le Cadre d'un autre couple n'a paru dans ces vues."
+    },
+    {
+      "sosa": 328,
+      "titre": "Le mariage de François Ratiel et de Jeanne Tanguy",
+      "texte": "Leur fils Mathurin naît à Billio vers 1762, d'après son acte de décès de 1838, qui les dit tous deux morts. Le mariage est donc à chercher dans les registres de Billio, avant 1762."
+    },
+    {
+      "sosa": 89,
+      "titre": "Le décès de Marie Jégat",
+      "texte": "Elle meurt à Saint-Allouestre le 20 juillet 1816. Le registre de la commune pour 1813 à 1822 est identifié, mais ses vues ne s'affichent pas : la lecture reste à faire."
     }
   ],
   "parcours": [],
@@ -5968,6 +6044,30 @@
       "dit": "Fils de Jan Le Tolguenner et d'Ysabeau Le Gouariz, né la veille. Jean Le Cadre est parrain, Guillemette Gillet marraine. Le prêtre écrit « fille légitime » pour un garçon.",
       "fichier": "actes/1665-bapteme-joseph-le-tolguenner-saint-jean-brevelay.jpg",
       "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtad6ebbe67eec7d063/daogrp/0/367"
+    },
+    {
+      "date": "7 mai 1818",
+      "titre": "Sépulture de Renée Guillo",
+      "commune": "Guéhenno",
+      "dit": "Sépulture 53. Âgée de cinquante ans, veuve de feu Mathurin Nouvel. Son corps est enterré le lendemain, en présence de Jean Marie Hervo et de Louis Lanson. L'acte ne nomme pas ses parents.",
+      "fichier": "actes/1818-sepulture-renee-guillo-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/265"
+    },
+    {
+      "date": "26 août 1818",
+      "titre": "Sépulture de Jeanne Le Douarain",
+      "commune": "Guéhenno",
+      "dit": "Sépulture 75. Fille des feus Vincent Le Douarain et Mathurine Le Gavrel, épouse de Mathurin Rotiel. Morte à Château-Neuf au soir, enterrée le lendemain dans le cimetière, en présence de son mari, de Louis Lanson et de Jean Guillo, laboureurs à Château-Neuf.",
+      "fichier": "actes/1818-sepulture-jeanne-le-douarain-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vtafa91e5460d72a283/daogrp/0/267"
+    },
+    {
+      "date": "24 août 1838",
+      "titre": "Décès de Mathurin Ratiel",
+      "commune": "Guéhenno",
+      "dit": "Acte 47. Laboureur, natif de Billio et domicilié à Guéhenno, fils des feus François Rothiel et de Jeanne Tanguy, veuf de feue Jeanne Le Douarain. Mort à Château-Neuf le vendredi 24 août à onze heures du matin, à soixante-seize ans. François Caro, cinquante-sept ans, et Vincent Charlo, trente ans, laboureurs, déclarent sa mort.",
+      "fichier": "actes/1838-deces-mathurin-ratiel-guehenno.jpg",
+      "lien": "https://rechercher.patrimoines-archives.morbihan.fr/ark:/15049/vta87ed0c81bcfeb811/daogrp/0/60"
     }
   ],
   "faits": [
